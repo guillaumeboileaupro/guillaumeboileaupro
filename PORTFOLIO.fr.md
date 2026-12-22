@@ -119,9 +119,16 @@ Ce dépôt fournit des définitions de skills et des scripts réutilisables pour
 
 ---
 
+**Langages et technologies:** Markdown, shell, Git.
+
+**Données et modèle:** SKILL.md, metadata, scripts, installation targets.
+
+**Choix techniques:** Répertoires de skills séparant instructions et scripts exécutables ; installation pour Codex et Claude.
+
+![Agent tooling](https://img.shields.io/badge/Agent%20tooling-5A2582?style=flat) ![workflow automation](https://img.shields.io/badge/workflow%20automation-5A2582?style=flat) ![documentation](https://img.shields.io/badge/documentation-5A2582?style=flat) ![reusable interfaces](https://img.shields.io/badge/reusable%20interfaces-5A2582?style=flat) ![shell scripting](https://img.shields.io/badge/shell%20scripting-5A2582?style=flat)
+
 ## Explorer les données et l'Univers
 
-Des spectres d'ondes gravitationnelles aux sondages publics : extraire l'information d'observations complexes.
 
 ### Spectral-separation-and-Omega_0
 
@@ -178,41 +185,6 @@ Modéliser les sources cosmologiques d'ondes gravitationnelles et étudier la se
 ![Modélisation cosmologique](https://img.shields.io/badge/Mod%C3%A9lisation%20cosmologique-5A2582?style=flat)
 
 
-
-### presidentielle-2027-polls
-
-<a href="https://github.com/guillaumeboileaupro/presidentielle-2027-polls">GitHub</a>
-
-<img src="https://raw.githubusercontent.com/guillaumeboileaupro/presidentielle-2027-polls/main/src/presidentielle2027/dashboard/assets/logo-placeholder.svg" alt="presidentielle-2027-polls logo" width="96" align="right">
-
-
-
-[Code source](https://github.com/guillaumeboileaupro/presidentielle-2027-polls) · [Versions et téléchargements](https://github.com/guillaumeboileaupro/presidentielle-2027-polls/releases)
-
-
-![Python](https://img.shields.io/badge/Python-007D9B?style=flat) ![Statistics](https://img.shields.io/badge/Statistics-5A2582?style=flat) ![Data engineering](https://img.shields.io/badge/Data%20engineering-347A55?style=flat) ![Visualisation](https://img.shields.io/badge/Visualisation-766F08?style=flat)
-
-Collecter, normaliser et analyser les sondages publics de l'élection présidentielle française.
-
-Le pipeline sépare la collecte des sondages publics, la normalisation, le stockage, l'analyse statistique et la visualisation. Les modèles expérimentaux sont distingués des observations brutes ; les prévisions ne sont pas des résultats établis.
-
-
-
-
-**Release:** Aucune release GitHub publiée.
-
-**Langages et technologies:** Python, SQLAlchemy, SQLite, Alembic, Typer, Streamlit, notebooks.
-
-**Modèle de données et datasets:** Sources brutes Wikipédia/MediaWiki et XLSX ; CSV normalisés ; sondages et résultats 2022, résultats législatifs 2024 par bloc, facteurs de représentativité. Entités relationnelles : sources, instituts, sondages, scénarios, candidats, résultats, ajustements, exécutions de modèles, estimations et journaux d'ingestion.
-
-**Architecture et choix techniques:** Les modules ingestion, extraction, persistance, analyse, redressement, ML et dashboard préservent la provenance. Moyennes pondérées, récence, taille d'échantillon, lissage et effets institut servent l'analyse exploratoire ; corrections historiques et backtesting ML restent expérimentaux. Le dashboard privilégie SQLite puis les CSV ou un échantillon explicitement fictif.
-
-**Compétences mobilisées:**
-
-![ETL](https://img.shields.io/badge/ETL-5A2582?style=flat) ![scraping](https://img.shields.io/badge/scraping-5A2582?style=flat) ![modélisation relationnelle](https://img.shields.io/badge/mod%C3%A9lisation%20relationnelle-5A2582?style=flat) ![traçabilité](https://img.shields.io/badge/tra%C3%A7abilit%C3%A9-5A2582?style=flat) ![pondération statistique](https://img.shields.io/badge/pond%C3%A9ration%20statistique-5A2582?style=flat) ![lissage temporel](https://img.shields.io/badge/lissage%20temporel-5A2582?style=flat) ![estimation de biais](https://img.shields.io/badge/estimation%20de%20biais-5A2582?style=flat) ![incertitudes](https://img.shields.io/badge/incertitudes-5A2582?style=flat) ![feature engineering](https://img.shields.io/badge/feature%20engineering-5A2582?style=flat) ![backtesting](https://img.shields.io/badge/backtesting-5A2582?style=flat) ![visualisation](https://img.shields.io/badge/visualisation-5A2582?style=flat)
-
-
----
 
 ## Repousser les limites du calcul
 
@@ -332,6 +304,13 @@ Le domaine Kotlin gère les horaires de départ, le temps de marche et les marge
 
 ![Architecture mobile](https://img.shields.io/badge/Architecture%20mobile-5A2582?style=flat) ![logique temporelle](https://img.shields.io/badge/logique%20temporelle-5A2582?style=flat) ![intégration API](https://img.shields.io/badge/int%C3%A9gration%20API-5A2582?style=flat)
 
+**Langages et technologies:** Kotlin, Android, Jetpack Compose.
+
+**Données et modèle:** Train schedules, stations, walking duration, departure margins, reminders.
+
+**Choix techniques:** Le coeur Android sépare les calculs de trajet de Compose ; les données SNCF alimentent les départs et le widget affiche les horaires. Une clé API est nécessaire.
+
+![Mobile development](https://img.shields.io/badge/Mobile%20development-5A2582?style=flat) ![API integration](https://img.shields.io/badge/API%20integration-5A2582?style=flat) ![time calculations](https://img.shields.io/badge/time%20calculations-5A2582?style=flat) ![reactive UI](https://img.shields.io/badge/reactive%20UI-5A2582?style=flat) ![notifications](https://img.shields.io/badge/notifications-5A2582?style=flat) ![widgets](https://img.shields.io/badge/widgets-5A2582?style=flat)
 
 ### saponerie
 
@@ -404,6 +383,14 @@ L'interface TypeScript communique via Tauri et un pont JSON-lines avec un proces
 
 ---
 
+**Langages et technologies:** Python, PyChromecast, Rust, Tauri 2, TypeScript, JSONL.
+
+**Données et modèle:** Device discovery, device capabilities, commands, responses, connection state.
+
+**Choix techniques:** Un bridge Python persistant gère les protocoles ; Rust transmet les requêtes JSONL de l'interface. Cast et Android TV partagent le domaine ; validation matérielle partielle.
+
+![Network discovery](https://img.shields.io/badge/Network%20discovery-5A2582?style=flat) ![protocol integration](https://img.shields.io/badge/protocol%20integration-5A2582?style=flat) ![IPC](https://img.shields.io/badge/IPC-5A2582?style=flat) ![asynchronous I/O](https://img.shields.io/badge/asynchronous%20I%2FO-5A2582?style=flat) ![device abstraction](https://img.shields.io/badge/device%20abstraction-5A2582?style=flat) ![desktop UI](https://img.shields.io/badge/desktop%20UI-5A2582?style=flat)
+
 ## Confidentialité et sécurité
 
 Expériences et outils pour la confidentialité personnelle.
@@ -436,7 +423,13 @@ Le pipeline expérimental capture le bruit du microphone via ALSA, le traite ave
 
 ![C++](https://img.shields.io/badge/C%2B%2B-5A2582?style=flat) ![acquisition audio](https://img.shields.io/badge/acquisition%20audio-5A2582?style=flat) ![échantillonnage ; sécurité expérimentale](https://img.shields.io/badge/%C3%A9chantillonnage%20%3B%20s%C3%A9curit%C3%A9%20exp%C3%A9rimentale-5A2582?style=flat)
 
+**Langages et technologies:** C++, GTK3, OpenSSL, ALSA.
 
+**Données et modèle:** Microphone samples, entropy digest, counter, generated character sequences.
+
+**Choix techniques:** Les échantillons audio sont hachés SHA-256 ; expansion par compteur et échantillonnage par rejet évitent le biais modulo. Aucun audit cryptographique indépendant.
+
+![C++](https://img.shields.io/badge/C%2B%2B-5A2582?style=flat) ![entropy processing](https://img.shields.io/badge/entropy%20processing-5A2582?style=flat) ![hashing](https://img.shields.io/badge/hashing-5A2582?style=flat) ![rejection sampling](https://img.shields.io/badge/rejection%20sampling-5A2582?style=flat) ![audio capture](https://img.shields.io/badge/audio%20capture-5A2582?style=flat) ![native GUI](https://img.shields.io/badge/native%20GUI-5A2582?style=flat)
 
 ### privacy-broker-ops
 
@@ -469,6 +462,14 @@ Une CLI et un tableau de bord locaux organisent les demandes de confidentialité
 
 ---
 
+**Langages et technologies:** Python 3.12, Typer, SQLite, Pydantic, Jinja2, Rich, FastAPI.
+
+**Données et modèle:** Request records, organisations, deadlines, status, draft correspondence.
+
+**Choix techniques:** CLI et interface web locales exploitent des données validées et des templates pour préparer et suivre les demandes ; envoi manuel.
+
+![Data validation](https://img.shields.io/badge/Data%20validation-5A2582?style=flat) ![workflow modelling](https://img.shields.io/badge/workflow%20modelling-5A2582?style=flat) ![CLI design](https://img.shields.io/badge/CLI%20design-5A2582?style=flat) ![templating](https://img.shields.io/badge/templating-5A2582?style=flat) ![persistence](https://img.shields.io/badge/persistence-5A2582?style=flat) ![privacy engineering](https://img.shields.io/badge/privacy%20engineering-5A2582?style=flat)
+
 ## Laboratoire de jeux
 
 Une approche technique commune pour trois mécaniques de jeu différentes.
@@ -499,7 +500,13 @@ Implémenter les règles du jeu de déduction et la persistance des parties.
 
 ![Logique de jeu](https://img.shields.io/badge/Logique%20de%20jeu-5A2582?style=flat) ![full-stack](https://img.shields.io/badge/full--stack-5A2582?style=flat) ![persistance](https://img.shields.io/badge/persistance-5A2582?style=flat) ![packaging desktop](https://img.shields.io/badge/packaging%20desktop-5A2582?style=flat)
 
+**Langages et technologies:** Python, FastAPI, SQLite, HTML, CSS, JavaScript, pywebview.
 
+**Données et modèle:** Secret combinations, guesses, feedback, game state.
+
+**Choix techniques:** Les règles sont séparées de la présentation ; le score distingue positions exactes et couleurs mal placées. API locale et webview assurent l'interaction.
+
+![Algorithm design](https://img.shields.io/badge/Algorithm%20design-5A2582?style=flat) ![state management](https://img.shields.io/badge/state%20management-5A2582?style=flat) ![API design](https://img.shields.io/badge/API%20design-5A2582?style=flat) ![game logic](https://img.shields.io/badge/game%20logic-5A2582?style=flat) ![persistence](https://img.shields.io/badge/persistence-5A2582?style=flat) ![UI](https://img.shields.io/badge/UI-5A2582?style=flat)
 
 ### Connect-Four
 
@@ -527,7 +534,13 @@ Implémenter les règles d'alignement à deux joueurs et une interface web/deskt
 
 ![Logique de jeu](https://img.shields.io/badge/Logique%20de%20jeu-5A2582?style=flat) ![full-stack](https://img.shields.io/badge/full--stack-5A2582?style=flat) ![persistance](https://img.shields.io/badge/persistance-5A2582?style=flat) ![packaging desktop](https://img.shields.io/badge/packaging%20desktop-5A2582?style=flat)
 
+**Langages et technologies:** Python, FastAPI, SQLite, HTML, CSS, JavaScript, pywebview.
 
+**Données et modèle:** Board cells, players, moves, winning state.
+
+**Choix techniques:** Transitions du plateau et détection des alignements constituent le domaine, exposé par API locale et interface web de bureau.
+
+![Matrix algorithms](https://img.shields.io/badge/Matrix%20algorithms-5A2582?style=flat) ![state transitions](https://img.shields.io/badge/state%20transitions-5A2582?style=flat) ![rule validation](https://img.shields.io/badge/rule%20validation-5A2582?style=flat) ![API design](https://img.shields.io/badge/API%20design-5A2582?style=flat) ![UI](https://img.shields.io/badge/UI-5A2582?style=flat) ![testing](https://img.shields.io/badge/testing-5A2582?style=flat)
 
 ### Minesweeper
 
@@ -555,6 +568,13 @@ Implémenter l'exploration de grille, le placement des mines et les statistiques
 
 ![Logique de jeu](https://img.shields.io/badge/Logique%20de%20jeu-5A2582?style=flat) ![full-stack](https://img.shields.io/badge/full--stack-5A2582?style=flat) ![persistance](https://img.shields.io/badge/persistance-5A2582?style=flat) ![packaging desktop](https://img.shields.io/badge/packaging%20desktop-5A2582?style=flat)
 
+**Langages et technologies:** Python, FastAPI, SQLite, HTML, CSS, JavaScript, pywebview.
+
+**Données et modèle:** Grid, mine locations, neighbour counts, revealed cells, flags.
+
+**Choix techniques:** La logique de grille calcule les mines voisines et les transitions de révélation séparément de la présentation interactive.
+
+![Grid algorithms](https://img.shields.io/badge/Grid%20algorithms-5A2582?style=flat) ![neighbour traversal](https://img.shields.io/badge/neighbour%20traversal-5A2582?style=flat) ![state management](https://img.shields.io/badge/state%20management-5A2582?style=flat) ![API design](https://img.shields.io/badge/API%20design-5A2582?style=flat) ![UI](https://img.shields.io/badge/UI-5A2582?style=flat) ![testing](https://img.shields.io/badge/testing-5A2582?style=flat)
 
 ## Cloud personnel et architecture distribuée
 
@@ -576,6 +596,14 @@ Plateforme cloud personnelle auto-hébergée réunissant gestion de fichiers, ph
 
 **Publication envisagée :** audit des secrets et de l'historique, suppression des dépendances privées bloquantes, démonstration reproductible. Les cinq dépôts restent privés.
 
+**Langages et technologies:** TypeScript, Angular, NestJS, MongoDB, Redis, Docker Compose, Traefik.
+
+**Données et modèle:** Files, metadata, users, groups, ACL, albums, shares, integrity hashes.
+
+**Choix techniques:** API, frontend, contrats et infrastructure séparés définissent les frontières de déploiement. JWT, ACL et SHA-256 traitent accès et intégrité. Publication après audit des secrets et dépendances.
+
+![Full-stack architecture](https://img.shields.io/badge/Full-stack%20architecture-5A2582?style=flat) ![REST](https://img.shields.io/badge/REST-5A2582?style=flat) ![PWA](https://img.shields.io/badge/PWA-5A2582?style=flat) ![access control](https://img.shields.io/badge/access%20control-5A2582?style=flat) ![data modelling](https://img.shields.io/badge/data%20modelling-5A2582?style=flat) ![reverse proxy](https://img.shields.io/badge/reverse%20proxy-5A2582?style=flat) ![TLS](https://img.shields.io/badge/TLS-5A2582?style=flat) ![container orchestration](https://img.shields.io/badge/container%20orchestration-5A2582?style=flat) ![storage integrity](https://img.shields.io/badge/storage%20integrity-5A2582?style=flat)
+
 ## Productivité et gestion de données
 
 ### ContactFlow
@@ -591,6 +619,14 @@ Application locale mono-utilisateur de gestion de contacts et de préparation de
 **Compétences :** ![Data validation](https://img.shields.io/badge/Validation%20des%20donn%C3%A9es-5A2582?style=flat) ![Encryption](https://img.shields.io/badge/Chiffrement-5A2582?style=flat) ![CI](https://img.shields.io/badge/CI%2FCD-5A2582?style=flat)
 
 **Publication envisagée :** recette fonctionnelle, validation sur des données synthétiques et qualification de la distribution. Projet privé.
+
+**Langages et technologies:** Angular, TypeScript, FastAPI, Python, SQLite, Docker.
+
+**Données et modèle:** Contact records, consent, XLSX/CSV imports, encrypted snapshots.
+
+**Choix techniques:** Prévisualisation et validation précèdent la confirmation d'import ; persistance locale par instantanés chiffrés. Envoi manuel.
+
+![ETL](https://img.shields.io/badge/ETL-5A2582?style=flat) ![schema validation](https://img.shields.io/badge/schema%20validation-5A2582?style=flat) ![consent management](https://img.shields.io/badge/consent%20management-5A2582?style=flat) ![encryption](https://img.shields.io/badge/encryption-5A2582?style=flat) ![local persistence](https://img.shields.io/badge/local%20persistence-5A2582?style=flat) ![API design](https://img.shields.io/badge/API%20design-5A2582?style=flat) ![frontend](https://img.shields.io/badge/frontend-5A2582?style=flat) ![integration testing](https://img.shields.io/badge/integration%20testing-5A2582?style=flat)
 
 ## Projets en préparation
 
