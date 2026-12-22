@@ -6,6 +6,98 @@ I build tools to understand complex data, automate engineering work and turn num
 
 
 
+## Research background and professional profile
+
+PhD in Physics, with research experience in gravitational-wave astronomy, cosmology and statistical inference. My work connects mathematical modelling, Bayesian estimation, signal processing and numerical simulation with reproducible scientific software and evidence-based software engineering.
+
+| Scientific research | Data science | Artificial intelligence | Software engineering |
+|---|---|---|---|
+| LISA and Einstein Telescope | Bayesian inference and MCMC | AI agents and LLM integration | Modular software architecture |
+| Stochastic backgrounds | Fisher information and uncertainty | Model and agent evaluation | Backend, frontend and APIs |
+| Instrumental noise | Spectral and time-series analysis | Document extraction and transcription | Testing, qualification and DevSecOps |
+| Astrophysical populations | Catalogue processing and simulation | Reusable agent workflows | Desktop and mobile applications |
+
+### Scientific research programme
+
+My research addresses the separation of astrophysical and cosmological stochastic gravitational-wave backgrounds, including overlapping spectral contributions, instrumental noise and parameter uncertainties. The scientific portfolio spans eight complementary areas: LISA instrumentation, Einstein Telescope, Bayesian inference, cosmology, astrophysical populations, HPC and simulations, master's research, and publications.
+
+Selected publications:
+- [Spectral separation of the stochastic gravitational-wave background for LISA: observing both cosmological and astrophysical backgrounds](https://arxiv.org/abs/2011.05055)
+- [Spectral separation of the stochastic gravitational-wave background for LISA in the context of a modulated Galactic foreground](https://arxiv.org/abs/2105.04283)
+
+## Cross-project competency matrix
+
+| Domain | Methods and skills | Representative work |
+|---|---|---|
+| Data science and physics | Bayesian inference, MCMC, Fisher matrices, covariance, uncertainty quantification, PSD, TDI, time series, signal separation, numerical modelling, catalogue fusion | LISA and ET research, Cosmological_model, CATpyLISA, presidential polls |
+| AI | Speech processing, transcription, model evaluation, agent workflows, LLM integration, document extraction, classification metrics | InterviewScribe, my-skills, Qualif-my-Project |
+| Algorithms and HPC | Data structures, adaptive partitioning, parallel execution, distributed scientific computing, matrix methods, numerical simulation, benchmarking | RALPS, scientific computing |
+| Software engineering | Modular architecture, typed contracts, API design, databases, desktop/mobile development, packaging, automation | Forge, Qualif, GG-Project, ContactFlow, games |
+| DevOps and quality | Git, CI/CD, dependency auditing, automated tests, coverage, security, reproducibility, evidence provenance, releases | Forge, Qualif, InterviewScribe, games |
+
+Model integration, evaluation and training are distinct competencies. GPU acceleration, CUDA and SIMD are research or development objectives where implementation and measured evidence remain necessary.
+
+## Technology inventory
+
+| Category | Technologies and methods |
+|---|---|
+| Languages | Python, Rust, C, C++, Java, Kotlin, MATLAB, TypeScript, JavaScript, Bash, SQL |
+| Scientific computing | NumPy, SciPy, Matplotlib, HDF5, MCMC, Fisher, PSD, TDI, SGWB |
+| Data science | Pandas, Plotly, OpenPyXL |
+| Backend | FastAPI, Flask, Django, NestJS, Uvicorn |
+| Frontend | Angular, HTML5, CSS3, TypeScript, Vite |
+| Desktop and mobile | Tauri, GTK, Qt, PyQt6, pywebview, Android, Kotlin, Gradle |
+| Storage | SQLite, MongoDB, Redis |
+| Testing and delivery | pytest, pytest-cov, unittest, Cargo, PyInstaller, VSIX, DEB, EXE, APK |
+| DevOps and security | Git, GitHub Actions, Docker, Docker Compose, OpenSSL, dependency auditing |
+| Documentation and formats | LaTeX, RevTeX, Markdown, Mermaid, PDF, DOCX, JSON, CSV, YAML, TOML, XML, HDF5, NPY |
+
+This inventory reflects technologies observed in the project audit, not a claim of equal proficiency in every technology.
+
+## Project ecosystem
+
+```mermaid
+flowchart TD
+    A[Software engineering] --> B[Forge-my-Project]
+    A --> C[Qualif-my-Project]
+    D[Reusable AI skills] --> B
+    D --> C
+    E[Applied AI] --> F[InterviewScribe]
+    G[Scientific computing] --> H[Gravitational-wave research]
+    G --> I[RALPS]
+```
+
+## Selected validation results
+
+Historical audit snapshot, 21 December 2026; not a new test execution.
+
+| Project | Passing tests | App package coverage | Web launch |
+|---|---:|---:|---|
+| Mastermind | 67 | 97% | Pass |
+| Minesweeper | 9 | 96% | Pass |
+| Connect-Four | 15 | 87% | Pass |
+| Total | 91 | | 3/3 |
+
+```mermaid
+flowchart TD
+    A[Desktop pywebview] --> B[HTML CSS JavaScript]
+    B --> C[FastAPI]
+    C --> D[Game engine]
+    C --> E[SQLite]
+    F[pytest] --> C
+    F --> D
+    F --> E
+```
+
+## Selected software distributions
+
+| Application | Audited release |
+|---|---|
+| Forge-my-Project | [VS Code v2.0.0](https://github.com/guillaumeboileaupro/Forge-my-Project/releases/tag/v2.0.0) |
+| InterviewScribe | [Linux, Windows and Android v0.3.0](https://github.com/guillaumeboileaupro/InterviewScribe/releases/tag/v0.3.0) |
+| La Saponnerie | [Linux and Windows v0.1.2](https://github.com/guillaumeboileaupro/saponerie/releases/tag/v0.1.2) |
+
+
 ## Build better software
 
 From project creation to evidence-based qualification: three complementary tools for the software lifecycle.
