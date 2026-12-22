@@ -6,6 +6,98 @@ Je développe des outils pour comprendre des données complexes, automatiser le 
 
 
 
+## Parcours scientifique et profil professionnel
+
+Docteur en physique, Data Scientist et ingénieur logiciel, je relie la recherche en ondes gravitationnelles, la cosmologie et l'inférence statistique à la conception de logiciels scientifiques reproductibles. Mon travail associe modélisation mathématique, estimation bayésienne, traitement du signal, simulation numérique et qualification logicielle fondée sur des preuves.
+
+| Recherche scientifique | Data Science | Intelligence artificielle | Ingénierie logicielle |
+|---|---|---|---|
+| LISA et Einstein Telescope | Inférence bayésienne et MCMC | Agents IA et intégration LLM | Architecture modulaire |
+| Fonds stochastiques | Information de Fisher et incertitudes | Evaluation des modèles et agents | Backend, frontend et API |
+| Bruit instrumental | Analyse spectrale et temporelle | Extraction documentaire et transcription | Tests, qualification et DevSecOps |
+| Populations astrophysiques | Catalogues et simulations | Workflows réutilisables | Applications desktop et mobiles |
+
+### Programme de recherche scientifique
+
+Mes recherches portent sur la séparation des fonds stochastiques d'ondes gravitationnelles astrophysiques et cosmologiques, notamment les contributions spectrales superposées, le bruit instrumental et les incertitudes des paramètres. Elles couvrent huit axes complémentaires : instrumentation LISA, Einstein Telescope, inférence bayésienne, cosmologie, populations astrophysiques, HPC et simulations, recherche de master et publications.
+
+Publications sélectionnées :
+- [Spectral separation of the stochastic gravitational-wave background for LISA: observing both cosmological and astrophysical backgrounds](https://arxiv.org/abs/2011.05055)
+- [Spectral separation of the stochastic gravitational-wave background for LISA in the context of a modulated Galactic foreground](https://arxiv.org/abs/2105.04283)
+
+## Matrice transversale des compétences
+
+| Domaine | Méthodes et compétences | Travaux représentatifs |
+|---|---|---|
+| Data Science et physique | Inférence bayésienne, MCMC, Fisher, covariance, incertitudes, PSD, TDI, séries temporelles, séparation de signaux, modélisation numérique, fusion de catalogues | Recherche LISA et ET, Cosmological_model, CATpyLISA, sondages présidentiels |
+| IA | Traitement audio, transcription, évaluation de modèles, agents, intégration LLM, extraction documentaire, métriques de classification | InterviewScribe, my-skills, Qualif-my-Project |
+| Algorithmique et HPC | Structures de données, partitionnement adaptatif, parallélisation, calcul distribué, méthodes matricielles, simulation numérique, benchmarks | RALPS, calcul scientifique |
+| Ingénierie logicielle | Architecture modulaire, contrats typés, API, bases de données, desktop et mobile, packaging, automatisation | Forge, Qualif, GG-Project, ContactFlow, jeux |
+| DevOps et qualité | Git, CI/CD, audit des dépendances, tests automatisés, couverture, sécurité, reproductibilité, traçabilité, releases | Forge, Qualif, InterviewScribe, jeux |
+
+L'intégration, l'évaluation et l'entraînement des modèles constituent des compétences distinctes. L'accélération GPU, CUDA et SIMD restent des objectifs de recherche ou de développement lorsque les implémentations et mesures ne sont pas encore établies.
+
+## Inventaire technologique
+
+| Catégorie | Technologies et méthodes |
+|---|---|
+| Langages | Python, Rust, C, C++, Java, Kotlin, MATLAB, TypeScript, JavaScript, Bash, SQL |
+| Calcul scientifique | NumPy, SciPy, Matplotlib, HDF5, MCMC, Fisher, PSD, TDI, SGWB |
+| Data Science | Pandas, Plotly, OpenPyXL |
+| Backend | FastAPI, Flask, Django, NestJS, Uvicorn |
+| Frontend | Angular, HTML5, CSS3, TypeScript, Vite |
+| Desktop et mobile | Tauri, GTK, Qt, PyQt6, pywebview, Android, Kotlin, Gradle |
+| Stockage | SQLite, MongoDB, Redis |
+| Tests et distribution | pytest, pytest-cov, unittest, Cargo, PyInstaller, VSIX, DEB, EXE, APK |
+| DevOps et sécurité | Git, GitHub Actions, Docker, Docker Compose, OpenSSL, audit des dépendances |
+| Documentation et formats | LaTeX, RevTeX, Markdown, Mermaid, PDF, DOCX, JSON, CSV, YAML, TOML, XML, HDF5, NPY |
+
+Cet inventaire reflète les technologies observées lors de l'audit, sans présumer un niveau de maîtrise identique pour chacune.
+
+## Articulation des projets
+
+```mermaid
+flowchart TD
+    A[Ingénierie logicielle] --> B[Forge-my-Project]
+    A --> C[Qualif-my-Project]
+    D[Compétences IA réutilisables] --> B
+    D --> C
+    E[IA appliquée] --> F[InterviewScribe]
+    G[Calcul scientifique] --> H[Recherche en ondes gravitationnelles]
+    G --> I[RALPS]
+```
+
+## Résultats de validation sélectionnés
+
+Instantané historique de l'audit du 21 décembre 2026, sans nouvelle exécution des tests.
+
+| Projet | Tests réussis | Couverture du package app | Lancement web |
+|---|---:|---:|---|
+| Mastermind | 67 | 97 % | Réussi |
+| Minesweeper | 9 | 96 % | Réussi |
+| Connect-Four | 15 | 87 % | Réussi |
+| Total | 91 | | 3/3 |
+
+```mermaid
+flowchart TD
+    A[Desktop pywebview] --> B[HTML CSS JavaScript]
+    B --> C[FastAPI]
+    C --> D[Moteur de jeu]
+    C --> E[SQLite]
+    F[pytest] --> C
+    F --> D
+    F --> E
+```
+
+## Distributions logicielles sélectionnées
+
+| Application | Version auditée |
+|---|---|
+| Forge-my-Project | [VS Code v2.0.0](https://github.com/guillaumeboileaupro/Forge-my-Project/releases/tag/v2.0.0) |
+| InterviewScribe | [Linux, Windows et Android v0.3.0](https://github.com/guillaumeboileaupro/InterviewScribe/releases/tag/v0.3.0) |
+| La Saponnerie | [Linux et Windows v0.1.2](https://github.com/guillaumeboileaupro/saponerie/releases/tag/v0.1.2) |
+
+
 ## Construire de meilleurs logiciels
 
 De la création à la qualification par les preuves : trois outils complémentaires pour le cycle de vie logiciel.
