@@ -12,6 +12,11 @@ From project creation to evidence-based qualification: three complementary tools
 
 ### Forge-my-Project
 
+Starting a repository from scratch often means repeatedly making the same decisions about tooling, quality gates and development conventions. Forge turns those decisions into an explicit project specification through a local questionnaire. Its purpose is to produce a maintainable foundation rather than a collection of unrelated boilerplate files.
+
+The generation workflow separates configuration capture, validation, template rendering and filesystem application. This separation makes it possible to inspect proposed changes before writing them, detect conflicts and recover from failed operations. The project also addresses the operational side of AI-assisted development through reusable agent instructions, pinned skills and generated security checks.
+
+
 <img src="https://raw.githubusercontent.com/guillaumeboileaupro/Forge-my-Project/main/assets/logo.svg" alt="Forge-my-Project logo" width="96" align="right">
 
 
@@ -50,6 +55,11 @@ The questionnaire captures project constraints before generating the repository 
 
 ### Qualif-my-Project
 
+Qualif addresses a different stage of the software lifecycle: establishing whether an existing repository meets explicit quality and security objectives. Rather than equating a successful build with qualification, it organises assessments around risks, observable findings and reproducible evidence tied to a source revision.
+
+The Rust workspace separates orchestration, execution boundaries and persistence. Language-specific adapters execute checks in isolated environments, while versioned contracts make their results comparable. Campaign records and signed evidence packages support traceability across repeated assessments. Optional AI analysis is advisory, not a substitute for deterministic checks or human acceptance.
+
+
 <img src="https://raw.githubusercontent.com/guillaumeboileaupro/Qualif-my-Project/main/assets/logo.svg" alt="Qualif-my-Project logo" width="96" align="right">
 
 
@@ -87,6 +97,11 @@ A Rust workspace coordinates deterministic checks and optional AI assistance. Do
 <img alt="Rust" src="https://img.shields.io/badge/Rust-3178C6?style=flat" /> <img alt="typed contracts" src="https://img.shields.io/badge/typed%20contracts-536878?style=flat" /> <img alt="sandboxing" src="https://img.shields.io/badge/sandboxing-B74B24?style=flat" /> <img alt="risk-based testing" src="https://img.shields.io/badge/risk--based%20testing-347A55?style=flat" /> <img alt="static analysis" src="https://img.shields.io/badge/static%20analysis-536878?style=flat" /> <img alt="dependency auditing" src="https://img.shields.io/badge/dependency%20auditing-347A55?style=flat" /> <img alt="cryptography" src="https://img.shields.io/badge/cryptography-B74B24?style=flat" /> <img alt="local LLM" src="https://img.shields.io/badge/local%20LLM-536878?style=flat" /> <img alt="regression testing" src="https://img.shields.io/badge/regression%20testing-5A2582?style=flat" /> <img alt="evidence provenance" src="https://img.shields.io/badge/evidence%20provenance-536878?style=flat" />
 
 ### my-skills
+
+This repository treats agent instructions as reusable engineering assets. Instead of duplicating lengthy prompts across projects, skills encapsulate a task-specific workflow together with supporting scripts and metadata. The approach is intended to make agent behaviour easier to reproduce and maintain across different repositories.
+
+The distinction between descriptive instructions and executable helpers is important: instructions communicate context and judgment, while scripts can perform repeatable operations. Installation support makes the collection usable with different coding-agent environments.
+
 
 <a href="https://github.com/guillaumeboileaupro/my-skills">GitHub</a>
 
@@ -248,6 +263,11 @@ Local inference with practical, privacy-conscious workflows.
 
 ### InterviewScribe
 
+InterviewScribe addresses the transformation of recorded speech into material suitable for analysis and editing. It combines local automatic speech recognition with speaker identification through diarisation, timestamps and structured transcript segments. Keeping inference local reduces dependence on external transcription services and avoids sending recordings to a remote API.
+
+The application preserves the original transcription separately from user edits, allowing corrections without losing the initial machine-generated result. Export formats support both document-based research workflows and subtitle workflows. Model packaging, integrity checks and platform-specific builds are central engineering concerns because speech models are substantially larger than conventional application assets.
+
+
 <img src="https://raw.githubusercontent.com/guillaumeboileaupro/InterviewScribe/main/assets/interviewscribe-logo.svg" alt="InterviewScribe logo" width="96" align="right">
 
 
@@ -295,6 +315,11 @@ Three distinct applications: railway mobility, numerical recipe calculation and 
 
 ### OnTime
 
+OnTime focuses on the practical gap between a train timetable and the moment a traveller must leave. The application combines departure information with walking time and configurable margins, turning timetable data into an actionable departure estimate.
+
+The Android implementation combines native Kotlin logic with Compose presentation and a widget. Separating journey calculations from display concerns allows the timing logic to remain distinct from notification and interface behaviour. Access to the timetable provider requires credentials, and the usefulness of the application depends on the freshness of the underlying service data.
+
+
 <img src="https://raw.githubusercontent.com/guillaumeboileaupro/OnTime/main/assets/branding/ontime-logo.svg" alt="OnTime logo" width="96" align="right">
 
 
@@ -330,6 +355,11 @@ The Kotlin domain handles departure timing, walking time and margins. The Androi
 <img alt="Mobile development" src="https://img.shields.io/badge/Mobile%20development-536878?style=flat" /> <img alt="API integration" src="https://img.shields.io/badge/API%20integration-536878?style=flat" /> <img alt="time calculations" src="https://img.shields.io/badge/time%20calculations-536878?style=flat" /> <img alt="reactive UI" src="https://img.shields.io/badge/reactive%20UI-3178C6?style=flat" /> <img alt="notifications" src="https://img.shields.io/badge/notifications-536878?style=flat" /> <img alt="widgets" src="https://img.shields.io/badge/widgets-8C477E?style=flat" />
 
 ### saponerie
+
+The application translates soap formulation into a structured numerical problem. Ingredient masses, saponification values, alkali purity, superfat and water calculation methods determine the recipe outputs. The challenge is to keep the numerical rules explicit and separate from interface behaviour.
+
+A dedicated Rust domain engine performs the calculations, while the React interface handles interaction and SQLite stores recipes. Decimal arithmetic is a deliberate choice for quantities that must remain interpretable in decimal units. Versioned ingredient data and provenance matter because a numerical result is only as trustworthy as its input values. Custom ingredient values require particular care and are not independently validated.
+
 
 <img src="https://raw.githubusercontent.com/guillaumeboileaupro/saponerie/main/assets/logo/logo.svg" alt="saponerie logo" width="96" align="right">
 
@@ -370,6 +400,11 @@ The React interface delegates numerical calculations to a Rust engine through Ta
 <img alt="Domain modelling" src="https://img.shields.io/badge/Domain%20modelling-536878?style=flat" /> <img alt="decimal arithmetic" src="https://img.shields.io/badge/decimal%20arithmetic-A15C00?style=flat" /> <img alt="numerical validation" src="https://img.shields.io/badge/numerical%20validation-347A55?style=flat" /> <img alt="IPC" src="https://img.shields.io/badge/IPC-536878?style=flat" /> <img alt="SQLite" src="https://img.shields.io/badge/SQLite-3178C6?style=flat" /> <img alt="data provenance" src="https://img.shields.io/badge/data%20provenance-536878?style=flat" /> <img alt="accessibility" src="https://img.shields.io/badge/accessibility-8C477E?style=flat" /> <img alt="E2E testing" src="https://img.shields.io/badge/E2E%20testing-347A55?style=flat" /> <img alt="native packaging" src="https://img.shields.io/badge/native%20packaging-536878?style=flat" />
 
 ### control-TV
+
+This project explores a unified local interface for television devices that expose different network protocols. Discovery, connection state and device capabilities must be handled independently of the visible remote-control interface because not every device supports the same operations.
+
+The desktop architecture combines a Tauri interface with a persistent Python protocol bridge. JSONL messages provide an explicit boundary between native application commands and network operations. This design reuses existing protocol libraries without embedding their implementation in the frontend. Actual hardware compatibility remains only partially validated.
+
 
 <img src="https://raw.githubusercontent.com/guillaumeboileaupro/control-TV/main/assets/logo.svg" alt="control-TV logo" width="96" align="right">
 
@@ -414,6 +449,11 @@ Experiments and tools for personal privacy.
 
 ### Password-generator
 
+The project explores password generation from an audio-derived entropy source. Microphone samples are collected and processed through SHA-256, with counter-based expansion used to produce candidate values. Rejection sampling addresses the bias introduced by naive modulo conversion when mapping values to a character alphabet.
+
+The native C++ application combines audio capture through ALSA, cryptographic primitives through OpenSSL and a GTK interface. It demonstrates the distinction between entropy acquisition, deterministic processing and character selection. These mechanisms do not by themselves establish cryptographic security; independent entropy and implementation audits would be needed.
+
+
 <img src="https://raw.githubusercontent.com/guillaumeboileaupro/Password-generator/main/mdp-logo.png" alt="Password-generator logo" width="96" align="right">
 
 
@@ -449,6 +489,11 @@ The experimental pipeline captures microphone noise using ALSA, processes it wit
 <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-3178C6?style=flat" /> <img alt="entropy processing" src="https://img.shields.io/badge/entropy%20processing-B74B24?style=flat" /> <img alt="hashing" src="https://img.shields.io/badge/hashing-B74B24?style=flat" /> <img alt="rejection sampling" src="https://img.shields.io/badge/rejection%20sampling-5A2582?style=flat" /> <img alt="audio capture" src="https://img.shields.io/badge/audio%20capture-007D9B?style=flat" /> <img alt="native GUI" src="https://img.shields.io/badge/native%20GUI-8C477E?style=flat" />
 
 ### privacy-broker-ops
+
+The project models privacy requests as a trackable administrative workflow rather than isolated correspondence. Organisations, request records, deadlines and status information form the basis of a local register. Templates help prepare consistent correspondence without automatically sending it.
+
+The Python implementation combines typed validation, SQLite persistence, command-line interaction and a web interface. Separating record management from message generation allows the user to review correspondence before taking action. The application is designed around local control of potentially sensitive information.
+
 
 <a href="https://github.com/guillaumeboileaupro/privacy-broker-ops">GitHub</a>
 
@@ -493,6 +538,11 @@ A shared technical approach to three different game mechanics.
 
 ### Mastermind
 
+Mastermind is a compact exercise in modelling a constraint-based game. Each guess must be compared with a hidden combination while accounting for both exact positions and matching colours in different positions, including repeated values. This makes feedback computation a distinct domain problem rather than a display concern.
+
+The local web application separates game state, rule evaluation and interaction. Its Python API, SQLite persistence and browser-based interface illustrate the construction of a small application around a well-defined algorithmic domain.
+
+
 <img src="https://raw.githubusercontent.com/guillaumeboileaupro/Mastermind/main/static/mastermind.svg" alt="Mastermind logo" width="96" align="right">
 
 
@@ -527,6 +577,11 @@ Implement code-breaking game rules and persistent game state.
 
 ### Connect-Four
 
+Connect-Four models a two-player game as successive transitions on a discrete board. A move must respect column capacity and gravity, and the resulting position must be checked for horizontal, vertical and diagonal alignments. These rules define the core computational problem.
+
+The local Python application exposes game interaction through an API and a browser-style interface. Board representation and move validation provide a practical example of matrix-based algorithms and state management.
+
+
 <img src="https://raw.githubusercontent.com/guillaumeboileaupro/Connect-Four/main/static/puissance-4.svg" alt="Connect-Four logo" width="96" align="right">
 
 
@@ -560,6 +615,11 @@ Implement two-player alignment rules and shared web/desktop gameplay.
 <img alt="Matrix algorithms" src="https://img.shields.io/badge/Matrix%20algorithms-A15C00?style=flat" /> <img alt="state transitions" src="https://img.shields.io/badge/state%20transitions-536878?style=flat" /> <img alt="rule validation" src="https://img.shields.io/badge/rule%20validation-347A55?style=flat" /> <img alt="API design" src="https://img.shields.io/badge/API%20design-536878?style=flat" /> <img alt="UI" src="https://img.shields.io/badge/UI-8C477E?style=flat" /> <img alt="testing" src="https://img.shields.io/badge/testing-347A55?style=flat" />
 
 ### Minesweeper
+
+Minesweeper is a grid-based application in which local neighbourhood information determines the visible state of the board. The domain involves representing hidden mines, counting adjacent hazards and managing the transitions associated with revealing or flagging cells.
+
+The Python application separates these rules from browser interaction and local persistence. It provides a small but concrete example of discrete spatial modelling, neighbourhood traversal and stateful application design.
+
 
 <img src="https://raw.githubusercontent.com/guillaumeboileaupro/Minesweeper/main/static/demineur.svg" alt="Minesweeper logo" width="96" align="right">
 
@@ -597,6 +657,11 @@ Implement grid exploration, mine placement and persistent statistics.
 
 ### GG-Project
 
+GG-Project explores the architecture of a self-hosted personal cloud through separate repositories for frontend, backend, shared contracts and deployment infrastructure. The application combines file management, user access, albums and other personal services behind a common interface. Its architectural challenge is coordinating these capabilities without tightly coupling their implementation.
+
+The NestJS API owns server-side access rules and persistence, while Angular provides the user-facing application. Shared TypeScript contracts reduce interface drift. MongoDB, Redis, Docker Compose and Traefik support the service architecture, with authentication, permissions and storage integrity as cross-cutting concerns. The project remains private and requires qualification before public distribution.
+
+
 <img src="assets/GG-Project-logo.svg" width="96" align="right" alt="GG-Project logo" />
 
 <img alt="Private" src="https://img.shields.io/badge/Private-536878?style=flat" /> <img alt="Angular" src="https://img.shields.io/badge/Angular-3178C6?style=flat" /> <img alt="NestJS" src="https://img.shields.io/badge/NestJS-536878?style=flat" /> <img alt="Docker" src="https://img.shields.io/badge/Docker-3178C6?style=flat" />
@@ -626,6 +691,11 @@ A self-hosted personal cloud integrating file management, photos, albums, sharin
 ## Productivity and data management
 
 ### ContactFlow
+
+ContactFlow is designed to replace repeated manual manipulation of contact spreadsheets with a controlled local workflow. Importing XLSX or CSV files involves inspecting columns, validating records and explicitly confirming the operation. Consent information is treated as part of the contact model rather than an informal note.
+
+The Angular interface communicates with a FastAPI backend, while SQLite and encrypted snapshots support local data management. Separating import preview from persistence reduces the risk of accidental or ambiguous imports. The application keeps correspondence preparation distinct from actual sending, preserving user control over communication.
+
 
 <img src="assets/ContactFlow-logo.svg" width="96" align="right" alt="ContactFlow logo" />
 

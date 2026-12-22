@@ -12,6 +12,11 @@ De la création à la qualification par les preuves : trois outils complémentai
 
 ### Forge-my-Project
 
+La création d'un dépôt implique souvent de répéter les mêmes décisions concernant les outils, les contrôles qualité et les conventions de développement. Forge transforme ces décisions en une spécification explicite grâce à un questionnaire local. Son objectif est de produire une fondation maintenable plutôt qu'une collection de fichiers génériques.
+
+La génération sépare la collecte de configuration, la validation, le rendu des templates et l'application sur le système de fichiers. Cette séparation permet d'inspecter les changements, de détecter les conflits et de restaurer les fichiers après un échec. Le projet couvre également le développement assisté par agents grâce aux instructions réutilisables, aux skills épinglés et aux contrôles de sécurité générés.
+
+
 <img src="https://raw.githubusercontent.com/guillaumeboileaupro/Forge-my-Project/main/assets/logo.svg" alt="Forge-my-Project logo" width="96" align="right">
 
 
@@ -50,6 +55,11 @@ Le questionnaire recueille les contraintes avant de générer la structure du d�
 
 ### Qualif-my-Project
 
+Qualif intervient à une autre étape du cycle logiciel : déterminer si un dépôt existant satisfait des objectifs explicites de qualité et de sécurité. Une compilation réussie ne suffit pas à qualifier un logiciel ; les évaluations sont organisées autour des risques, des constats observables et des preuves reproductibles associées à une révision du code.
+
+Le workspace Rust sépare orchestration, frontières d'exécution et persistance. Des adaptateurs propres aux langages exécutent les contrôles dans des environnements isolés, tandis que des contrats versionnés rendent les résultats comparables. Les campagnes et archives signées assurent la traçabilité des évaluations successives. L'analyse IA facultative reste consultative.
+
+
 <img src="https://raw.githubusercontent.com/guillaumeboileaupro/Qualif-my-Project/main/assets/logo.svg" alt="Qualif-my-Project logo" width="96" align="right">
 
 
@@ -87,6 +97,11 @@ Un workspace Rust orchestre les contrôles déterministes et l'assistance IA fac
 <img alt="Rust" src="https://img.shields.io/badge/Rust-3178C6?style=flat" /> <img alt="typed contracts" src="https://img.shields.io/badge/typed%20contracts-536878?style=flat" /> <img alt="sandboxing" src="https://img.shields.io/badge/sandboxing-B74B24?style=flat" /> <img alt="risk-based testing" src="https://img.shields.io/badge/risk--based%20testing-347A55?style=flat" /> <img alt="static analysis" src="https://img.shields.io/badge/static%20analysis-536878?style=flat" /> <img alt="dependency auditing" src="https://img.shields.io/badge/dependency%20auditing-347A55?style=flat" /> <img alt="cryptography" src="https://img.shields.io/badge/cryptography-B74B24?style=flat" /> <img alt="local LLM" src="https://img.shields.io/badge/local%20LLM-536878?style=flat" /> <img alt="regression testing" src="https://img.shields.io/badge/regression%20testing-5A2582?style=flat" /> <img alt="evidence provenance" src="https://img.shields.io/badge/evidence%20provenance-536878?style=flat" />
 
 ### my-skills
+
+Ce dépôt traite les instructions d'agents comme des composants d'ingénierie réutilisables. Au lieu de dupliquer des prompts longs entre projets, les skills encapsulent un workflow spécialisé, accompagné de scripts et de métadonnées. L'objectif est de faciliter la reproductibilité et la maintenance des pratiques entre dépôts.
+
+La distinction entre instructions descriptives et outils exécutables est importante : les premières transmettent le contexte et les décisions, tandis que les scripts réalisent les opérations répétables. Les mécanismes d'installation permettent d'utiliser cette collection dans différents environnements d'agents.
+
 
 <a href="https://github.com/guillaumeboileaupro/my-skills">GitHub</a>
 
@@ -247,6 +262,11 @@ Inférence locale et workflows pratiques respectueux de la confidentialité.
 
 ### InterviewScribe
 
+InterviewScribe transforme des enregistrements vocaux en contenus exploitables pour l'analyse et la correction. Il associe reconnaissance automatique de la parole locale, diarisation, horodatage et segmentation structurée. L'inférence locale réduit la dépendance aux services externes et évite de transmettre les enregistrements à une API distante.
+
+L'application conserve la transcription initiale séparément des modifications de l'utilisateur, permettant de corriger les résultats sans perdre la production originale du modèle. Les exports répondent aux usages documentaires et aux sous-titres. Le packaging des modèles, leur intégrité et les compilations multiplateformes constituent des enjeux importants en raison de la taille des modèles vocaux.
+
+
 <img src="https://raw.githubusercontent.com/guillaumeboileaupro/InterviewScribe/main/assets/interviewscribe-logo.svg" alt="InterviewScribe logo" width="96" align="right">
 
 
@@ -294,6 +314,11 @@ Trois applications distinctes : mobilité ferroviaire, calcul de recettes et pil
 
 ### OnTime
 
+OnTime traite l'écart entre un horaire ferroviaire et le moment où le voyageur doit effectivement partir. L'application combine les départs, le temps de marche et des marges configurables pour transformer les horaires en estimation exploitable du moment de départ.
+
+L'implémentation Android associe une logique Kotlin native, une interface Compose et un widget. La séparation des calculs de trajet et de l'affichage distingue les règles temporelles des notifications et de l'interface. L'accès au fournisseur d'horaires nécessite des identifiants et la pertinence des résultats dépend de la fraîcheur des données.
+
+
 <img src="https://raw.githubusercontent.com/guillaumeboileaupro/OnTime/main/assets/branding/ontime-logo.svg" alt="OnTime logo" width="96" align="right">
 
 
@@ -329,6 +354,11 @@ Le domaine Kotlin gère les horaires de départ, le temps de marche et les marge
 <img alt="Mobile development" src="https://img.shields.io/badge/Mobile%20development-536878?style=flat" /> <img alt="API integration" src="https://img.shields.io/badge/API%20integration-536878?style=flat" /> <img alt="time calculations" src="https://img.shields.io/badge/time%20calculations-536878?style=flat" /> <img alt="reactive UI" src="https://img.shields.io/badge/reactive%20UI-3178C6?style=flat" /> <img alt="notifications" src="https://img.shields.io/badge/notifications-536878?style=flat" /> <img alt="widgets" src="https://img.shields.io/badge/widgets-8C477E?style=flat" />
 
 ### saponerie
+
+L'application transforme la formulation de savon en problème numérique structuré. Les masses, indices de saponification, pureté de l'alcali, surgras et méthodes de calcul de l'eau déterminent les résultats. L'enjeu est de maintenir des règles numériques explicites et indépendantes du comportement de l'interface.
+
+Un moteur métier Rust réalise les calculs, React gère les interactions et SQLite conserve les recettes. L'arithmétique décimale est adaptée aux quantités exprimées en unités décimales. Le versionnement et la provenance des ingrédients sont essentiels : la fiabilité des résultats dépend des valeurs d'entrée. Les ingrédients personnalisés ne bénéficient pas d'une validation indépendante.
+
 
 <img src="https://raw.githubusercontent.com/guillaumeboileaupro/saponerie/main/assets/logo/logo.svg" alt="saponerie logo" width="96" align="right">
 
@@ -369,6 +399,11 @@ L'interface React délègue les calculs au moteur Rust via Tauri. L'arithmétiqu
 <img alt="Domain modelling" src="https://img.shields.io/badge/Domain%20modelling-536878?style=flat" /> <img alt="decimal arithmetic" src="https://img.shields.io/badge/decimal%20arithmetic-A15C00?style=flat" /> <img alt="numerical validation" src="https://img.shields.io/badge/numerical%20validation-347A55?style=flat" /> <img alt="IPC" src="https://img.shields.io/badge/IPC-536878?style=flat" /> <img alt="SQLite" src="https://img.shields.io/badge/SQLite-3178C6?style=flat" /> <img alt="data provenance" src="https://img.shields.io/badge/data%20provenance-536878?style=flat" /> <img alt="accessibility" src="https://img.shields.io/badge/accessibility-8C477E?style=flat" /> <img alt="E2E testing" src="https://img.shields.io/badge/E2E%20testing-347A55?style=flat" /> <img alt="native packaging" src="https://img.shields.io/badge/native%20packaging-536878?style=flat" />
 
 ### control-TV
+
+Ce projet explore une interface locale unifiée pour des téléviseurs exposant différents protocoles réseau. La découverte, l'état de connexion et les capacités des appareils doivent être traités indépendamment de la télécommande visible, car tous les appareils ne proposent pas les mêmes opérations.
+
+L'architecture de bureau combine une interface Tauri et un bridge Python persistant. Les messages JSONL définissent une frontière explicite entre commandes natives et opérations réseau. Cette conception réutilise les bibliothèques de protocoles existantes sans intégrer leur implémentation dans le frontend. La compatibilité matérielle reste partiellement validée.
+
 
 <img src="https://raw.githubusercontent.com/guillaumeboileaupro/control-TV/main/assets/logo.svg" alt="control-TV logo" width="96" align="right">
 
@@ -413,6 +448,11 @@ Expériences et outils pour la confidentialité personnelle.
 
 ### Password-generator
 
+Le projet explore la génération de mots de passe à partir d'une source d'entropie audio. Les échantillons du microphone sont traités par SHA-256, puis une expansion par compteur produit des valeurs candidates. L'échantillonnage par rejet traite le biais introduit par une conversion modulo naïve vers un alphabet de caractères.
+
+L'application C++ native combine capture ALSA, primitives OpenSSL et interface GTK. Elle illustre la distinction entre acquisition d'entropie, traitement déterministe et sélection des caractères. Ces mécanismes ne suffisent pas à établir la sécurité cryptographique : des audits indépendants de l'entropie et de l'implémentation seraient nécessaires.
+
+
 <img src="https://raw.githubusercontent.com/guillaumeboileaupro/Password-generator/main/mdp-logo.png" alt="Password-generator logo" width="96" align="right">
 
 
@@ -448,6 +488,11 @@ Le pipeline expérimental capture le bruit du microphone via ALSA, le traite ave
 <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-3178C6?style=flat" /> <img alt="entropy processing" src="https://img.shields.io/badge/entropy%20processing-B74B24?style=flat" /> <img alt="hashing" src="https://img.shields.io/badge/hashing-B74B24?style=flat" /> <img alt="rejection sampling" src="https://img.shields.io/badge/rejection%20sampling-5A2582?style=flat" /> <img alt="audio capture" src="https://img.shields.io/badge/audio%20capture-007D9B?style=flat" /> <img alt="native GUI" src="https://img.shields.io/badge/native%20GUI-8C477E?style=flat" />
 
 ### privacy-broker-ops
+
+Le projet modélise les demandes relatives à la vie privée comme un workflow administratif suivi plutôt que comme des courriers isolés. Organismes, demandes, échéances et statuts constituent un registre local. Les templates facilitent la préparation de correspondances cohérentes sans envoi automatique.
+
+L'implémentation Python associe validation typée, persistance SQLite, ligne de commande et interface web. La séparation entre gestion des dossiers et génération des messages permet de relire les correspondances avant toute action. L'application privilégie le contrôle local des informations potentiellement sensibles.
+
 
 <a href="https://github.com/guillaumeboileaupro/privacy-broker-ops">GitHub</a>
 
@@ -492,6 +537,11 @@ Une approche technique commune pour trois mécaniques de jeu différentes.
 
 ### Mastermind
 
+Mastermind constitue un exercice de modélisation d'un jeu à contraintes. Chaque proposition est comparée à une combinaison cachée en tenant compte des positions exactes, des couleurs déplacées et des valeurs répétées. Le calcul du score constitue donc un problème métier distinct de l'affichage.
+
+L'application web locale sépare état du jeu, évaluation des règles et interaction. L'API Python, la persistance SQLite et l'interface web illustrent la construction d'une petite application autour d'un domaine algorithmique défini.
+
+
 <img src="https://raw.githubusercontent.com/guillaumeboileaupro/Mastermind/main/static/mastermind.svg" alt="Mastermind logo" width="96" align="right">
 
 
@@ -526,6 +576,11 @@ Implémenter les règles du jeu de déduction et la persistance des parties.
 
 ### Connect-Four
 
+Puissance 4 modélise un jeu à deux joueurs comme une succession de transitions sur un plateau discret. Un coup respecte la capacité des colonnes et la gravité ; la position résultante doit être examinée pour détecter les alignements horizontaux, verticaux et diagonaux. Ces règles définissent le problème algorithmique central.
+
+L'application Python locale expose les interactions via une API et une interface web. La représentation du plateau et la validation des coups illustrent les algorithmes matriciels et la gestion d'état.
+
+
 <img src="https://raw.githubusercontent.com/guillaumeboileaupro/Connect-Four/main/static/puissance-4.svg" alt="Connect-Four logo" width="96" align="right">
 
 
@@ -559,6 +614,11 @@ Implémenter les règles d'alignement à deux joueurs et une interface web/deskt
 <img alt="Matrix algorithms" src="https://img.shields.io/badge/Matrix%20algorithms-A15C00?style=flat" /> <img alt="state transitions" src="https://img.shields.io/badge/state%20transitions-536878?style=flat" /> <img alt="rule validation" src="https://img.shields.io/badge/rule%20validation-347A55?style=flat" /> <img alt="API design" src="https://img.shields.io/badge/API%20design-536878?style=flat" /> <img alt="UI" src="https://img.shields.io/badge/UI-8C477E?style=flat" /> <img alt="testing" src="https://img.shields.io/badge/testing-347A55?style=flat" />
 
 ### Minesweeper
+
+Le démineur repose sur une grille dont les informations de voisinage déterminent l'état visible du plateau. Le domaine implique la représentation des mines cachées, le comptage des dangers adjacents et les transitions associées à la révélation ou au marquage des cellules.
+
+L'application Python sépare ces règles des interactions web et de la persistance locale. Elle constitue un exemple concret de modélisation spatiale discrète, de parcours de voisinage et de conception d'application à état.
+
 
 <img src="https://raw.githubusercontent.com/guillaumeboileaupro/Minesweeper/main/static/demineur.svg" alt="Minesweeper logo" width="96" align="right">
 
@@ -596,6 +656,11 @@ Implémenter l'exploration de grille, le placement des mines et les statistiques
 
 ### GG-Project
 
+GG-Project explore l'architecture d'un cloud personnel auto-hébergé à travers des dépôts distincts pour le frontend, le backend, les contrats partagés et l'infrastructure. L'application réunit gestion de fichiers, accès utilisateurs, albums et autres services personnels derrière une interface commune. L'enjeu architectural est de coordonner ces capacités sans couplage excessif.
+
+L'API NestJS porte les règles d'accès et la persistance, tandis qu'Angular fournit l'application utilisateur. Les contrats TypeScript partagés limitent les divergences d'interface. MongoDB, Redis, Docker Compose et Traefik structurent les services, avec authentification, permissions et intégrité du stockage comme préoccupations transversales. Le projet reste privé et nécessite une qualification avant publication.
+
+
 <img src="assets/GG-Project-logo.svg" width="96" align="right" alt="GG-Project logo" />
 
 <img alt="Privé" src="https://img.shields.io/badge/Priv%C3%A9-536878?style=flat" /> <img alt="Angular" src="https://img.shields.io/badge/Angular-3178C6?style=flat" /> <img alt="NestJS" src="https://img.shields.io/badge/NestJS-536878?style=flat" /> <img alt="Docker" src="https://img.shields.io/badge/Docker-3178C6?style=flat" />
@@ -625,6 +690,11 @@ Plateforme cloud personnelle auto-hébergée réunissant gestion de fichiers, ph
 ## Productivité et gestion de données
 
 ### ContactFlow
+
+ContactFlow vise à remplacer les manipulations répétées de tableurs de contacts par un workflow local contrôlé. L'import XLSX ou CSV implique l'inspection des colonnes, la validation des enregistrements et la confirmation explicite de l'opération. Le consentement fait partie du modèle de contact plutôt que d'une simple note informelle.
+
+L'interface Angular communique avec un backend FastAPI, tandis que SQLite et les instantanés chiffrés assurent la gestion locale des données. La séparation entre prévisualisation et persistance réduit les risques d'imports accidentels ou ambigus. La préparation des correspondances reste distincte de l'envoi effectif.
+
 
 <img src="assets/ContactFlow-logo.svg" width="96" align="right" alt="ContactFlow logo" />
 
