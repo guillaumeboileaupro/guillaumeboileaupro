@@ -1,141 +1,567 @@
-# Guillaume Boileau, PhD
+<img src="assets/profile-banner.svg" width="100%" alt="BOILEAU Guillaume - Data Scientist, R&amp;D Engineer, Signal Processing Expert">
 
-**Data Science | Artificial Intelligence | Software Engineering | Scientific Computing**
+**English** | [Français](PORTFOLIO.fr.md)
 
-[English](#professional-profile) · [Français](#profil-professionnel)
+I build tools to understand complex data, automate engineering work and turn numerical methods into usable software.
 
-## Professional profile
 
-I am a physicist with a PhD and experience in gravitational-wave research, statistical inference, scientific software and software engineering. My work connects mathematical modelling and data analysis with the design, implementation and qualification of software systems.
 
-### Research and professional experience
+## Build better software
 
-| Period | Institution / field | Focus |
-|---|---|---|
-| 2018-2021 | Université Côte d'Azur, ARTEMIS | PhD: separation of cosmological stochastic gravitational-wave backgrounds with LISA |
-| 2021-2023 | University of Antwerp | Postdoctoral research: Einstein Telescope and gravitational-wave data analysis |
-| 2023-2025 | Observatoire de la Côte d'Azur, Lagrange | Postdoctoral research: LISA data processing and astrophysical catalogues |
-| Since 2025 | Software engineering and applied AI | Software architecture, data processing, automation and qualification |
+From project creation to evidence-based qualification: three complementary tools for the software lifecycle.
 
-### Technical expertise
+### [Forge-my-Project]
 
-| Domain | Methods and technologies |
-|---|---|
-| Statistics and Data Science | Bayesian inference, MCMC, Fisher information, uncertainty quantification, statistical modelling, spectral analysis, time series |
-| Scientific computing | Numerical simulation, cosmology, astrophysical populations, gravitational-wave backgrounds, noise modelling, catalogue processing |
-| AI and ML | Machine learning experimentation, local language models, document extraction, agent workflows, speech transcription |
-| Algorithms and HPC | Parallel algorithms, adaptive partitioning, distributed workloads, Slurm, HTCondor, CPU/GPU research |
-| Software engineering | Python, Rust, C++, TypeScript, JavaScript, Kotlin, Bash, SQL; modular architecture, APIs, desktop and mobile applications |
-| Application development | FastAPI, Angular, React, NestJS, Tauri, Android Compose, pywebview |
-| Data infrastructure | SQLite, PostgreSQL, MongoDB, Redis, data pipelines and validation |
-| DevOps and quality | Git, GitHub Actions, GitLab CI/CD, Docker, Linux, automated tests, dependency auditing, secret detection, reproducible builds |
-| Research communication | LaTeX, scientific figures, technical specifications, research documentation |
+<img src="https://raw.githubusercontent.com/guillaumeboileaupro/Forge-my-Project/main/assets/logo.svg" alt="Forge-my-Project logo" width="96" align="right">(https://github.com/guillaumeboileaupro/Forge-my-Project)
 
-### Research and Data Science
 
-My gravitational-wave research addresses the separation of overlapping signals and instrumental noise, inference of physical parameters and the characterisation of detector sensitivity. This combines statistical estimation, numerical modelling, signal processing and scientific computing.
+**Data and flows:** Project constraints, templates, generated configuration and rollback snapshots.
 
-| Public project | Research focus |
-|---|---|
-| [Spectral-separation-and-Omega_0](https://github.com/guillaumeboileaupro/Spectral-separation-and-Omega_0) | Stochastic gravitational-wave background and spectral separation |
-| [Cosmological_model](https://github.com/guillaumeboileaupro/Cosmological_model) | Cosmological modelling |
-| [presidentielle-2027-polls](https://github.com/guillaumeboileaupro/presidentielle-2027-polls) | Python pipeline for collecting, normalising, analysing and visualising public polling data; experimental ML |
+[Source code](https://github.com/guillaumeboileaupro/Forge-my-Project) · [Releases and downloads](https://github.com/guillaumeboileaupro/Forge-my-Project/releases)
 
-Research topics also include LISA and Einstein Telescope noise budgets, null streams, astrophysical foregrounds, white dwarf populations, EMRIs, phase transitions and catalogue processing. Non-public research material is not distributed here.
 
-### Software engineering, AI and qualification
+![Python](https://img.shields.io/badge/Python-007D9B?style=flat) ![DevSecOps](https://img.shields.io/badge/DevSecOps-5A2582?style=flat) ![CI/CD](https://img.shields.io/badge/CI%2FCD-347A55?style=flat) ![Git](https://img.shields.io/badge/Git-766F08?style=flat) ![Security](https://img.shields.io/badge/Security-007D9B?style=flat)
 
-| Project | Purpose and technical approach | Status / documentation |
-|---|---|---|
-| [Forge-my-Project](https://github.com/guillaumeboileaupro/Forge-my-Project) | Local Python project scaffolding, configurable architecture, agent instructions, security checks, CI and hooks; controlled file generation and rollback | [Source and installation](https://github.com/guillaumeboileaupro/Forge-my-Project#demarrage) |
-| [Qualif-my-Project](https://github.com/guillaumeboileaupro/Qualif-my-Project) | Risk-based software qualification, Rust workspace, Docker isolation, SQLite, versioned JSON Schema contracts, deterministic checks and optional agent assistance | [Development plan](https://github.com/guillaumeboileaupro/Qualif-my-Project/blob/main/DEV_PLAN.md); in development |
-| [RALPS](https://github.com/guillaumeboileaupro/RALPS) | Recursive Adaptive Linear-Logarithmic Parallel Sort: distribution-aware partitioning, histograms, prefix sums and recursive load balancing | [Method](https://github.com/guillaumeboileaupro/RALPS/blob/main/METHOD.md); research, no established performance advantage |
-| [my-skills](https://github.com/guillaumeboileaupro/my-skills) | Reusable agent skills, executable helpers and shared installation for Codex and Claude | Source and installation |
-| [InterviewScribe](https://github.com/guillaumeboileaupro/InterviewScribe) | Local Whisper transcription, speaker separation, editable transcripts and multiple export formats | [Releases](https://github.com/guillaumeboileaupro/InterviewScribe/releases); Windows, Linux and Android packages, with platform validation limits |
+Generate secure, reproducible project foundations from a configurable questionnaire.
 
-### Applications and utilities
+The questionnaire captures project constraints before generating the repository structure, configuration, agent instructions and quality checks. Controlled writes, backups and rollback protect existing files. It runs locally without an embedded AI model.
 
-| Project | Technical focus |
-|---|---|
-| [OnTime](https://github.com/guillaumeboileaupro/OnTime) | Android, Kotlin, Compose, SNCF departures, widgets and reminders |
-| [La Saponnerie](https://github.com/guillaumeboileaupro/saponerie) | Rust numerical engine, decimal arithmetic, Tauri 2, React, TypeScript, SQLite and recipe management; [releases](https://github.com/guillaumeboileaupro/saponerie/releases) |
-| [control-TV](https://github.com/guillaumeboileaupro/control-TV) | Local Google TV remote, Python transport layer, Tauri, TypeScript and Android; hardware validation remains partial |
-| [Password-generator](https://github.com/guillaumeboileaupro/Password-generator) | C++, GTK 3, OpenSSL, ALSA and rejection sampling; experimental entropy design, not an independently audited security product |
-| [privacy-broker-ops](https://github.com/guillaumeboileaupro/privacy-broker-ops) | Python, FastAPI, SQLite, Pydantic and Typer; local privacy request tracking and human-reviewed drafts |
-| [Mastermind](https://github.com/guillaumeboileaupro/Mastermind) | Game logic, FastAPI, SQLite, web interface and Ubuntu desktop packaging |
-| [Connect-Four](https://github.com/guillaumeboileaupro/Connect-Four) | Two-player game, shared web/desktop architecture and persistence |
-| [Minesweeper](https://github.com/guillaumeboileaupro/Minesweeper) | Grid algorithms, configurable difficulty, persistent statistics and responsive interface |
+**Architecture:** Python server / questionnaire UI / validation / templates / controlled filesystem writes
 
-### Additional repositories and learning material
 
-[Forge-my-Project-clean](https://github.com/guillaumeboileaupro/Forge-my-Project-clean) is a related Forge repository, not a separate flagship product. [ECC](https://github.com/guillaumeboileaupro/ECC) contains upstream third-party material. The following repositories are educational material, not original research or flagship products: [Python testing](https://github.com/guillaumeboileaupro/4425126-testing-python), [Flask testing](https://github.com/guillaumeboileaupro/4425126-testing-python-flask), [Django testing](https://github.com/guillaumeboileaupro/4425126-testing-python-django), [Maintainable Python card game](https://github.com/guillaumeboileaupro/ecrivez-du-code-python-maintenable-jeu-de-carte).
+**Data:** Project constraints, generated configuration, rollback snapshots.
+
+**Release:** [v2.0.0](https://github.com/guillaumeboileaupro/Forge-my-Project/releases/tag/v2.0.0) - VS Code (.vsix)
+
+
+**Skills:**
+
+![Software architecture](https://img.shields.io/badge/Software%20architecture-5A2582?style=flat) ![secure scaffolding](https://img.shields.io/badge/secure%20scaffolding-5A2582?style=flat) ![rollback](https://img.shields.io/badge/rollback-5A2582?style=flat) ![CI configuration](https://img.shields.io/badge/CI%20configuration-5A2582?style=flat)
+
+
+
+### [Qualif-my-Project]
+
+<img src="https://raw.githubusercontent.com/guillaumeboileaupro/Qualif-my-Project/main/assets/logo.svg" alt="Qualif-my-Project logo" width="96" align="right">(https://github.com/guillaumeboileaupro/Qualif-my-Project)
+
+
+**Data and flows:** Versioned JSON findings, risk assessments and evidence persisted in SQLite.
+
+[Source code](https://github.com/guillaumeboileaupro/Qualif-my-Project) · [Releases and downloads](https://github.com/guillaumeboileaupro/Qualif-my-Project/releases)
+
+
+![Rust](https://img.shields.io/badge/Rust-007D9B?style=flat) ![Docker](https://img.shields.io/badge/Docker-5A2582?style=flat) ![SQLite](https://img.shields.io/badge/SQLite-347A55?style=flat) ![Software testing](https://img.shields.io/badge/Software%20testing-766F08?style=flat) ![AI agents](https://img.shields.io/badge/AI%20agents-007D9B?style=flat)
+
+Assess software quality and risks using reproducible checks and evidence; under development.
+
+A Rust workspace coordinates deterministic checks and optional AI assistance. Docker isolates execution, versioned contracts structure results and SQLite stores evidence. The objective is to assess risks rather than merely count lint warnings.
+
+**Architecture:** Rust workspace / versioned contracts / host gateway / Docker adapters / SQLite
+
+
+**Data:** Versioned JSON findings and SQLite evidence.
+
+**Release:** No published GitHub release.
+
+
+**Skills:**
+
+![Risk-based qualification](https://img.shields.io/badge/Risk--based%20qualification-5A2582?style=flat) ![isolation](https://img.shields.io/badge/isolation-5A2582?style=flat) ![contract design](https://img.shields.io/badge/contract%20design-5A2582?style=flat) ![DevSecOps](https://img.shields.io/badge/DevSecOps-5A2582?style=flat)
+
+
+
+### my-skills
+
+<a href="https://github.com/guillaumeboileaupro/my-skills">GitHub</a>
+
+<img src="https://raw.githubusercontent.com/guillaumeboileaupro/my-skills/main/assets/branding/my-skills-logo.svg" alt="my-skills logo" width="96" align="right">
+
+
+**Data and flows:** SKILL.md instructions, metadata and executable scripts.
+
+[Source code](https://github.com/guillaumeboileaupro/my-skills) · [Releases and downloads](https://github.com/guillaumeboileaupro/my-skills/releases)
+
+
+![Codex](https://img.shields.io/badge/Codex-007D9B?style=flat) ![Claude](https://img.shields.io/badge/Claude-5A2582?style=flat) ![Automation](https://img.shields.io/badge/Automation-347A55?style=flat)
+
+Share reusable instructions and executable workflows for coding agents.
+
+This repository provides reusable skill definitions and executable helpers for Codex and Claude. It complements Forge's project setup and Qualif's assessment workflows without being a separate application.
+
+**Architecture:** Skill directories / executable helpers / installation scripts
+
+
+**Data:** Skill metadata and executable scripts.
+
+**Release:** No published GitHub release.
+
+
+**Skills:**
+
+![Agent workflow design](https://img.shields.io/badge/Agent%20workflow%20design-5A2582?style=flat) ![reusable tooling](https://img.shields.io/badge/reusable%20tooling-5A2582?style=flat) ![automation](https://img.shields.io/badge/automation-5A2582?style=flat)
+
 
 ---
 
-## Profil professionnel
+## Explore data and the Universe
 
-Docteur en physique, je travaille à l'intersection de la Data Science, de l'intelligence artificielle, du calcul scientifique et de l'ingénierie logicielle. Mon parcours associe la modélisation mathématique, l'analyse statistique de données complexes et la conception de logiciels qualifiables.
+From gravitational-wave spectra to public polling data: extracting information from complex observations.
 
-### Parcours
+### Spectral-separation-and-Omega_0
 
-| Période | Institution / domaine | Travaux |
+<a href="https://github.com/guillaumeboileaupro/Spectral-separation-and-Omega_0">GitHub</a>
+
+
+**Data and flows:** Spectral models and stochastic-background parameters.
+
+[Source code](https://github.com/guillaumeboileaupro/Spectral-separation-and-Omega_0) · [Releases and downloads](https://github.com/guillaumeboileaupro/Spectral-separation-and-Omega_0/releases)
+
+
+![Bayesian inference](https://img.shields.io/badge/Bayesian%20inference-007D9B?style=flat) ![MCMC](https://img.shields.io/badge/MCMC-5A2582?style=flat) ![Spectral analysis](https://img.shields.io/badge/Spectral%20analysis-347A55?style=flat) ![LISA](https://img.shields.io/badge/LISA-766F08?style=flat)
+
+Estimate stochastic gravitational-wave backgrounds and separate overlapping spectral contributions.
+
+**Architecture:** Scientific source repository; component layout not yet verified
+
+
+**Data:** Spectral models and stochastic-background parameters.
+
+**Release:** No published GitHub release.
+
+
+**Skills:**
+
+![Spectral separation and stochastic background research](https://img.shields.io/badge/Spectral%20separation%20and%20stochastic%20background%20research-5A2582?style=flat)
+
+
+
+### Cosmological_model
+
+<a href="https://github.com/guillaumeboileaupro/Cosmological_model">GitHub</a>
+
+
+**Data and flows:** Cosmological model parameters and numerical predictions.
+
+[Source code](https://github.com/guillaumeboileaupro/Cosmological_model) · [Releases and downloads](https://github.com/guillaumeboileaupro/Cosmological_model/releases)
+
+
+![Cosmology](https://img.shields.io/badge/Cosmology-007D9B?style=flat) ![Numerical modelling](https://img.shields.io/badge/Numerical%20modelling-5A2582?style=flat) ![Gravitational waves](https://img.shields.io/badge/Gravitational%20waves-347A55?style=flat)
+
+Model cosmological gravitational-wave sources and investigate parameter sensitivity.
+
+**Architecture:** Scientific source repository; component layout not yet verified
+
+
+**Data:** Cosmological parameters and numerical predictions.
+
+**Release:** No published GitHub release.
+
+
+**Skills:**
+
+![Cosmological modelling](https://img.shields.io/badge/Cosmological%20modelling-5A2582?style=flat)
+
+
+
+### presidentielle-2027-polls
+
+<a href="https://github.com/guillaumeboileaupro/presidentielle-2027-polls">GitHub</a>
+
+<img src="https://raw.githubusercontent.com/guillaumeboileaupro/presidentielle-2027-polls/main/src/presidentielle2027/dashboard/assets/logo-placeholder.svg" alt="presidentielle-2027-polls logo" width="96" align="right">
+
+
+
+[Source code](https://github.com/guillaumeboileaupro/presidentielle-2027-polls) · [Releases and downloads](https://github.com/guillaumeboileaupro/presidentielle-2027-polls/releases)
+
+
+![Python](https://img.shields.io/badge/Python-007D9B?style=flat) ![Statistics](https://img.shields.io/badge/Statistics-5A2582?style=flat) ![Data engineering](https://img.shields.io/badge/Data%20engineering-347A55?style=flat) ![Visualisation](https://img.shields.io/badge/Visualisation-766F08?style=flat)
+
+Collect, normalise and analyse public French presidential polling data.
+
+The pipeline separates collection of public polls, normalisation, database storage, statistical analysis and visualisation. Experimental models are distinct from raw observations; forecasts are not established results.
+
+
+
+
+**Release:** No published GitHub release.
+
+**Languages and technologies:** Python, SQLAlchemy, SQLite, Alembic, Typer, Streamlit, notebooks.
+
+**Data model and datasets:** Raw Wikipedia/MediaWiki and XLSX sources; normalised CSV; historical 2022 polls and results, 2024 legislative bloc results, representativity factors. Relational entities: sources, polling companies, polls, scenarios, candidates, results, adjustments, model runs, estimates and ingestion logs.
+
+**Architecture and design choices:** Separate ingestion, extraction, persistence, analytics, adjustments, ML and dashboard modules preserve provenance. Weighted averages, recency/sample-size weighting, smoothing and house effects support exploratory analysis; historical corrections and ML backtesting remain experimental. The dashboard prefers SQLite and falls back to CSV or explicitly fictitious sample data.
+
+**Applied skills:**
+
+![ETL](https://img.shields.io/badge/ETL-5A2582?style=flat) ![web scraping](https://img.shields.io/badge/web%20scraping-5A2582?style=flat) ![relational modelling](https://img.shields.io/badge/relational%20modelling-5A2582?style=flat) ![data lineage](https://img.shields.io/badge/data%20lineage-5A2582?style=flat) ![statistical weighting](https://img.shields.io/badge/statistical%20weighting-5A2582?style=flat) ![time-series smoothing](https://img.shields.io/badge/time--series%20smoothing-5A2582?style=flat) ![bias estimation](https://img.shields.io/badge/bias%20estimation-5A2582?style=flat) ![uncertainty analysis](https://img.shields.io/badge/uncertainty%20analysis-5A2582?style=flat) ![ML feature engineering](https://img.shields.io/badge/ML%20feature%20engineering-5A2582?style=flat) ![backtesting](https://img.shields.io/badge/backtesting-5A2582?style=flat) ![visualisation](https://img.shields.io/badge/visualisation-5A2582?style=flat)
+
+
+---
+
+## Push computational limits
+
+Adaptive partitioning, parallel execution and experimental performance evaluation.
+
+### RALPS
+
+<a href="https://github.com/guillaumeboileaupro/RALPS">GitHub</a>
+
+<img src="https://raw.githubusercontent.com/guillaumeboileaupro/RALPS/d22e76a47f492e188509e7af68b2062ef68cc872/assets/branding/rapls-logo.svg" alt="RALPS logo" width="96" align="right">
+
+
+
+[Source code](https://github.com/guillaumeboileaupro/RALPS) · [Releases and downloads](https://github.com/guillaumeboileaupro/RALPS/releases)
+
+
+![Rust](https://img.shields.io/badge/Rust-007D9B?style=flat) ![Parallel algorithms](https://img.shields.io/badge/Parallel%20algorithms-5A2582?style=flat) ![HPC](https://img.shields.io/badge/HPC-347A55?style=flat) ![Benchmarking](https://img.shields.io/badge/Benchmarking-766F08?style=flat)
+
+Investigate adaptive parallel sorting using linear and logarithmic partitions; performance advantage not established.
+
+The method profiles the input distribution, combines linear and geometric boundaries, counts elements per partition and uses prefix sums to redistribute them. Overloaded partitions are recursively subdivided. CPU and GPU performance must be established through comparative benchmarks.
+
+
+
+
+**Release:** No published GitHub release.
+
+**Languages and technologies:** Rust, Cargo, CPU parallelism, Python analytical experiments; CUDA planned.
+
+**Data model and datasets:** Synthetic numeric arrays, uniform and skewed distributions, linear/geometric histograms, partition counts, worker offsets and timings.
+
+**Architecture and design choices:** Bounds reduction feeds a union of linear and geometric grids. Exact counts support partition scoring, prefix sums and disjoint scatter. Recursive refinement and independent leaf sorting avoid a comparative merge. Sequential and parallel recursion exist; GPU device code is not implemented. Initial measurements report about 5x scaling with 12 workers on 6 cores, but only parity with single-thread Rust standard sorting.
+
+**Applied skills:**
+
+![Algorithm design](https://img.shields.io/badge/Algorithm%20design-5A2582?style=flat) ![numerical distributions](https://img.shields.io/badge/numerical%20distributions-5A2582?style=flat) ![parallel histograms](https://img.shields.io/badge/parallel%20histograms-5A2582?style=flat) ![prefix sums](https://img.shields.io/badge/prefix%20sums-5A2582?style=flat) ![memory traffic](https://img.shields.io/badge/memory%20traffic-5A2582?style=flat) ![load balancing](https://img.shields.io/badge/load%20balancing-5A2582?style=flat) ![recursion](https://img.shields.io/badge/recursion-5A2582?style=flat) ![correctness invariants](https://img.shields.io/badge/correctness%20invariants-5A2582?style=flat) ![experimental benchmarking](https://img.shields.io/badge/experimental%20benchmarking-5A2582?style=flat)
+
+
+---
+
+## Make AI useful
+
+Local inference with practical, privacy-conscious workflows.
+
+### [InterviewScribe]
+
+<img src="https://raw.githubusercontent.com/guillaumeboileaupro/InterviewScribe/main/assets/interviewscribe-logo.svg" alt="InterviewScribe logo" width="96" align="right">(https://github.com/guillaumeboileaupro/InterviewScribe)
+
+
+**Data and flows:** Audio, raw transcripts, edited transcripts, speaker labels and export files.
+
+[Source code](https://github.com/guillaumeboileaupro/InterviewScribe) · [Releases and downloads](https://github.com/guillaumeboileaupro/InterviewScribe/releases)
+
+
+![Whisper](https://img.shields.io/badge/Whisper-007D9B?style=flat) ![Speech processing](https://img.shields.io/badge/Speech%20processing-5A2582?style=flat) ![Local AI](https://img.shields.io/badge/Local%20AI-347A55?style=flat)
+
+Transcribe interviews locally, distinguish speakers, edit and export transcripts.
+
+Audio is processed locally with Whisper. The raw transcript is preserved separately from corrections, and the desktop workflow supports speaker separation and multiple export formats. Packages exist for Linux, Windows and Android, with incomplete device validation.
+
+**Architecture:** Audio input / local Whisper inference / speaker separation / editing / export
+
+
+**Data:** Audio, raw and edited transcripts, speaker labels.
+
+**Release:** [v0.3.0](https://github.com/guillaumeboileaupro/InterviewScribe/releases/tag/v0.3.0) - Linux (.deb), Windows (.exe), Android ARM64 (.apk), SHA-256
+
+
+**Skills:**
+
+![Speech processing](https://img.shields.io/badge/Speech%20processing-5A2582?style=flat) ![local inference](https://img.shields.io/badge/local%20inference-5A2582?style=flat) ![privacy](https://img.shields.io/badge/privacy-5A2582?style=flat) ![cross-platform distribution](https://img.shields.io/badge/cross--platform%20distribution-5A2582?style=flat)
+
+[Releases](https://github.com/guillaumeboileaupro/InterviewScribe/releases)
+
+
+---
+
+## Everyday engineering
+
+Three distinct applications: railway mobility, numerical recipe calculation and connected-device control.
+
+### [OnTime]
+
+<img src="https://raw.githubusercontent.com/guillaumeboileaupro/OnTime/main/assets/branding/ontime-logo.svg" alt="OnTime logo" width="96" align="right">(https://github.com/guillaumeboileaupro/OnTime)
+
+
+**Data and flows:** Train schedules, departure times, walking durations and user margins.
+
+[Source code](https://github.com/guillaumeboileaupro/OnTime) · [Releases and downloads](https://github.com/guillaumeboileaupro/OnTime/releases)
+
+
+![Kotlin](https://img.shields.io/badge/Kotlin-007D9B?style=flat) ![Android](https://img.shields.io/badge/Android-5A2582?style=flat) ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-347A55?style=flat) ![REST API](https://img.shields.io/badge/REST%20API-766F08?style=flat)
+
+Provide railway departure information, reminders and widgets on Android.
+
+The Kotlin domain handles departure timing, walking time and margins. The Android Compose interface presents train information and widgets; live data requires an API key.
+
+**Architecture:** Kotlin domain / Android Compose app / train data / widgets
+
+
+**Data:** Train schedules, walking durations and margins.
+
+**Release:** No published GitHub release.
+
+
+**Skills:**
+
+![Mobile architecture](https://img.shields.io/badge/Mobile%20architecture-5A2582?style=flat) ![temporal logic](https://img.shields.io/badge/temporal%20logic-5A2582?style=flat) ![API integration](https://img.shields.io/badge/API%20integration-5A2582?style=flat)
+
+
+### [saponerie]
+
+<img src="https://raw.githubusercontent.com/guillaumeboileaupro/saponerie/main/assets/logo/logo.svg" alt="saponerie logo" width="96" align="right">(https://github.com/guillaumeboileaupro/saponerie)
+
+
+**Data and flows:** Recipe ingredients, quantities, saponification parameters and saved recipes.
+
+[Source code](https://github.com/guillaumeboileaupro/saponerie) · [Releases and downloads](https://github.com/guillaumeboileaupro/saponerie/releases)
+
+
+![Rust](https://img.shields.io/badge/Rust-007D9B?style=flat) ![Tauri](https://img.shields.io/badge/Tauri-5A2582?style=flat) ![React](https://img.shields.io/badge/React-347A55?style=flat) ![TypeScript](https://img.shields.io/badge/TypeScript-766F08?style=flat) ![SQLite](https://img.shields.io/badge/SQLite-007D9B?style=flat)
+
+Calculate soap recipes with a dedicated decimal arithmetic engine.
+
+The React interface delegates numerical calculations to a Rust engine through Tauri. Decimal arithmetic avoids unnecessary floating-point rounding in recipe calculations; SQLite stores recipes. Safety-related calculation rules still require qualification.
+
+**Architecture:** React UI / Tauri boundary / Rust decimal engine / SQLite
+
+
+**Data:** Ingredients, quantities and saved recipes.
+
+**Release:** [v0.1.2](https://github.com/guillaumeboileaupro/saponerie/releases/tag/v0.1.2) - Linux (.deb), Windows (.exe); Android v0.1.1
+
+
+**Skills:**
+
+![Numerical modelling](https://img.shields.io/badge/Numerical%20modelling-5A2582?style=flat) ![domain separation](https://img.shields.io/badge/domain%20separation-5A2582?style=flat) ![persistence](https://img.shields.io/badge/persistence-5A2582?style=flat) ![packaging](https://img.shields.io/badge/packaging-5A2582?style=flat)
+
+[Releases](https://github.com/guillaumeboileaupro/saponerie/releases)
+
+
+### [control-TV]
+
+<img src="https://raw.githubusercontent.com/guillaumeboileaupro/control-TV/main/assets/logo.svg" alt="control-TV logo" width="96" align="right">(https://github.com/guillaumeboileaupro/control-TV)
+
+
+**Data and flows:** Device discovery, control commands and JSON-lines messages.
+
+[Source code](https://github.com/guillaumeboileaupro/control-TV) · [Releases and downloads](https://github.com/guillaumeboileaupro/control-TV/releases)
+
+
+![Python](https://img.shields.io/badge/Python-007D9B?style=flat) ![TypeScript](https://img.shields.io/badge/TypeScript-5A2582?style=flat) ![Tauri](https://img.shields.io/badge/Tauri-347A55?style=flat) ![IPC](https://img.shields.io/badge/IPC-766F08?style=flat) ![Cast](https://img.shields.io/badge/Cast-007D9B?style=flat)
+
+Control compatible televisions and Cast devices locally; hardware validation remains partial.
+
+The TypeScript interface communicates through Tauri and a JSON-lines bridge with a persistent Python control process. Cast and Android TV transports are separated from the UI; hardware support is only partially validated.
+
+**Architecture:** TypeScript UI / Tauri / JSON bridge / Python control service / Cast transport
+
+
+**Data:** Device discovery and JSON-lines commands.
+
+**Release:** No published GitHub release.
+
+
+**Skills:**
+
+![IPC](https://img.shields.io/badge/IPC-5A2582?style=flat) ![protocol integration](https://img.shields.io/badge/protocol%20integration-5A2582?style=flat) ![hardware validation](https://img.shields.io/badge/hardware%20validation-5A2582?style=flat) ![diagnostics](https://img.shields.io/badge/diagnostics-5A2582?style=flat)
+
+
+---
+
+## Privacy and security
+
+Experiments and tools for personal privacy.
+
+### [Password-generator]
+
+<img src="https://raw.githubusercontent.com/guillaumeboileaupro/Password-generator/main/mdp-logo.png" alt="Password-generator logo" width="96" align="right">(https://github.com/guillaumeboileaupro/Password-generator)
+
+
+**Data and flows:** Microphone samples, hash output and character selection.
+
+[Source code](https://github.com/guillaumeboileaupro/Password-generator) · [Releases and downloads](https://github.com/guillaumeboileaupro/Password-generator/releases)
+
+
+![C++](https://img.shields.io/badge/C%2B%2B-007D9B?style=flat) ![GTK](https://img.shields.io/badge/GTK-5A2582?style=flat) ![ALSA](https://img.shields.io/badge/ALSA-347A55?style=flat) ![SHA-256](https://img.shields.io/badge/SHA--256-766F08?style=flat)
+
+Explore password generation from audio-derived entropy; not independently security audited.
+
+The experimental pipeline captures microphone noise using ALSA, processes it with SHA-256 and uses rejection sampling to select characters. The GTK interface exposes generation; this is not proof of cryptographic entropy quality.
+
+**Architecture:** GTK UI / ALSA capture / SHA-256 / rejection sampling
+
+
+**Data:** Audio samples and hash output.
+
+**Release:** No published GitHub release.
+
+
+**Skills:**
+
+![C++](https://img.shields.io/badge/C%2B%2B-5A2582?style=flat) ![audio acquisition](https://img.shields.io/badge/audio%20acquisition-5A2582?style=flat) ![sampling algorithms; experimental security design](https://img.shields.io/badge/sampling%20algorithms%3B%20experimental%20security%20design-5A2582?style=flat)
+
+
+
+### privacy-broker-ops
+
+<a href="https://github.com/guillaumeboileaupro/privacy-broker-ops">GitHub</a>
+
+
+**Data and flows:** Request records, statuses and correspondence drafts.
+
+[Source code](https://github.com/guillaumeboileaupro/privacy-broker-ops) · [Releases and downloads](https://github.com/guillaumeboileaupro/privacy-broker-ops/releases)
+
+
+![Python](https://img.shields.io/badge/Python-007D9B?style=flat) ![FastAPI](https://img.shields.io/badge/FastAPI-5A2582?style=flat) ![SQLite](https://img.shields.io/badge/SQLite-347A55?style=flat) ![Pydantic](https://img.shields.io/badge/Pydantic-766F08?style=flat)
+
+Track privacy requests locally and prepare drafts for human review.
+
+A local CLI and dashboard organise privacy requests, statuses and draft correspondence. Pydantic validates records, SQLite stores them and Jinja2 renders drafts without automatic sending.
+
+**Architecture:** Typer CLI / FastAPI dashboard / Pydantic models / SQLite / Jinja2
+
+
+**Data:** Privacy requests and correspondence drafts.
+
+**Release:** No published GitHub release.
+
+
+**Skills:**
+
+![API design](https://img.shields.io/badge/API%20design-5A2582?style=flat) ![workflow automation](https://img.shields.io/badge/workflow%20automation-5A2582?style=flat) ![data modelling](https://img.shields.io/badge/data%20modelling-5A2582?style=flat) ![privacy](https://img.shields.io/badge/privacy-5A2582?style=flat)
+
+
+---
+
+## Game laboratory
+
+A shared technical approach to three different game mechanics.
+
+### [Mastermind]
+
+<img src="https://raw.githubusercontent.com/guillaumeboileaupro/Mastermind/main/static/mastermind.svg" alt="Mastermind logo" width="96" align="right">(https://github.com/guillaumeboileaupro/Mastermind)
+
+
+**Data and flows:** Secret combinations, guesses and feedback.
+
+[Source code](https://github.com/guillaumeboileaupro/Mastermind) · [Releases and downloads](https://github.com/guillaumeboileaupro/Mastermind/releases)
+
+
+![Python](https://img.shields.io/badge/Python-007D9B?style=flat) ![FastAPI](https://img.shields.io/badge/FastAPI-5A2582?style=flat) ![JavaScript](https://img.shields.io/badge/JavaScript-347A55?style=flat) ![SQLite](https://img.shields.io/badge/SQLite-766F08?style=flat)
+
+Implement code-breaking game rules and persistent game state.
+
+**Architecture:** HTML/CSS/JS / FastAPI / SQLite / pywebview
+
+
+**Data:** Secret combinations and feedback.
+
+**Release:** No published GitHub release.
+
+
+**Skills:**
+
+![Game logic](https://img.shields.io/badge/Game%20logic-5A2582?style=flat) ![full-stack development](https://img.shields.io/badge/full--stack%20development-5A2582?style=flat) ![persistence](https://img.shields.io/badge/persistence-5A2582?style=flat) ![desktop packaging](https://img.shields.io/badge/desktop%20packaging-5A2582?style=flat)
+
+
+
+### [Connect-Four]
+
+<img src="https://raw.githubusercontent.com/guillaumeboileaupro/Connect-Four/main/static/puissance-4.svg" alt="Connect-Four logo" width="96" align="right">(https://github.com/guillaumeboileaupro/Connect-Four)
+
+
+**Data and flows:** Board state, moves and winning alignments.
+
+[Source code](https://github.com/guillaumeboileaupro/Connect-Four) · [Releases and downloads](https://github.com/guillaumeboileaupro/Connect-Four/releases)
+
+
+![Python](https://img.shields.io/badge/Python-007D9B?style=flat) ![FastAPI](https://img.shields.io/badge/FastAPI-5A2582?style=flat) ![JavaScript](https://img.shields.io/badge/JavaScript-347A55?style=flat) ![SQLite](https://img.shields.io/badge/SQLite-766F08?style=flat)
+
+Implement two-player alignment rules and shared web/desktop gameplay.
+
+**Architecture:** HTML/CSS/JS / FastAPI / SQLite / pywebview
+
+
+**Data:** Board state and moves.
+
+**Release:** No published GitHub release.
+
+
+**Skills:**
+
+![Game logic](https://img.shields.io/badge/Game%20logic-5A2582?style=flat) ![full-stack development](https://img.shields.io/badge/full--stack%20development-5A2582?style=flat) ![persistence](https://img.shields.io/badge/persistence-5A2582?style=flat) ![desktop packaging](https://img.shields.io/badge/desktop%20packaging-5A2582?style=flat)
+
+
+
+### [Minesweeper]
+
+<img src="https://raw.githubusercontent.com/guillaumeboileaupro/Minesweeper/main/static/demineur.svg" alt="Minesweeper logo" width="96" align="right">(https://github.com/guillaumeboileaupro/Minesweeper)
+
+
+**Data and flows:** Mine placement, revealed cells, flags and game state.
+
+[Source code](https://github.com/guillaumeboileaupro/Minesweeper) · [Releases and downloads](https://github.com/guillaumeboileaupro/Minesweeper/releases)
+
+
+![Python](https://img.shields.io/badge/Python-007D9B?style=flat) ![FastAPI](https://img.shields.io/badge/FastAPI-5A2582?style=flat) ![JavaScript](https://img.shields.io/badge/JavaScript-347A55?style=flat) ![SQLite](https://img.shields.io/badge/SQLite-766F08?style=flat)
+
+Implement grid exploration, mine placement and persistent statistics.
+
+**Architecture:** HTML/CSS/JS / FastAPI / SQLite / pywebview
+
+
+**Data:** Mine locations and revealed cells.
+
+**Release:** No published GitHub release.
+
+
+**Skills:**
+
+![Game logic](https://img.shields.io/badge/Game%20logic-5A2582?style=flat) ![full-stack development](https://img.shields.io/badge/full--stack%20development-5A2582?style=flat) ![persistence](https://img.shields.io/badge/persistence-5A2582?style=flat) ![desktop packaging](https://img.shields.io/badge/desktop%20packaging-5A2582?style=flat)
+
+
+## Personal cloud and distributed architecture
+
+### GG-Project
+
+![Private](https://img.shields.io/badge/Status-Private-766F08?style=flat) ![Angular](https://img.shields.io/badge/Angular-007D9B?style=flat) ![NestJS](https://img.shields.io/badge/NestJS-007D9B?style=flat) ![Docker](https://img.shields.io/badge/Docker-007D9B?style=flat)
+
+A self-hosted personal cloud integrating file management, photos, albums, sharing, calendar and mail. The aim is to retain control over storage and deployment rather than rely on a centralised platform. File management includes configurable volume redundancy and SHA-256 integrity verification. Optional AI photo analysis is supported through a separate service interface.
+
+| Repository | Responsibility | Skills |
 |---|---|---|
-| 2018-2021 | Université Côte d'Azur, ARTEMIS | Doctorat : séparation des fonds stochastiques cosmologiques d'ondes gravitationnelles avec LISA |
-| 2021-2023 | Université d'Anvers | Postdoctorat : Einstein Telescope et analyse de données gravitationnelles |
-| 2023-2025 | Observatoire de la Côte d'Azur, Lagrange | Postdoctorat : traitement des données LISA et catalogues astrophysiques |
-| Depuis 2025 | Ingénierie logicielle et IA appliquée | Architecture, traitement de données, automatisation et qualification |
+| GG-Project | Stack orchestration, integration and tests | System architecture, Make automation |
+| GG-API | NestJS API, MongoDB, JWT, ACL, files and OAuth | Backend engineering, application security |
+| GG-Front | Angular PWA, navigation, sharing and administration | TypeScript, UX, API integration |
+| GG-Shared | Shared TypeScript DTOs and contracts | Type design, service contracts |
+| GG-Infra | Docker Compose, Traefik, Redis, HTTPS and observability | DevOps, networking, deployment |
 
-### Compétences techniques
+**Data:** files, metadata, albums, accounts, groups and permissions.
 
-| Domaine | Méthodes et technologies |
-|---|---|
-| Data Science et statistiques | Inférence bayésienne, MCMC, information de Fisher, estimation d'incertitudes, modélisation statistique, séries temporelles, analyse spectrale |
-| Calcul scientifique | Simulation numérique, cosmologie, populations astrophysiques, modélisation du bruit, traitement de catalogues |
-| IA et Machine Learning | Expérimentations ML, modèles de langage locaux, extraction documentaire, agents IA, transcription vocale |
-| Algorithmique et HPC | Algorithmes parallèles, partitionnement adaptatif, calcul distribué, Slurm, HTCondor, recherche CPU/GPU |
-| Ingénierie logicielle | Python, Rust, C++, TypeScript, JavaScript, Kotlin, Bash, SQL ; architecture modulaire, API, applications desktop et mobiles |
-| Développement applicatif | FastAPI, Angular, React, NestJS, Tauri, Android Compose, pywebview |
-| Infrastructure de données | SQLite, PostgreSQL, MongoDB, Redis, pipelines et validation |
-| DevOps et qualité | Git, GitHub Actions, GitLab CI/CD, Docker, Linux, tests automatisés, audit des dépendances, détection de secrets, reproductibilité |
-| Communication scientifique | LaTeX, figures scientifiques, spécifications et documentation technique |
+**Publication plan:** audit secrets and history, remove blocking private dependencies, prepare a reproducible demo. All five repositories remain private.
 
-### Recherche scientifique et Data Science
+## Productivity and data management
 
-Mes travaux sur LISA et Einstein Telescope portent sur la séparation des signaux superposés, la caractérisation du bruit instrumental et l'estimation des paramètres physiques. Ils mobilisent directement les méthodes de Data Science, de statistiques et de traitement du signal.
+### ContactFlow
 
-| Projet public | Sujet |
-|---|---|
-| [Spectral-separation-and-Omega_0](https://github.com/guillaumeboileaupro/Spectral-separation-and-Omega_0) | Fonds stochastiques et séparation spectrale |
-| [Cosmological_model](https://github.com/guillaumeboileaupro/Cosmological_model) | Modélisation cosmologique |
-| [presidentielle-2027-polls](https://github.com/guillaumeboileaupro/presidentielle-2027-polls) | Collecte, normalisation, analyse et visualisation des sondages publics, expérimentations ML |
+![Private](https://img.shields.io/badge/Status-Private-766F08?style=flat) ![Angular](https://img.shields.io/badge/Angular-007D9B?style=flat) ![FastAPI](https://img.shields.io/badge/FastAPI-007D9B?style=flat) ![SQLite](https://img.shields.io/badge/SQLite-007D9B?style=flat)
 
-Mes autres sujets scientifiques comprennent les budgets de bruit, les canaux nuls, les populations de naines blanches, les EMRI, les transitions de phase et le traitement de catalogues. Les travaux non publics restent confidentiels.
+A local single-user application for contact management and communication preparation. XLSX and CSV import separates preview from confirmation, validates expected columns and rejects ambiguous imports. SQLite runs in memory with AES-256-GCM encrypted snapshots and a separate key. Sending through Proton webmail remains manual.
 
-### Ingénierie logicielle, IA et qualification
+**Architecture:** Angular / FastAPI / import validation / SQLite / encryption / Docker Compose.
 
-| Projet | Réalisation |
-|---|---|
-| [Forge-my-Project](https://github.com/guillaumeboileaupro/Forge-my-Project) | Génération locale d'environnements de développement, architecture configurable, sécurité, CI, hooks et restauration des fichiers |
-| [Qualif-my-Project](https://github.com/guillaumeboileaupro/Qualif-my-Project) | Qualification fondée sur les risques et les preuves, Rust, Docker, SQLite, contrats JSON Schema et agents facultatifs ; en développement |
-| [RALPS](https://github.com/guillaumeboileaupro/RALPS) | Recherche sur le tri parallèle adaptatif, histogrammes linéaires et logarithmiques, sommes préfixes et équilibrage récursif ; supériorité non démontrée |
-| [my-skills](https://github.com/guillaumeboileaupro/my-skills) | Compétences réutilisables pour agents, scripts exécutables et installation partagée |
-| [InterviewScribe](https://github.com/guillaumeboileaupro/InterviewScribe) | Transcription locale Whisper, séparation des intervenants, correction et export ; [versions disponibles](https://github.com/guillaumeboileaupro/InterviewScribe/releases), validation matérielle partielle |
+**Data:** contact records, administrative fields and consent information.
 
-### Applications et utilitaires
+**Skills:** ![Data validation](https://img.shields.io/badge/Data%20validation-5A2582?style=flat) ![Encryption](https://img.shields.io/badge/Encryption-5A2582?style=flat) ![CI](https://img.shields.io/badge/CI%2FCD-5A2582?style=flat)
 
-| Projet | Réalisation |
-|---|---|
-| [OnTime](https://github.com/guillaumeboileaupro/OnTime) | Application Android Kotlin/Compose, horaires SNCF, widgets et rappels |
-| [La Saponnerie](https://github.com/guillaumeboileaupro/saponerie) | Moteur numérique Rust, calcul décimal, Tauri, React, TypeScript, SQLite ; [versions](https://github.com/guillaumeboileaupro/saponerie/releases) |
-| [control-TV](https://github.com/guillaumeboileaupro/control-TV) | Télécommande locale Google TV, Python, Tauri et TypeScript ; validation matérielle partielle |
-| [Password-generator](https://github.com/guillaumeboileaupro/Password-generator) | C++, GTK, OpenSSL, ALSA et échantillonnage par rejet ; conception expérimentale non auditée indépendamment |
-| [privacy-broker-ops](https://github.com/guillaumeboileaupro/privacy-broker-ops) | Suivi local de demandes RGPD, FastAPI, SQLite, Pydantic et Typer |
-| [Mastermind](https://github.com/guillaumeboileaupro/Mastermind) | Logique de jeu, FastAPI, SQLite et application Ubuntu |
-| [Connect-Four](https://github.com/guillaumeboileaupro/Connect-Four) | Jeu à deux joueurs, architecture web et desktop partagée |
-| [Minesweeper](https://github.com/guillaumeboileaupro/Minesweeper) | Algorithmes de grille, statistiques persistantes et interface responsive |
+**Publication plan:** functional acceptance, synthetic-data validation and distribution qualification. Private project.
 
-### Autres dépôts
+## Projects in preparation
 
-[Forge-my-Project-clean](https://github.com/guillaumeboileaupro/Forge-my-Project-clean) est un dépôt associé à Forge. [ECC](https://github.com/guillaumeboileaupro/ECC) contient des travaux tiers. Les supports pédagogiques sont distingués des réalisations originales : [tests Python](https://github.com/guillaumeboileaupro/4425126-testing-python), [Flask](https://github.com/guillaumeboileaupro/4425126-testing-python-flask), [Django](https://github.com/guillaumeboileaupro/4425126-testing-python-django), [jeu de cartes Python](https://github.com/guillaumeboileaupro/ecrivez-du-code-python-maintenable-jeu-de-carte).
+These projects are undergoing qualification or reorganisation. Their source code is not yet publicly available.
 
-Les dépôts liés ci-dessus donnent accès aux sources, à la documentation et, lorsqu'elles existent, aux versions distribuées. Les résultats expérimentaux ne sont pas assimilés à des performances démontrées.
+| Project | Purpose | Work before publication |
+|---|---|---|
+| Gravitational Waves | Research libraries: SGWB inference, cosmology, astrophysical populations, LISA and Einstein Telescope instrumentation | Scientific audit, refactoring, tests and reproducibility |
+| CATpyLISA | Astrophysical catalogue processing for LISA | Independent qualification and documentation |
