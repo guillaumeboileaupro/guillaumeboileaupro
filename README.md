@@ -10,7 +10,7 @@ I build tools to understand complex data, automate engineering work and turn num
 
 From project creation to evidence-based qualification: three complementary tools for the software lifecycle.
 
-### [Forge-my-Project]
+### Forge-my-Project
 
 <img src="https://raw.githubusercontent.com/guillaumeboileaupro/Forge-my-Project/main/assets/logo.svg" alt="Forge-my-Project logo" width="96" align="right">(https://github.com/guillaumeboileaupro/Forge-my-Project)
 
@@ -38,9 +38,17 @@ The questionnaire captures project constraints before generating the repository 
 
 ![Software architecture](https://img.shields.io/badge/Software%20architecture-5A2582?style=flat) ![secure scaffolding](https://img.shields.io/badge/secure%20scaffolding-5A2582?style=flat) ![rollback](https://img.shields.io/badge/rollback-5A2582?style=flat) ![CI configuration](https://img.shields.io/badge/CI%20configuration-5A2582?style=flat)
 
+**Languages and technologies:** Python 3.11+, POSIX shell, HTML/CSS/JS, GitHub Actions.
 
+**Data model and datasets:** JSON specifications, profiles, templates, file plans, conflict decisions, rollback snapshots.
 
-### [Qualif-my-Project]
+**Architecture choices:** Validation and rendering are separated from filesystem writes; explicit approval, diff inspection and transactional rollback protect existing files. External skills are pinned by commit and hash. Nine profiles are exercised in CI.
+
+**Technical skills:**
+
+![Python](https://img.shields.io/badge/Python-5A2582?style=flat) ![JSON validation](https://img.shields.io/badge/JSON%20validation-5A2582?style=flat) ![template engines](https://img.shields.io/badge/template%20engines-5A2582?style=flat) ![secure filesystem](https://img.shields.io/badge/secure%20filesystem-5A2582?style=flat) ![Git hooks](https://img.shields.io/badge/Git%20hooks-5A2582?style=flat) ![CI/CD](https://img.shields.io/badge/CI%2FCD-5A2582?style=flat) ![dependency auditing](https://img.shields.io/badge/dependency%20auditing-5A2582?style=flat) ![agent tooling](https://img.shields.io/badge/agent%20tooling-5A2582?style=flat) ![integration testing](https://img.shields.io/badge/integration%20testing-5A2582?style=flat)
+
+### Qualif-my-Project
 
 <img src="https://raw.githubusercontent.com/guillaumeboileaupro/Qualif-my-Project/main/assets/logo.svg" alt="Qualif-my-Project logo" width="96" align="right">(https://github.com/guillaumeboileaupro/Qualif-my-Project)
 
@@ -68,7 +76,15 @@ A Rust workspace coordinates deterministic checks and optional AI assistance. Do
 
 ![Risk-based qualification](https://img.shields.io/badge/Risk--based%20qualification-5A2582?style=flat) ![isolation](https://img.shields.io/badge/isolation-5A2582?style=flat) ![contract design](https://img.shields.io/badge/contract%20design-5A2582?style=flat) ![DevSecOps](https://img.shields.io/badge/DevSecOps-5A2582?style=flat)
 
+**Languages and technologies:** Rust, Cargo, SQLite, JSON Schema, Docker, Unix sockets, Ollama.
 
+**Data model and datasets:** Campaigns, commit SHA, approved plan hashes, evidence, checkpoints, verdicts, candidate patches, signed manifests.
+
+**Architecture choices:** Host gateway isolates Git and Docker from the API; digest-pinned containers run adapters on disposable copies. Deterministic verdicts precede advisory AI. HTML/PDF/JSON/JUnit/SARIF reports and signed ZIP evidence use SHA-256 and Ed25519.
+
+**Technical skills:**
+
+![Rust](https://img.shields.io/badge/Rust-5A2582?style=flat) ![typed contracts](https://img.shields.io/badge/typed%20contracts-5A2582?style=flat) ![sandboxing](https://img.shields.io/badge/sandboxing-5A2582?style=flat) ![risk-based testing](https://img.shields.io/badge/risk--based%20testing-5A2582?style=flat) ![static analysis](https://img.shields.io/badge/static%20analysis-5A2582?style=flat) ![dependency auditing](https://img.shields.io/badge/dependency%20auditing-5A2582?style=flat) ![cryptography](https://img.shields.io/badge/cryptography-5A2582?style=flat) ![local LLM](https://img.shields.io/badge/local%20LLM-5A2582?style=flat) ![regression testing](https://img.shields.io/badge/regression%20testing-5A2582?style=flat) ![evidence provenance](https://img.shields.io/badge/evidence%20provenance-5A2582?style=flat)
 
 ### my-skills
 
@@ -241,7 +257,7 @@ The method profiles the input distribution, combines linear and geometric bounda
 
 Local inference with practical, privacy-conscious workflows.
 
-### [InterviewScribe]
+### InterviewScribe
 
 <img src="https://raw.githubusercontent.com/guillaumeboileaupro/InterviewScribe/main/assets/interviewscribe-logo.svg" alt="InterviewScribe logo" width="96" align="right">(https://github.com/guillaumeboileaupro/InterviewScribe)
 
@@ -274,11 +290,21 @@ Audio is processed locally with Whisper. The raw transcript is preserved separat
 
 ---
 
+**Languages and technologies:** Rust, Tauri 2, Node.js, pnpm, Whisper, WeSpeaker CAM++.
+
+**Data model and datasets:** Audio/video, timestamped segments, speaker embeddings, immutable raw transcript, reversible edits, subtitles and document exports.
+
+**Architecture choices:** Offline inference with Whisper Tiny through Large v3 Turbo Q5_0; desktop speaker diarisation uses WeSpeaker. Model size and SHA-256 are checked before builds. Native packages target Linux, Windows and Android; manual Windows and Android device validation remain outstanding.
+
+**Technical skills:**
+
+![Speech recognition](https://img.shields.io/badge/Speech%20recognition-5A2582?style=flat) ![signal processing](https://img.shields.io/badge/signal%20processing-5A2582?style=flat) ![diarisation](https://img.shields.io/badge/diarisation-5A2582?style=flat) ![embeddings](https://img.shields.io/badge/embeddings-5A2582?style=flat) ![model packaging](https://img.shields.io/badge/model%20packaging-5A2582?style=flat) ![privacy](https://img.shields.io/badge/privacy-5A2582?style=flat) ![cross-platform builds](https://img.shields.io/badge/cross--platform%20builds-5A2582?style=flat) ![integrity verification](https://img.shields.io/badge/integrity%20verification-5A2582?style=flat) ![document export](https://img.shields.io/badge/document%20export-5A2582?style=flat)
+
 ## Everyday engineering
 
 Three distinct applications: railway mobility, numerical recipe calculation and connected-device control.
 
-### [OnTime]
+### OnTime
 
 <img src="https://raw.githubusercontent.com/guillaumeboileaupro/OnTime/main/assets/branding/ontime-logo.svg" alt="OnTime logo" width="96" align="right">(https://github.com/guillaumeboileaupro/OnTime)
 
@@ -307,7 +333,7 @@ The Kotlin domain handles departure timing, walking time and margins. The Androi
 ![Mobile architecture](https://img.shields.io/badge/Mobile%20architecture-5A2582?style=flat) ![temporal logic](https://img.shields.io/badge/temporal%20logic-5A2582?style=flat) ![API integration](https://img.shields.io/badge/API%20integration-5A2582?style=flat)
 
 
-### [saponerie]
+### saponerie
 
 <img src="https://raw.githubusercontent.com/guillaumeboileaupro/saponerie/main/assets/logo/logo.svg" alt="saponerie logo" width="96" align="right">(https://github.com/guillaumeboileaupro/saponerie)
 
@@ -337,8 +363,17 @@ The React interface delegates numerical calculations to a Rust engine through Ta
 
 [Releases](https://github.com/guillaumeboileaupro/saponerie/releases)
 
+**Languages and technologies:** Rust, rust_decimal, Tauri 2, React, TypeScript, SQLite, Playwright.
 
-### [control-TV]
+**Data model and datasets:** Versioned SAP ingredient dataset, masses, purity, superfat, water calculation method, recipes and JSON exports.
+
+**Architecture choices:** Pure Rust domain engine independent of UI and persistence; decimal arithmetic avoids binary floating-point artefacts. Tauri IPC connects React to native commands and SQLite. SAP provenance and safety review remain qualification requirements.
+
+**Technical skills:**
+
+![Domain modelling](https://img.shields.io/badge/Domain%20modelling-5A2582?style=flat) ![decimal arithmetic](https://img.shields.io/badge/decimal%20arithmetic-5A2582?style=flat) ![numerical validation](https://img.shields.io/badge/numerical%20validation-5A2582?style=flat) ![IPC](https://img.shields.io/badge/IPC-5A2582?style=flat) ![SQLite](https://img.shields.io/badge/SQLite-5A2582?style=flat) ![data provenance](https://img.shields.io/badge/data%20provenance-5A2582?style=flat) ![accessibility](https://img.shields.io/badge/accessibility-5A2582?style=flat) ![E2E testing](https://img.shields.io/badge/E2E%20testing-5A2582?style=flat) ![native packaging](https://img.shields.io/badge/native%20packaging-5A2582?style=flat)
+
+### control-TV
 
 <img src="https://raw.githubusercontent.com/guillaumeboileaupro/control-TV/main/assets/logo.svg" alt="control-TV logo" width="96" align="right">(https://github.com/guillaumeboileaupro/control-TV)
 
@@ -373,7 +408,7 @@ The TypeScript interface communicates through Tauri and a JSON-lines bridge with
 
 Experiments and tools for personal privacy.
 
-### [Password-generator]
+### Password-generator
 
 <img src="https://raw.githubusercontent.com/guillaumeboileaupro/Password-generator/main/mdp-logo.png" alt="Password-generator logo" width="96" align="right">(https://github.com/guillaumeboileaupro/Password-generator)
 
@@ -438,7 +473,7 @@ A local CLI and dashboard organise privacy requests, statuses and draft correspo
 
 A shared technical approach to three different game mechanics.
 
-### [Mastermind]
+### Mastermind
 
 <img src="https://raw.githubusercontent.com/guillaumeboileaupro/Mastermind/main/static/mastermind.svg" alt="Mastermind logo" width="96" align="right">(https://github.com/guillaumeboileaupro/Mastermind)
 
@@ -466,7 +501,7 @@ Implement code-breaking game rules and persistent game state.
 
 
 
-### [Connect-Four]
+### Connect-Four
 
 <img src="https://raw.githubusercontent.com/guillaumeboileaupro/Connect-Four/main/static/puissance-4.svg" alt="Connect-Four logo" width="96" align="right">(https://github.com/guillaumeboileaupro/Connect-Four)
 
@@ -494,7 +529,7 @@ Implement two-player alignment rules and shared web/desktop gameplay.
 
 
 
-### [Minesweeper]
+### Minesweeper
 
 <img src="https://raw.githubusercontent.com/guillaumeboileaupro/Minesweeper/main/static/demineur.svg" alt="Minesweeper logo" width="96" align="right">(https://github.com/guillaumeboileaupro/Minesweeper)
 
