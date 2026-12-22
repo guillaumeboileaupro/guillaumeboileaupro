@@ -157,7 +157,13 @@ Estimate stochastic gravitational-wave backgrounds and separate overlapping spec
 
 <img alt="Bayesian inference" src="https://img.shields.io/badge/Bayesian%20inference-5A2582?style=flat" /> <img alt="MCMC" src="https://img.shields.io/badge/MCMC-5A2582?style=flat" /> <img alt="Fisher information" src="https://img.shields.io/badge/Fisher%20information-5A2582?style=flat" /> <img alt="Covariance matrices" src="https://img.shields.io/badge/Covariance%20matrices-5A2582?style=flat" /> <img alt="Uncertainty estimation" src="https://img.shields.io/badge/Uncertainty%20estimation-5A2582?style=flat" /> <img alt="Power spectral density" src="https://img.shields.io/badge/Power%20spectral%20density-007D9B?style=flat" /> <img alt="Spectral separation" src="https://img.shields.io/badge/Spectral%20separation-007D9B?style=flat" /> <img alt="Time series" src="https://img.shields.io/badge/Time%20series-007D9B?style=flat" /> <img alt="Stochastic gravitational waves" src="https://img.shields.io/badge/Stochastic%20gravitational%20waves-008080?style=flat" /> <img alt="LISA" src="https://img.shields.io/badge/LISA-008080?style=flat" /> <img alt="TDI AET" src="https://img.shields.io/badge/TDI%20AET-536878?style=flat" /> <img alt="TDI XYZ" src="https://img.shields.io/badge/TDI%20XYZ-536878?style=flat" /> <img alt="Corner plots" src="https://img.shields.io/badge/Corner%20plots-8C477E?style=flat" /> <img alt="Multidimensional distributions" src="https://img.shields.io/badge/Multidimensional%20distributions-536878?style=flat" /> <img alt="LaTeX" src="https://img.shields.io/badge/LaTeX-536878?style=flat" /> <img alt="BibTeX" src="https://img.shields.io/badge/BibTeX-536878?style=flat" />
 
+**Scientific objective:** Separate independent stochastic processes with overlapping power-law spectra and estimate the cosmological amplitude Omega_0 in simulated LISA observations. The research compares local uncertainty forecasts with posterior sampling.
 
+**Mathematical methods:** Whittle frequency-domain likelihood, maximum likelihood, expected Hessian, Fisher information, inverse covariance, Cramér-Rao bound, generalized hypergeometric functions, logarithmic frequency integration and trapezoidal quadrature. Adaptive MCMC and Metropolis-Hastings estimate multidimensional posteriors.
+
+**Data and validation:** Simulated LISA Data Challenge observations, XYZ and AET time series, power spectra, amplitude and spectral-index parameters. The manuscript compares discrete sums with numerical integration across 10^-5 to 1 Hz and reports convergence studies, corner plots and uncertainty estimates.
+
+**Implementation evidence:** The manuscript documents Python 3.6.6; this public repository contains LaTeX and result figures rather than executable Python sources. It is a research archive, not a standalone application.
 
 ### Cosmological_model
 
@@ -185,7 +191,11 @@ Model cosmological gravitational-wave sources and investigate parameter sensitiv
 
 <img alt="Cosmological modelling" src="https://img.shields.io/badge/Cosmological%20modelling-008080?style=flat" />
 
+**Scientific objective:** Study distinguishability of cosmological and astrophysical stochastic backgrounds under alternative spectral shapes.
 
+**Data and experiments:** Archived figures cover broken and double-broken power laws, double-peaked signals, cosmic strings and white-dwarf contributions. Fisher studies vary reference frequency from 0.0001 to 0.1 Hz and compare cases with astrophysical contributions. MCMC outputs include chains, distributions, fitted spectra and corner plots.
+
+**Evidence and limits:** The public tree contains result figures, not a verified executable implementation. Programming language, dependencies and numerical convergence cannot be established from the archive alone.
 
 ## Push computational limits
 
@@ -225,6 +235,12 @@ The method profiles the input distribution, combines linear and geometric bounda
 
 
 ---
+
+**Algorithm and architecture:** The Rust workspace separates scalar core, CPU execution and benchmark generation. Core modules handle linear/geometric union grids, histograms, cost scoring, partition selection, prefix offsets, scatter, recursion, buffer ownership and fallback. CPU modules implement worker pools, scheduling, count/reduce and scatter.
+
+**Data and correctness:** Synthetic inputs include uniform, normal, skewed, mixture and ordered distributions. Tests cover NaN and signed zero, permutation preservation, key ordering, disjoint scatter, memory bounds, progress guards and recursion. Benchmark manifests include SHA-256 integrity.
+
+**Performance engineering:** The design targets adaptive load balancing and reduced comparison work, with explicit worker offsets and memory accounting. CPU scaling measurements are separated from correctness tests; GPU implementation is not established.
 
 ## Make AI useful
 

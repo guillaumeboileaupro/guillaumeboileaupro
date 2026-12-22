@@ -156,7 +156,13 @@ Estimer les fonds stochastiques d'ondes gravitationnelles et séparer les contri
 
 <img alt="Séparation spectrale et fonds stochastiques" src="https://img.shields.io/badge/S%C3%A9paration%20spectrale%20et%20fonds%20stochastiques-007D9B?style=flat" />
 
+**Objectif scientifique:** Séparer des processus stochastiques indépendants aux spectres superposés et estimer l'amplitude cosmologique Omega_0 dans des observations LISA simulées. Comparaison des prévisions locales d'incertitude et de l'échantillonnage a posteriori.
 
+**Méthodes mathématiques:** Vraisemblance de Whittle, maximum de vraisemblance, Hessienne espérée, information de Fisher, covariance inverse, borne de Cramér-Rao, fonctions hypergéométriques généralisées, intégration logarithmique et quadrature trapézoïdale. MCMC adaptatif et Metropolis-Hastings pour les postérieures multidimensionnelles.
+
+**Données et validation:** Observations simulées LISA Data Challenge, séries XYZ et AET, spectres de puissance, amplitudes et indices spectraux. Comparaison des sommes discrètes et intégrales entre 10^-5 et 1 Hz, études de convergence, corner plots et incertitudes.
+
+**Implémentation:** Le manuscrit documente Python 3.6.6 ; le dépôt public contient le LaTeX et les figures, pas les sources Python exécutables. Il s'agit d'une archive scientifique.
 
 ### Cosmological_model
 
@@ -184,7 +190,11 @@ Modéliser les sources cosmologiques d'ondes gravitationnelles et étudier la se
 
 <img alt="Modélisation cosmologique" src="https://img.shields.io/badge/Mod%C3%A9lisation%20cosmologique-008080?style=flat" />
 
+**Objectif scientifique:** Étudier la séparabilité des fonds stochastiques cosmologiques et astrophysiques selon plusieurs formes spectrales.
 
+**Données et expériences:** Figures de lois de puissance brisées et doublement brisées, signaux à deux pics, cordes cosmiques et contributions de naines blanches. Études Fisher entre 0,0001 et 0,1 Hz de fréquence de référence, avec ou sans contribution astrophysique. Chaînes MCMC, distributions, ajustements spectraux et corner plots.
+
+**Limites:** Le dépôt public contient des résultats graphiques, sans implémentation exécutable vérifiée. Langage, dépendances et convergence ne peuvent être établis à partir des seules figures.
 
 ## Repousser les limites du calcul
 
@@ -224,6 +234,12 @@ La méthode profile la distribution des données, combine des bornes linéaires 
 
 
 ---
+
+**Algorithme et architecture:** Workspace Rust séparant coeur scalaire, exécution CPU et benchmarks. Modules de grilles linéaires/géométriques, histogrammes, score de coût, partitions, sommes préfixes, scatter, récursion, propriété des buffers et fallback. Côté CPU : pools de workers, ordonnancement, comptage, réduction et scatter.
+
+**Données et validation:** Entrées synthétiques uniformes, normales, asymétriques, mélanges et ordonnées. Tests NaN, zéro signé, conservation des permutations, ordre des clés, scatter disjoint, bornes mémoire, progression et récursion. Manifestes de benchmarks SHA-256.
+
+**Performance:** Équilibrage adaptatif de charge et réduction du travail comparatif, offsets par worker et comptabilité mémoire explicites. Mesures de scaling CPU séparées des tests de correction ; implémentation GPU non établie.
 
 ## Rendre l'IA utile
 
