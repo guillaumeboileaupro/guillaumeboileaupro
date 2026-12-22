@@ -20,7 +20,7 @@ From project creation to evidence-based qualification: three complementary tools
 [Source code](https://github.com/guillaumeboileaupro/Forge-my-Project) · [Releases and downloads](https://github.com/guillaumeboileaupro/Forge-my-Project/releases)
 
 
-![Python](https://img.shields.io/badge/Python-007D9B?style=flat) ![DevSecOps](https://img.shields.io/badge/DevSecOps-5A2582?style=flat) ![CI/CD](https://img.shields.io/badge/CI%2FCD-347A55?style=flat) ![Git](https://img.shields.io/badge/Git-766F08?style=flat) ![Security](https://img.shields.io/badge/Security-007D9B?style=flat)
+<img alt="Python" src="https://img.shields.io/badge/Python-3178C6?style=flat" /> <img alt="DevSecOps" src="https://img.shields.io/badge/DevSecOps-536878?style=flat" /> <img alt="CI/CD" src="https://img.shields.io/badge/CI%2FCD-347A55?style=flat" /> <img alt="Git" src="https://img.shields.io/badge/Git-3178C6?style=flat" /> <img alt="Security" src="https://img.shields.io/badge/Security-B74B24?style=flat" />
 
 Generate secure, reproducible project foundations from a configurable questionnaire.
 
@@ -36,7 +36,7 @@ The questionnaire captures project constraints before generating the repository 
 
 **Skills:**
 
-![Software architecture](https://img.shields.io/badge/Software%20architecture-5A2582?style=flat) ![secure scaffolding](https://img.shields.io/badge/secure%20scaffolding-5A2582?style=flat) ![rollback](https://img.shields.io/badge/rollback-5A2582?style=flat) ![CI configuration](https://img.shields.io/badge/CI%20configuration-5A2582?style=flat)
+<img alt="Software architecture" src="https://img.shields.io/badge/Software%20architecture-536878?style=flat" /> <img alt="secure scaffolding" src="https://img.shields.io/badge/secure%20scaffolding-536878?style=flat" /> <img alt="rollback" src="https://img.shields.io/badge/rollback-536878?style=flat" /> <img alt="CI configuration" src="https://img.shields.io/badge/CI%20configuration-536878?style=flat" />
 
 **Languages and technologies:** Python 3.11+, POSIX shell, HTML/CSS/JS, GitHub Actions.
 
@@ -46,7 +46,7 @@ The questionnaire captures project constraints before generating the repository 
 
 **Technical skills:**
 
-![Python](https://img.shields.io/badge/Python-5A2582?style=flat) ![JSON validation](https://img.shields.io/badge/JSON%20validation-5A2582?style=flat) ![template engines](https://img.shields.io/badge/template%20engines-5A2582?style=flat) ![secure filesystem](https://img.shields.io/badge/secure%20filesystem-5A2582?style=flat) ![Git hooks](https://img.shields.io/badge/Git%20hooks-5A2582?style=flat) ![CI/CD](https://img.shields.io/badge/CI%2FCD-5A2582?style=flat) ![dependency auditing](https://img.shields.io/badge/dependency%20auditing-5A2582?style=flat) ![agent tooling](https://img.shields.io/badge/agent%20tooling-5A2582?style=flat) ![integration testing](https://img.shields.io/badge/integration%20testing-5A2582?style=flat)
+<img alt="Python" src="https://img.shields.io/badge/Python-3178C6?style=flat" /> <img alt="JSON validation" src="https://img.shields.io/badge/JSON%20validation-347A55?style=flat" /> <img alt="template engines" src="https://img.shields.io/badge/template%20engines-536878?style=flat" /> <img alt="secure filesystem" src="https://img.shields.io/badge/secure%20filesystem-536878?style=flat" /> <img alt="Git hooks" src="https://img.shields.io/badge/Git%20hooks-3178C6?style=flat" /> <img alt="CI/CD" src="https://img.shields.io/badge/CI%2FCD-347A55?style=flat" /> <img alt="dependency auditing" src="https://img.shields.io/badge/dependency%20auditing-347A55?style=flat" /> <img alt="agent tooling" src="https://img.shields.io/badge/agent%20tooling-536878?style=flat" /> <img alt="integration testing" src="https://img.shields.io/badge/integration%20testing-347A55?style=flat" />
 
 ### Qualif-my-Project
 
@@ -58,7 +58,7 @@ The questionnaire captures project constraints before generating the repository 
 [Source code](https://github.com/guillaumeboileaupro/Qualif-my-Project) · [Releases and downloads](https://github.com/guillaumeboileaupro/Qualif-my-Project/releases)
 
 
-![Rust](https://img.shields.io/badge/Rust-007D9B?style=flat) ![Docker](https://img.shields.io/badge/Docker-5A2582?style=flat) ![SQLite](https://img.shields.io/badge/SQLite-347A55?style=flat) ![Software testing](https://img.shields.io/badge/Software%20testing-766F08?style=flat) ![AI agents](https://img.shields.io/badge/AI%20agents-007D9B?style=flat)
+<img alt="Rust" src="https://img.shields.io/badge/Rust-3178C6?style=flat" /> <img alt="Docker" src="https://img.shields.io/badge/Docker-3178C6?style=flat" /> <img alt="SQLite" src="https://img.shields.io/badge/SQLite-3178C6?style=flat" /> <img alt="Software testing" src="https://img.shields.io/badge/Software%20testing-347A55?style=flat" /> <img alt="AI agents" src="https://img.shields.io/badge/AI%20agents-536878?style=flat" />
 
 Assess software quality and risks using reproducible checks and evidence; under development.
 
@@ -74,7 +74,7 @@ A Rust workspace coordinates deterministic checks and optional AI assistance. Do
 
 **Skills:**
 
-![Risk-based qualification](https://img.shields.io/badge/Risk--based%20qualification-5A2582?style=flat) ![isolation](https://img.shields.io/badge/isolation-5A2582?style=flat) ![contract design](https://img.shields.io/badge/contract%20design-5A2582?style=flat) ![DevSecOps](https://img.shields.io/badge/DevSecOps-5A2582?style=flat)
+<img alt="Risk-based qualification" src="https://img.shields.io/badge/Risk--based%20qualification-347A55?style=flat" /> <img alt="isolation" src="https://img.shields.io/badge/isolation-B74B24?style=flat" /> <img alt="contract design" src="https://img.shields.io/badge/contract%20design-536878?style=flat" /> <img alt="DevSecOps" src="https://img.shields.io/badge/DevSecOps-536878?style=flat" />
 
 **Languages and technologies:** Rust, Cargo, SQLite, JSON Schema, Docker, Unix sockets, Ollama.
 
@@ -84,7 +84,7 @@ A Rust workspace coordinates deterministic checks and optional AI assistance. Do
 
 **Technical skills:**
 
-![Rust](https://img.shields.io/badge/Rust-5A2582?style=flat) ![typed contracts](https://img.shields.io/badge/typed%20contracts-5A2582?style=flat) ![sandboxing](https://img.shields.io/badge/sandboxing-5A2582?style=flat) ![risk-based testing](https://img.shields.io/badge/risk--based%20testing-5A2582?style=flat) ![static analysis](https://img.shields.io/badge/static%20analysis-5A2582?style=flat) ![dependency auditing](https://img.shields.io/badge/dependency%20auditing-5A2582?style=flat) ![cryptography](https://img.shields.io/badge/cryptography-5A2582?style=flat) ![local LLM](https://img.shields.io/badge/local%20LLM-5A2582?style=flat) ![regression testing](https://img.shields.io/badge/regression%20testing-5A2582?style=flat) ![evidence provenance](https://img.shields.io/badge/evidence%20provenance-5A2582?style=flat)
+<img alt="Rust" src="https://img.shields.io/badge/Rust-3178C6?style=flat" /> <img alt="typed contracts" src="https://img.shields.io/badge/typed%20contracts-536878?style=flat" /> <img alt="sandboxing" src="https://img.shields.io/badge/sandboxing-B74B24?style=flat" /> <img alt="risk-based testing" src="https://img.shields.io/badge/risk--based%20testing-347A55?style=flat" /> <img alt="static analysis" src="https://img.shields.io/badge/static%20analysis-536878?style=flat" /> <img alt="dependency auditing" src="https://img.shields.io/badge/dependency%20auditing-347A55?style=flat" /> <img alt="cryptography" src="https://img.shields.io/badge/cryptography-B74B24?style=flat" /> <img alt="local LLM" src="https://img.shields.io/badge/local%20LLM-536878?style=flat" /> <img alt="regression testing" src="https://img.shields.io/badge/regression%20testing-5A2582?style=flat" /> <img alt="evidence provenance" src="https://img.shields.io/badge/evidence%20provenance-536878?style=flat" />
 
 ### my-skills
 
@@ -98,7 +98,7 @@ A Rust workspace coordinates deterministic checks and optional AI assistance. Do
 [Source code](https://github.com/guillaumeboileaupro/my-skills) · [Releases and downloads](https://github.com/guillaumeboileaupro/my-skills/releases)
 
 
-![Codex](https://img.shields.io/badge/Codex-007D9B?style=flat) ![Claude](https://img.shields.io/badge/Claude-5A2582?style=flat) ![Automation](https://img.shields.io/badge/Automation-347A55?style=flat)
+<img alt="Codex" src="https://img.shields.io/badge/Codex-536878?style=flat" /> <img alt="Claude" src="https://img.shields.io/badge/Claude-536878?style=flat" /> <img alt="Automation" src="https://img.shields.io/badge/Automation-536878?style=flat" />
 
 Share reusable instructions and executable workflows for coding agents.
 
@@ -114,7 +114,7 @@ This repository provides reusable skill definitions and executable helpers for C
 
 **Skills:**
 
-![Agent workflow design](https://img.shields.io/badge/Agent%20workflow%20design-5A2582?style=flat) ![reusable tooling](https://img.shields.io/badge/reusable%20tooling-5A2582?style=flat) ![automation](https://img.shields.io/badge/automation-5A2582?style=flat)
+<img alt="Agent workflow design" src="https://img.shields.io/badge/Agent%20workflow%20design-536878?style=flat" /> <img alt="reusable tooling" src="https://img.shields.io/badge/reusable%20tooling-536878?style=flat" /> <img alt="automation" src="https://img.shields.io/badge/automation-536878?style=flat" />
 
 
 ---
@@ -125,7 +125,7 @@ This repository provides reusable skill definitions and executable helpers for C
 
 **Design choices:** Reusable skill directories separate instructions from executable helpers; installation targets Codex and Claude.
 
-![Agent tooling](https://img.shields.io/badge/Agent%20tooling-5A2582?style=flat) ![workflow automation](https://img.shields.io/badge/workflow%20automation-5A2582?style=flat) ![documentation](https://img.shields.io/badge/documentation-5A2582?style=flat) ![reusable interfaces](https://img.shields.io/badge/reusable%20interfaces-5A2582?style=flat) ![shell scripting](https://img.shields.io/badge/shell%20scripting-5A2582?style=flat)
+<img alt="Agent tooling" src="https://img.shields.io/badge/Agent%20tooling-536878?style=flat" /> <img alt="workflow automation" src="https://img.shields.io/badge/workflow%20automation-536878?style=flat" /> <img alt="documentation" src="https://img.shields.io/badge/documentation-536878?style=flat" /> <img alt="reusable interfaces" src="https://img.shields.io/badge/reusable%20interfaces-536878?style=flat" /> <img alt="shell scripting" src="https://img.shields.io/badge/shell%20scripting-536878?style=flat" />
 
 ## Explore data and the Universe
 
@@ -141,7 +141,7 @@ Scientific modelling and inference from complex observations.
 [Source code](https://github.com/guillaumeboileaupro/Spectral-separation-and-Omega_0) · [Releases and downloads](https://github.com/guillaumeboileaupro/Spectral-separation-and-Omega_0/releases)
 
 
-![Bayesian inference](https://img.shields.io/badge/Bayesian%20inference-007D9B?style=flat) ![MCMC](https://img.shields.io/badge/MCMC-5A2582?style=flat) ![Spectral analysis](https://img.shields.io/badge/Spectral%20analysis-347A55?style=flat) ![LISA](https://img.shields.io/badge/LISA-766F08?style=flat)
+<img alt="Bayesian inference" src="https://img.shields.io/badge/Bayesian%20inference-5A2582?style=flat" /> <img alt="MCMC" src="https://img.shields.io/badge/MCMC-5A2582?style=flat" /> <img alt="Spectral analysis" src="https://img.shields.io/badge/Spectral%20analysis-007D9B?style=flat" /> <img alt="LISA" src="https://img.shields.io/badge/LISA-008080?style=flat" />
 
 Estimate stochastic gravitational-wave backgrounds and separate overlapping spectral contributions.
 
@@ -155,7 +155,7 @@ Estimate stochastic gravitational-wave backgrounds and separate overlapping spec
 
 **Skills:**
 
-![Spectral separation and stochastic background research](https://img.shields.io/badge/Spectral%20separation%20and%20stochastic%20background%20research-5A2582?style=flat)
+<img alt="Bayesian inference" src="https://img.shields.io/badge/Bayesian%20inference-5A2582?style=flat" /> <img alt="MCMC" src="https://img.shields.io/badge/MCMC-5A2582?style=flat" /> <img alt="Fisher information" src="https://img.shields.io/badge/Fisher%20information-5A2582?style=flat" /> <img alt="Covariance matrices" src="https://img.shields.io/badge/Covariance%20matrices-5A2582?style=flat" /> <img alt="Uncertainty estimation" src="https://img.shields.io/badge/Uncertainty%20estimation-5A2582?style=flat" /> <img alt="Power spectral density" src="https://img.shields.io/badge/Power%20spectral%20density-007D9B?style=flat" /> <img alt="Spectral separation" src="https://img.shields.io/badge/Spectral%20separation-007D9B?style=flat" /> <img alt="Time series" src="https://img.shields.io/badge/Time%20series-007D9B?style=flat" /> <img alt="Stochastic gravitational waves" src="https://img.shields.io/badge/Stochastic%20gravitational%20waves-008080?style=flat" /> <img alt="LISA" src="https://img.shields.io/badge/LISA-008080?style=flat" /> <img alt="TDI AET" src="https://img.shields.io/badge/TDI%20AET-536878?style=flat" /> <img alt="TDI XYZ" src="https://img.shields.io/badge/TDI%20XYZ-536878?style=flat" /> <img alt="Corner plots" src="https://img.shields.io/badge/Corner%20plots-8C477E?style=flat" /> <img alt="Multidimensional distributions" src="https://img.shields.io/badge/Multidimensional%20distributions-536878?style=flat" /> <img alt="LaTeX" src="https://img.shields.io/badge/LaTeX-536878?style=flat" /> <img alt="BibTeX" src="https://img.shields.io/badge/BibTeX-536878?style=flat" />
 
 
 
@@ -169,7 +169,7 @@ Estimate stochastic gravitational-wave backgrounds and separate overlapping spec
 [Source code](https://github.com/guillaumeboileaupro/Cosmological_model) · [Releases and downloads](https://github.com/guillaumeboileaupro/Cosmological_model/releases)
 
 
-![Cosmology](https://img.shields.io/badge/Cosmology-007D9B?style=flat) ![Numerical modelling](https://img.shields.io/badge/Numerical%20modelling-5A2582?style=flat) ![Gravitational waves](https://img.shields.io/badge/Gravitational%20waves-347A55?style=flat)
+<img alt="Cosmology" src="https://img.shields.io/badge/Cosmology-008080?style=flat" /> <img alt="Numerical modelling" src="https://img.shields.io/badge/Numerical%20modelling-A15C00?style=flat" /> <img alt="Gravitational waves" src="https://img.shields.io/badge/Gravitational%20waves-008080?style=flat" />
 
 Model cosmological gravitational-wave sources and investigate parameter sensitivity.
 
@@ -183,7 +183,7 @@ Model cosmological gravitational-wave sources and investigate parameter sensitiv
 
 **Skills:**
 
-![Cosmological modelling](https://img.shields.io/badge/Cosmological%20modelling-5A2582?style=flat)
+<img alt="Cosmological modelling" src="https://img.shields.io/badge/Cosmological%20modelling-008080?style=flat" />
 
 
 
@@ -202,7 +202,7 @@ Adaptive partitioning, parallel execution and experimental performance evaluatio
 [Source code](https://github.com/guillaumeboileaupro/RALPS) · [Releases and downloads](https://github.com/guillaumeboileaupro/RALPS/releases)
 
 
-![Rust](https://img.shields.io/badge/Rust-007D9B?style=flat) ![Parallel algorithms](https://img.shields.io/badge/Parallel%20algorithms-5A2582?style=flat) ![HPC](https://img.shields.io/badge/HPC-347A55?style=flat) ![Benchmarking](https://img.shields.io/badge/Benchmarking-766F08?style=flat)
+<img alt="Rust" src="https://img.shields.io/badge/Rust-3178C6?style=flat" /> <img alt="Parallel algorithms" src="https://img.shields.io/badge/Parallel%20algorithms-A15C00?style=flat" /> <img alt="HPC" src="https://img.shields.io/badge/HPC-536878?style=flat" /> <img alt="Benchmarking" src="https://img.shields.io/badge/Benchmarking-536878?style=flat" />
 
 Investigate adaptive parallel sorting using linear and logarithmic partitions; performance advantage not established.
 
@@ -221,7 +221,7 @@ The method profiles the input distribution, combines linear and geometric bounda
 
 **Applied skills:**
 
-![Algorithm design](https://img.shields.io/badge/Algorithm%20design-5A2582?style=flat) ![numerical distributions](https://img.shields.io/badge/numerical%20distributions-5A2582?style=flat) ![parallel histograms](https://img.shields.io/badge/parallel%20histograms-5A2582?style=flat) ![prefix sums](https://img.shields.io/badge/prefix%20sums-5A2582?style=flat) ![memory traffic](https://img.shields.io/badge/memory%20traffic-5A2582?style=flat) ![load balancing](https://img.shields.io/badge/load%20balancing-5A2582?style=flat) ![recursion](https://img.shields.io/badge/recursion-5A2582?style=flat) ![correctness invariants](https://img.shields.io/badge/correctness%20invariants-5A2582?style=flat) ![experimental benchmarking](https://img.shields.io/badge/experimental%20benchmarking-5A2582?style=flat)
+<img alt="Algorithm design" src="https://img.shields.io/badge/Algorithm%20design-A15C00?style=flat" /> <img alt="numerical distributions" src="https://img.shields.io/badge/numerical%20distributions-A15C00?style=flat" /> <img alt="parallel histograms" src="https://img.shields.io/badge/parallel%20histograms-A15C00?style=flat" /> <img alt="prefix sums" src="https://img.shields.io/badge/prefix%20sums-536878?style=flat" /> <img alt="memory traffic" src="https://img.shields.io/badge/memory%20traffic-536878?style=flat" /> <img alt="load balancing" src="https://img.shields.io/badge/load%20balancing-536878?style=flat" /> <img alt="recursion" src="https://img.shields.io/badge/recursion-A15C00?style=flat" /> <img alt="correctness invariants" src="https://img.shields.io/badge/correctness%20invariants-536878?style=flat" /> <img alt="experimental benchmarking" src="https://img.shields.io/badge/experimental%20benchmarking-536878?style=flat" />
 
 
 ---
@@ -240,7 +240,7 @@ Local inference with practical, privacy-conscious workflows.
 [Source code](https://github.com/guillaumeboileaupro/InterviewScribe) · [Releases and downloads](https://github.com/guillaumeboileaupro/InterviewScribe/releases)
 
 
-![Whisper](https://img.shields.io/badge/Whisper-007D9B?style=flat) ![Speech processing](https://img.shields.io/badge/Speech%20processing-5A2582?style=flat) ![Local AI](https://img.shields.io/badge/Local%20AI-347A55?style=flat)
+<img alt="Whisper" src="https://img.shields.io/badge/Whisper-007D9B?style=flat" /> <img alt="Speech processing" src="https://img.shields.io/badge/Speech%20processing-007D9B?style=flat" /> <img alt="Local AI" src="https://img.shields.io/badge/Local%20AI-536878?style=flat" />
 
 Transcribe interviews locally, distinguish speakers, edit and export transcripts.
 
@@ -256,7 +256,7 @@ Audio is processed locally with Whisper. The raw transcript is preserved separat
 
 **Skills:**
 
-![Speech processing](https://img.shields.io/badge/Speech%20processing-5A2582?style=flat) ![local inference](https://img.shields.io/badge/local%20inference-5A2582?style=flat) ![privacy](https://img.shields.io/badge/privacy-5A2582?style=flat) ![cross-platform distribution](https://img.shields.io/badge/cross--platform%20distribution-5A2582?style=flat)
+<img alt="Speech processing" src="https://img.shields.io/badge/Speech%20processing-007D9B?style=flat" /> <img alt="local inference" src="https://img.shields.io/badge/local%20inference-536878?style=flat" /> <img alt="privacy" src="https://img.shields.io/badge/privacy-B74B24?style=flat" /> <img alt="cross-platform distribution" src="https://img.shields.io/badge/cross--platform%20distribution-536878?style=flat" />
 
 [Releases](https://github.com/guillaumeboileaupro/InterviewScribe/releases)
 
@@ -271,7 +271,7 @@ Audio is processed locally with Whisper. The raw transcript is preserved separat
 
 **Technical skills:**
 
-![Speech recognition](https://img.shields.io/badge/Speech%20recognition-5A2582?style=flat) ![signal processing](https://img.shields.io/badge/signal%20processing-5A2582?style=flat) ![diarisation](https://img.shields.io/badge/diarisation-5A2582?style=flat) ![embeddings](https://img.shields.io/badge/embeddings-5A2582?style=flat) ![model packaging](https://img.shields.io/badge/model%20packaging-5A2582?style=flat) ![privacy](https://img.shields.io/badge/privacy-5A2582?style=flat) ![cross-platform builds](https://img.shields.io/badge/cross--platform%20builds-5A2582?style=flat) ![integrity verification](https://img.shields.io/badge/integrity%20verification-5A2582?style=flat) ![document export](https://img.shields.io/badge/document%20export-5A2582?style=flat)
+<img alt="Speech recognition" src="https://img.shields.io/badge/Speech%20recognition-007D9B?style=flat" /> <img alt="signal processing" src="https://img.shields.io/badge/signal%20processing-007D9B?style=flat" /> <img alt="diarisation" src="https://img.shields.io/badge/diarisation-007D9B?style=flat" /> <img alt="embeddings" src="https://img.shields.io/badge/embeddings-007D9B?style=flat" /> <img alt="model packaging" src="https://img.shields.io/badge/model%20packaging-536878?style=flat" /> <img alt="privacy" src="https://img.shields.io/badge/privacy-B74B24?style=flat" /> <img alt="cross-platform builds" src="https://img.shields.io/badge/cross--platform%20builds-8C477E?style=flat" /> <img alt="integrity verification" src="https://img.shields.io/badge/integrity%20verification-B74B24?style=flat" /> <img alt="document export" src="https://img.shields.io/badge/document%20export-536878?style=flat" />
 
 ## Everyday engineering
 
@@ -287,7 +287,7 @@ Three distinct applications: railway mobility, numerical recipe calculation and 
 [Source code](https://github.com/guillaumeboileaupro/OnTime) · [Releases and downloads](https://github.com/guillaumeboileaupro/OnTime/releases)
 
 
-![Kotlin](https://img.shields.io/badge/Kotlin-007D9B?style=flat) ![Android](https://img.shields.io/badge/Android-5A2582?style=flat) ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-347A55?style=flat) ![REST API](https://img.shields.io/badge/REST%20API-766F08?style=flat)
+<img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-3178C6?style=flat" /> <img alt="Android" src="https://img.shields.io/badge/Android-536878?style=flat" /> <img alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack%20Compose-536878?style=flat" /> <img alt="REST API" src="https://img.shields.io/badge/REST%20API-536878?style=flat" />
 
 Provide railway departure information, reminders and widgets on Android.
 
@@ -303,7 +303,7 @@ The Kotlin domain handles departure timing, walking time and margins. The Androi
 
 **Skills:**
 
-![Mobile architecture](https://img.shields.io/badge/Mobile%20architecture-5A2582?style=flat) ![temporal logic](https://img.shields.io/badge/temporal%20logic-5A2582?style=flat) ![API integration](https://img.shields.io/badge/API%20integration-5A2582?style=flat)
+<img alt="Mobile architecture" src="https://img.shields.io/badge/Mobile%20architecture-536878?style=flat" /> <img alt="temporal logic" src="https://img.shields.io/badge/temporal%20logic-536878?style=flat" /> <img alt="API integration" src="https://img.shields.io/badge/API%20integration-536878?style=flat" />
 
 **Languages and technologies:** Kotlin, Android, Jetpack Compose.
 
@@ -311,7 +311,7 @@ The Kotlin domain handles departure timing, walking time and margins. The Androi
 
 **Design choices:** Android core separates journey calculations from Compose presentation; SNCF data supplies departures and the widget exposes timing information. API credentials are required.
 
-![Mobile development](https://img.shields.io/badge/Mobile%20development-5A2582?style=flat) ![API integration](https://img.shields.io/badge/API%20integration-5A2582?style=flat) ![time calculations](https://img.shields.io/badge/time%20calculations-5A2582?style=flat) ![reactive UI](https://img.shields.io/badge/reactive%20UI-5A2582?style=flat) ![notifications](https://img.shields.io/badge/notifications-5A2582?style=flat) ![widgets](https://img.shields.io/badge/widgets-5A2582?style=flat)
+<img alt="Mobile development" src="https://img.shields.io/badge/Mobile%20development-536878?style=flat" /> <img alt="API integration" src="https://img.shields.io/badge/API%20integration-536878?style=flat" /> <img alt="time calculations" src="https://img.shields.io/badge/time%20calculations-536878?style=flat" /> <img alt="reactive UI" src="https://img.shields.io/badge/reactive%20UI-3178C6?style=flat" /> <img alt="notifications" src="https://img.shields.io/badge/notifications-536878?style=flat" /> <img alt="widgets" src="https://img.shields.io/badge/widgets-8C477E?style=flat" />
 
 ### saponerie
 
@@ -323,7 +323,7 @@ The Kotlin domain handles departure timing, walking time and margins. The Androi
 [Source code](https://github.com/guillaumeboileaupro/saponerie) · [Releases and downloads](https://github.com/guillaumeboileaupro/saponerie/releases)
 
 
-![Rust](https://img.shields.io/badge/Rust-007D9B?style=flat) ![Tauri](https://img.shields.io/badge/Tauri-5A2582?style=flat) ![React](https://img.shields.io/badge/React-347A55?style=flat) ![TypeScript](https://img.shields.io/badge/TypeScript-766F08?style=flat) ![SQLite](https://img.shields.io/badge/SQLite-007D9B?style=flat)
+<img alt="Rust" src="https://img.shields.io/badge/Rust-3178C6?style=flat" /> <img alt="Tauri" src="https://img.shields.io/badge/Tauri-3178C6?style=flat" /> <img alt="React" src="https://img.shields.io/badge/React-3178C6?style=flat" /> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat" /> <img alt="SQLite" src="https://img.shields.io/badge/SQLite-3178C6?style=flat" />
 
 Calculate soap recipes with a dedicated decimal arithmetic engine.
 
@@ -339,7 +339,7 @@ The React interface delegates numerical calculations to a Rust engine through Ta
 
 **Skills:**
 
-![Numerical modelling](https://img.shields.io/badge/Numerical%20modelling-5A2582?style=flat) ![domain separation](https://img.shields.io/badge/domain%20separation-5A2582?style=flat) ![persistence](https://img.shields.io/badge/persistence-5A2582?style=flat) ![packaging](https://img.shields.io/badge/packaging-5A2582?style=flat)
+<img alt="Numerical modelling" src="https://img.shields.io/badge/Numerical%20modelling-A15C00?style=flat" /> <img alt="domain separation" src="https://img.shields.io/badge/domain%20separation-536878?style=flat" /> <img alt="persistence" src="https://img.shields.io/badge/persistence-536878?style=flat" /> <img alt="packaging" src="https://img.shields.io/badge/packaging-536878?style=flat" />
 
 [Releases](https://github.com/guillaumeboileaupro/saponerie/releases)
 
@@ -351,7 +351,7 @@ The React interface delegates numerical calculations to a Rust engine through Ta
 
 **Technical skills:**
 
-![Domain modelling](https://img.shields.io/badge/Domain%20modelling-5A2582?style=flat) ![decimal arithmetic](https://img.shields.io/badge/decimal%20arithmetic-5A2582?style=flat) ![numerical validation](https://img.shields.io/badge/numerical%20validation-5A2582?style=flat) ![IPC](https://img.shields.io/badge/IPC-5A2582?style=flat) ![SQLite](https://img.shields.io/badge/SQLite-5A2582?style=flat) ![data provenance](https://img.shields.io/badge/data%20provenance-5A2582?style=flat) ![accessibility](https://img.shields.io/badge/accessibility-5A2582?style=flat) ![E2E testing](https://img.shields.io/badge/E2E%20testing-5A2582?style=flat) ![native packaging](https://img.shields.io/badge/native%20packaging-5A2582?style=flat)
+<img alt="Domain modelling" src="https://img.shields.io/badge/Domain%20modelling-536878?style=flat" /> <img alt="decimal arithmetic" src="https://img.shields.io/badge/decimal%20arithmetic-A15C00?style=flat" /> <img alt="numerical validation" src="https://img.shields.io/badge/numerical%20validation-347A55?style=flat" /> <img alt="IPC" src="https://img.shields.io/badge/IPC-536878?style=flat" /> <img alt="SQLite" src="https://img.shields.io/badge/SQLite-3178C6?style=flat" /> <img alt="data provenance" src="https://img.shields.io/badge/data%20provenance-536878?style=flat" /> <img alt="accessibility" src="https://img.shields.io/badge/accessibility-8C477E?style=flat" /> <img alt="E2E testing" src="https://img.shields.io/badge/E2E%20testing-347A55?style=flat" /> <img alt="native packaging" src="https://img.shields.io/badge/native%20packaging-536878?style=flat" />
 
 ### control-TV
 
@@ -363,7 +363,7 @@ The React interface delegates numerical calculations to a Rust engine through Ta
 [Source code](https://github.com/guillaumeboileaupro/control-TV) · [Releases and downloads](https://github.com/guillaumeboileaupro/control-TV/releases)
 
 
-![Python](https://img.shields.io/badge/Python-007D9B?style=flat) ![TypeScript](https://img.shields.io/badge/TypeScript-5A2582?style=flat) ![Tauri](https://img.shields.io/badge/Tauri-347A55?style=flat) ![IPC](https://img.shields.io/badge/IPC-766F08?style=flat) ![Cast](https://img.shields.io/badge/Cast-007D9B?style=flat)
+<img alt="Python" src="https://img.shields.io/badge/Python-3178C6?style=flat" /> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat" /> <img alt="Tauri" src="https://img.shields.io/badge/Tauri-3178C6?style=flat" /> <img alt="IPC" src="https://img.shields.io/badge/IPC-536878?style=flat" /> <img alt="Cast" src="https://img.shields.io/badge/Cast-536878?style=flat" />
 
 Control compatible televisions and Cast devices locally; hardware validation remains partial.
 
@@ -379,7 +379,7 @@ The TypeScript interface communicates through Tauri and a JSON-lines bridge with
 
 **Skills:**
 
-![IPC](https://img.shields.io/badge/IPC-5A2582?style=flat) ![protocol integration](https://img.shields.io/badge/protocol%20integration-5A2582?style=flat) ![hardware validation](https://img.shields.io/badge/hardware%20validation-5A2582?style=flat) ![diagnostics](https://img.shields.io/badge/diagnostics-5A2582?style=flat)
+<img alt="IPC" src="https://img.shields.io/badge/IPC-536878?style=flat" /> <img alt="protocol integration" src="https://img.shields.io/badge/protocol%20integration-536878?style=flat" /> <img alt="hardware validation" src="https://img.shields.io/badge/hardware%20validation-347A55?style=flat" /> <img alt="diagnostics" src="https://img.shields.io/badge/diagnostics-536878?style=flat" />
 
 
 ---
@@ -390,7 +390,7 @@ The TypeScript interface communicates through Tauri and a JSON-lines bridge with
 
 **Design choices:** A persistent Python bridge handles device protocols while Rust forwards JSONL requests from the desktop UI. Cast and Android TV control share domain concepts; hardware validation remains partial.
 
-![Network discovery](https://img.shields.io/badge/Network%20discovery-5A2582?style=flat) ![protocol integration](https://img.shields.io/badge/protocol%20integration-5A2582?style=flat) ![IPC](https://img.shields.io/badge/IPC-5A2582?style=flat) ![asynchronous I/O](https://img.shields.io/badge/asynchronous%20I%2FO-5A2582?style=flat) ![device abstraction](https://img.shields.io/badge/device%20abstraction-5A2582?style=flat) ![desktop UI](https://img.shields.io/badge/desktop%20UI-5A2582?style=flat)
+<img alt="Network discovery" src="https://img.shields.io/badge/Network%20discovery-536878?style=flat" /> <img alt="protocol integration" src="https://img.shields.io/badge/protocol%20integration-536878?style=flat" /> <img alt="IPC" src="https://img.shields.io/badge/IPC-536878?style=flat" /> <img alt="asynchronous I/O" src="https://img.shields.io/badge/asynchronous%20I%2FO-536878?style=flat" /> <img alt="device abstraction" src="https://img.shields.io/badge/device%20abstraction-536878?style=flat" /> <img alt="desktop UI" src="https://img.shields.io/badge/desktop%20UI-8C477E?style=flat" />
 
 ## Privacy and security
 
@@ -406,7 +406,7 @@ Experiments and tools for personal privacy.
 [Source code](https://github.com/guillaumeboileaupro/Password-generator) · [Releases and downloads](https://github.com/guillaumeboileaupro/Password-generator/releases)
 
 
-![C++](https://img.shields.io/badge/C%2B%2B-007D9B?style=flat) ![GTK](https://img.shields.io/badge/GTK-5A2582?style=flat) ![ALSA](https://img.shields.io/badge/ALSA-347A55?style=flat) ![SHA-256](https://img.shields.io/badge/SHA--256-766F08?style=flat)
+<img alt="C++" src="https://img.shields.io/badge/C%2B%2B-3178C6?style=flat" /> <img alt="GTK" src="https://img.shields.io/badge/GTK-536878?style=flat" /> <img alt="ALSA" src="https://img.shields.io/badge/ALSA-536878?style=flat" /> <img alt="SHA-256" src="https://img.shields.io/badge/SHA--256-536878?style=flat" />
 
 Explore password generation from audio-derived entropy; not independently security audited.
 
@@ -422,7 +422,7 @@ The experimental pipeline captures microphone noise using ALSA, processes it wit
 
 **Skills:**
 
-![C++](https://img.shields.io/badge/C%2B%2B-5A2582?style=flat) ![audio acquisition](https://img.shields.io/badge/audio%20acquisition-5A2582?style=flat) ![sampling algorithms; experimental security design](https://img.shields.io/badge/sampling%20algorithms%3B%20experimental%20security%20design-5A2582?style=flat)
+<img alt="C++" src="https://img.shields.io/badge/C%2B%2B-3178C6?style=flat" /> <img alt="audio acquisition" src="https://img.shields.io/badge/audio%20acquisition-007D9B?style=flat" /> <img alt="sampling algorithms; experimental security design" src="https://img.shields.io/badge/sampling%20algorithms%3B%20experimental%20security%20design-5A2582?style=flat" />
 
 **Languages and technologies:** C++, GTK3, OpenSSL, ALSA.
 
@@ -430,7 +430,7 @@ The experimental pipeline captures microphone noise using ALSA, processes it wit
 
 **Design choices:** Audio samples are hashed with SHA-256; counter expansion and rejection sampling generate characters without modulo bias. This is not an independently audited cryptographic product.
 
-![C++](https://img.shields.io/badge/C%2B%2B-5A2582?style=flat) ![entropy processing](https://img.shields.io/badge/entropy%20processing-5A2582?style=flat) ![hashing](https://img.shields.io/badge/hashing-5A2582?style=flat) ![rejection sampling](https://img.shields.io/badge/rejection%20sampling-5A2582?style=flat) ![audio capture](https://img.shields.io/badge/audio%20capture-5A2582?style=flat) ![native GUI](https://img.shields.io/badge/native%20GUI-5A2582?style=flat)
+<img alt="C++" src="https://img.shields.io/badge/C%2B%2B-3178C6?style=flat" /> <img alt="entropy processing" src="https://img.shields.io/badge/entropy%20processing-B74B24?style=flat" /> <img alt="hashing" src="https://img.shields.io/badge/hashing-B74B24?style=flat" /> <img alt="rejection sampling" src="https://img.shields.io/badge/rejection%20sampling-5A2582?style=flat" /> <img alt="audio capture" src="https://img.shields.io/badge/audio%20capture-007D9B?style=flat" /> <img alt="native GUI" src="https://img.shields.io/badge/native%20GUI-8C477E?style=flat" />
 
 ### privacy-broker-ops
 
@@ -442,7 +442,7 @@ The experimental pipeline captures microphone noise using ALSA, processes it wit
 [Source code](https://github.com/guillaumeboileaupro/privacy-broker-ops) · [Releases and downloads](https://github.com/guillaumeboileaupro/privacy-broker-ops/releases)
 
 
-![Python](https://img.shields.io/badge/Python-007D9B?style=flat) ![FastAPI](https://img.shields.io/badge/FastAPI-5A2582?style=flat) ![SQLite](https://img.shields.io/badge/SQLite-347A55?style=flat) ![Pydantic](https://img.shields.io/badge/Pydantic-766F08?style=flat)
+<img alt="Python" src="https://img.shields.io/badge/Python-3178C6?style=flat" /> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-3178C6?style=flat" /> <img alt="SQLite" src="https://img.shields.io/badge/SQLite-3178C6?style=flat" /> <img alt="Pydantic" src="https://img.shields.io/badge/Pydantic-536878?style=flat" />
 
 Track privacy requests locally and prepare drafts for human review.
 
@@ -458,7 +458,7 @@ A local CLI and dashboard organise privacy requests, statuses and draft correspo
 
 **Skills:**
 
-![API design](https://img.shields.io/badge/API%20design-5A2582?style=flat) ![workflow automation](https://img.shields.io/badge/workflow%20automation-5A2582?style=flat) ![data modelling](https://img.shields.io/badge/data%20modelling-5A2582?style=flat) ![privacy](https://img.shields.io/badge/privacy-5A2582?style=flat)
+<img alt="API design" src="https://img.shields.io/badge/API%20design-536878?style=flat" /> <img alt="workflow automation" src="https://img.shields.io/badge/workflow%20automation-536878?style=flat" /> <img alt="data modelling" src="https://img.shields.io/badge/data%20modelling-536878?style=flat" /> <img alt="privacy" src="https://img.shields.io/badge/privacy-B74B24?style=flat" />
 
 
 ---
@@ -469,7 +469,7 @@ A local CLI and dashboard organise privacy requests, statuses and draft correspo
 
 **Design choices:** Local CLI and web interfaces use validated records and templates to prepare privacy requests and track their lifecycle; sending remains manual.
 
-![Data validation](https://img.shields.io/badge/Data%20validation-5A2582?style=flat) ![workflow modelling](https://img.shields.io/badge/workflow%20modelling-5A2582?style=flat) ![CLI design](https://img.shields.io/badge/CLI%20design-5A2582?style=flat) ![templating](https://img.shields.io/badge/templating-5A2582?style=flat) ![persistence](https://img.shields.io/badge/persistence-5A2582?style=flat) ![privacy engineering](https://img.shields.io/badge/privacy%20engineering-5A2582?style=flat)
+<img alt="Data validation" src="https://img.shields.io/badge/Data%20validation-347A55?style=flat" /> <img alt="workflow modelling" src="https://img.shields.io/badge/workflow%20modelling-536878?style=flat" /> <img alt="CLI design" src="https://img.shields.io/badge/CLI%20design-536878?style=flat" /> <img alt="templating" src="https://img.shields.io/badge/templating-536878?style=flat" /> <img alt="persistence" src="https://img.shields.io/badge/persistence-536878?style=flat" /> <img alt="privacy engineering" src="https://img.shields.io/badge/privacy%20engineering-B74B24?style=flat" />
 
 ## Game laboratory
 
@@ -485,7 +485,7 @@ A shared technical approach to three different game mechanics.
 [Source code](https://github.com/guillaumeboileaupro/Mastermind) · [Releases and downloads](https://github.com/guillaumeboileaupro/Mastermind/releases)
 
 
-![Python](https://img.shields.io/badge/Python-007D9B?style=flat) ![FastAPI](https://img.shields.io/badge/FastAPI-5A2582?style=flat) ![JavaScript](https://img.shields.io/badge/JavaScript-347A55?style=flat) ![SQLite](https://img.shields.io/badge/SQLite-766F08?style=flat)
+<img alt="Python" src="https://img.shields.io/badge/Python-3178C6?style=flat" /> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-3178C6?style=flat" /> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-3178C6?style=flat" /> <img alt="SQLite" src="https://img.shields.io/badge/SQLite-3178C6?style=flat" />
 
 Implement code-breaking game rules and persistent game state.
 
@@ -499,7 +499,7 @@ Implement code-breaking game rules and persistent game state.
 
 **Skills:**
 
-![Game logic](https://img.shields.io/badge/Game%20logic-5A2582?style=flat) ![full-stack development](https://img.shields.io/badge/full--stack%20development-5A2582?style=flat) ![persistence](https://img.shields.io/badge/persistence-5A2582?style=flat) ![desktop packaging](https://img.shields.io/badge/desktop%20packaging-5A2582?style=flat)
+<img alt="Game logic" src="https://img.shields.io/badge/Game%20logic-536878?style=flat" /> <img alt="full-stack development" src="https://img.shields.io/badge/full--stack%20development-536878?style=flat" /> <img alt="persistence" src="https://img.shields.io/badge/persistence-536878?style=flat" /> <img alt="desktop packaging" src="https://img.shields.io/badge/desktop%20packaging-536878?style=flat" />
 
 **Languages and technologies:** Python, FastAPI, SQLite, HTML, CSS, JavaScript, pywebview.
 
@@ -507,7 +507,7 @@ Implement code-breaking game rules and persistent game state.
 
 **Design choices:** Game rules are separated from presentation; feedback distinguishes exact matches from misplaced colours. Local API and desktop webview provide interaction.
 
-![Algorithm design](https://img.shields.io/badge/Algorithm%20design-5A2582?style=flat) ![state management](https://img.shields.io/badge/state%20management-5A2582?style=flat) ![API design](https://img.shields.io/badge/API%20design-5A2582?style=flat) ![game logic](https://img.shields.io/badge/game%20logic-5A2582?style=flat) ![persistence](https://img.shields.io/badge/persistence-5A2582?style=flat) ![UI](https://img.shields.io/badge/UI-5A2582?style=flat)
+<img alt="Algorithm design" src="https://img.shields.io/badge/Algorithm%20design-A15C00?style=flat" /> <img alt="state management" src="https://img.shields.io/badge/state%20management-536878?style=flat" /> <img alt="API design" src="https://img.shields.io/badge/API%20design-536878?style=flat" /> <img alt="game logic" src="https://img.shields.io/badge/game%20logic-536878?style=flat" /> <img alt="persistence" src="https://img.shields.io/badge/persistence-536878?style=flat" /> <img alt="UI" src="https://img.shields.io/badge/UI-8C477E?style=flat" />
 
 ### Connect-Four
 
@@ -519,7 +519,7 @@ Implement code-breaking game rules and persistent game state.
 [Source code](https://github.com/guillaumeboileaupro/Connect-Four) · [Releases and downloads](https://github.com/guillaumeboileaupro/Connect-Four/releases)
 
 
-![Python](https://img.shields.io/badge/Python-007D9B?style=flat) ![FastAPI](https://img.shields.io/badge/FastAPI-5A2582?style=flat) ![JavaScript](https://img.shields.io/badge/JavaScript-347A55?style=flat) ![SQLite](https://img.shields.io/badge/SQLite-766F08?style=flat)
+<img alt="Python" src="https://img.shields.io/badge/Python-3178C6?style=flat" /> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-3178C6?style=flat" /> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-3178C6?style=flat" /> <img alt="SQLite" src="https://img.shields.io/badge/SQLite-3178C6?style=flat" />
 
 Implement two-player alignment rules and shared web/desktop gameplay.
 
@@ -533,7 +533,7 @@ Implement two-player alignment rules and shared web/desktop gameplay.
 
 **Skills:**
 
-![Game logic](https://img.shields.io/badge/Game%20logic-5A2582?style=flat) ![full-stack development](https://img.shields.io/badge/full--stack%20development-5A2582?style=flat) ![persistence](https://img.shields.io/badge/persistence-5A2582?style=flat) ![desktop packaging](https://img.shields.io/badge/desktop%20packaging-5A2582?style=flat)
+<img alt="Game logic" src="https://img.shields.io/badge/Game%20logic-536878?style=flat" /> <img alt="full-stack development" src="https://img.shields.io/badge/full--stack%20development-536878?style=flat" /> <img alt="persistence" src="https://img.shields.io/badge/persistence-536878?style=flat" /> <img alt="desktop packaging" src="https://img.shields.io/badge/desktop%20packaging-536878?style=flat" />
 
 **Languages and technologies:** Python, FastAPI, SQLite, HTML, CSS, JavaScript, pywebview.
 
@@ -541,7 +541,7 @@ Implement two-player alignment rules and shared web/desktop gameplay.
 
 **Design choices:** Board transitions and alignment detection form the game domain, exposed through a local API and browser-style desktop interface.
 
-![Matrix algorithms](https://img.shields.io/badge/Matrix%20algorithms-5A2582?style=flat) ![state transitions](https://img.shields.io/badge/state%20transitions-5A2582?style=flat) ![rule validation](https://img.shields.io/badge/rule%20validation-5A2582?style=flat) ![API design](https://img.shields.io/badge/API%20design-5A2582?style=flat) ![UI](https://img.shields.io/badge/UI-5A2582?style=flat) ![testing](https://img.shields.io/badge/testing-5A2582?style=flat)
+<img alt="Matrix algorithms" src="https://img.shields.io/badge/Matrix%20algorithms-A15C00?style=flat" /> <img alt="state transitions" src="https://img.shields.io/badge/state%20transitions-536878?style=flat" /> <img alt="rule validation" src="https://img.shields.io/badge/rule%20validation-347A55?style=flat" /> <img alt="API design" src="https://img.shields.io/badge/API%20design-536878?style=flat" /> <img alt="UI" src="https://img.shields.io/badge/UI-8C477E?style=flat" /> <img alt="testing" src="https://img.shields.io/badge/testing-347A55?style=flat" />
 
 ### Minesweeper
 
@@ -553,7 +553,7 @@ Implement two-player alignment rules and shared web/desktop gameplay.
 [Source code](https://github.com/guillaumeboileaupro/Minesweeper) · [Releases and downloads](https://github.com/guillaumeboileaupro/Minesweeper/releases)
 
 
-![Python](https://img.shields.io/badge/Python-007D9B?style=flat) ![FastAPI](https://img.shields.io/badge/FastAPI-5A2582?style=flat) ![JavaScript](https://img.shields.io/badge/JavaScript-347A55?style=flat) ![SQLite](https://img.shields.io/badge/SQLite-766F08?style=flat)
+<img alt="Python" src="https://img.shields.io/badge/Python-3178C6?style=flat" /> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-3178C6?style=flat" /> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-3178C6?style=flat" /> <img alt="SQLite" src="https://img.shields.io/badge/SQLite-3178C6?style=flat" />
 
 Implement grid exploration, mine placement and persistent statistics.
 
@@ -567,7 +567,7 @@ Implement grid exploration, mine placement and persistent statistics.
 
 **Skills:**
 
-![Game logic](https://img.shields.io/badge/Game%20logic-5A2582?style=flat) ![full-stack development](https://img.shields.io/badge/full--stack%20development-5A2582?style=flat) ![persistence](https://img.shields.io/badge/persistence-5A2582?style=flat) ![desktop packaging](https://img.shields.io/badge/desktop%20packaging-5A2582?style=flat)
+<img alt="Game logic" src="https://img.shields.io/badge/Game%20logic-536878?style=flat" /> <img alt="full-stack development" src="https://img.shields.io/badge/full--stack%20development-536878?style=flat" /> <img alt="persistence" src="https://img.shields.io/badge/persistence-536878?style=flat" /> <img alt="desktop packaging" src="https://img.shields.io/badge/desktop%20packaging-536878?style=flat" />
 
 **Languages and technologies:** Python, FastAPI, SQLite, HTML, CSS, JavaScript, pywebview.
 
@@ -575,13 +575,13 @@ Implement grid exploration, mine placement and persistent statistics.
 
 **Design choices:** Grid logic computes neighbouring mines and reveal transitions separately from the interactive presentation.
 
-![Grid algorithms](https://img.shields.io/badge/Grid%20algorithms-5A2582?style=flat) ![neighbour traversal](https://img.shields.io/badge/neighbour%20traversal-5A2582?style=flat) ![state management](https://img.shields.io/badge/state%20management-5A2582?style=flat) ![API design](https://img.shields.io/badge/API%20design-5A2582?style=flat) ![UI](https://img.shields.io/badge/UI-5A2582?style=flat) ![testing](https://img.shields.io/badge/testing-5A2582?style=flat)
+<img alt="Grid algorithms" src="https://img.shields.io/badge/Grid%20algorithms-A15C00?style=flat" /> <img alt="neighbour traversal" src="https://img.shields.io/badge/neighbour%20traversal-536878?style=flat" /> <img alt="state management" src="https://img.shields.io/badge/state%20management-536878?style=flat" /> <img alt="API design" src="https://img.shields.io/badge/API%20design-536878?style=flat" /> <img alt="UI" src="https://img.shields.io/badge/UI-8C477E?style=flat" /> <img alt="testing" src="https://img.shields.io/badge/testing-347A55?style=flat" />
 
 ## Personal cloud and distributed architecture
 
 ### GG-Project
 
-![Private](https://img.shields.io/badge/Status-Private-766F08?style=flat) ![Angular](https://img.shields.io/badge/Angular-007D9B?style=flat) ![NestJS](https://img.shields.io/badge/NestJS-007D9B?style=flat) ![Docker](https://img.shields.io/badge/Docker-007D9B?style=flat)
+<img alt="Private" src="https://img.shields.io/badge/Private-536878?style=flat" /> <img alt="Angular" src="https://img.shields.io/badge/Angular-3178C6?style=flat" /> <img alt="NestJS" src="https://img.shields.io/badge/NestJS-536878?style=flat" /> <img alt="Docker" src="https://img.shields.io/badge/Docker-3178C6?style=flat" />
 
 A self-hosted personal cloud integrating file management, photos, albums, sharing, calendar and mail. The aim is to retain control over storage and deployment rather than rely on a centralised platform. File management includes configurable volume redundancy and SHA-256 integrity verification. Optional AI photo analysis is supported through a separate service interface.
 
@@ -603,13 +603,13 @@ A self-hosted personal cloud integrating file management, photos, albums, sharin
 
 **Design choices:** Separate API, frontend, shared contracts and infrastructure repositories define deployment and ownership boundaries. JWT, ACL and SHA-256 integrity checks address access and storage consistency. Publication requires secret and dependency audits.
 
-![Full-stack architecture](https://img.shields.io/badge/Full-stack%20architecture-5A2582?style=flat) ![REST](https://img.shields.io/badge/REST-5A2582?style=flat) ![PWA](https://img.shields.io/badge/PWA-5A2582?style=flat) ![access control](https://img.shields.io/badge/access%20control-5A2582?style=flat) ![data modelling](https://img.shields.io/badge/data%20modelling-5A2582?style=flat) ![reverse proxy](https://img.shields.io/badge/reverse%20proxy-5A2582?style=flat) ![TLS](https://img.shields.io/badge/TLS-5A2582?style=flat) ![container orchestration](https://img.shields.io/badge/container%20orchestration-5A2582?style=flat) ![storage integrity](https://img.shields.io/badge/storage%20integrity-5A2582?style=flat)
+<img alt="Full-stack architecture" src="https://img.shields.io/badge/Full--stack%20architecture-536878?style=flat" /> <img alt="REST" src="https://img.shields.io/badge/REST-536878?style=flat" /> <img alt="PWA" src="https://img.shields.io/badge/PWA-536878?style=flat" /> <img alt="access control" src="https://img.shields.io/badge/access%20control-536878?style=flat" /> <img alt="data modelling" src="https://img.shields.io/badge/data%20modelling-536878?style=flat" /> <img alt="reverse proxy" src="https://img.shields.io/badge/reverse%20proxy-536878?style=flat" /> <img alt="TLS" src="https://img.shields.io/badge/TLS-B74B24?style=flat" /> <img alt="container orchestration" src="https://img.shields.io/badge/container%20orchestration-536878?style=flat" /> <img alt="storage integrity" src="https://img.shields.io/badge/storage%20integrity-B74B24?style=flat" />
 
 ## Productivity and data management
 
 ### ContactFlow
 
-![Private](https://img.shields.io/badge/Status-Private-766F08?style=flat) ![Angular](https://img.shields.io/badge/Angular-007D9B?style=flat) ![FastAPI](https://img.shields.io/badge/FastAPI-007D9B?style=flat) ![SQLite](https://img.shields.io/badge/SQLite-007D9B?style=flat)
+<img alt="Private" src="https://img.shields.io/badge/Private-536878?style=flat" /> <img alt="Angular" src="https://img.shields.io/badge/Angular-3178C6?style=flat" /> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-3178C6?style=flat" /> <img alt="SQLite" src="https://img.shields.io/badge/SQLite-3178C6?style=flat" />
 
 A local single-user application for contact management and communication preparation. XLSX and CSV import separates preview from confirmation, validates expected columns and rejects ambiguous imports. SQLite runs in memory with AES-256-GCM encrypted snapshots and a separate key. Sending through Proton webmail remains manual.
 
@@ -617,7 +617,7 @@ A local single-user application for contact management and communication prepara
 
 **Data:** contact records, administrative fields and consent information.
 
-**Skills:** ![Data validation](https://img.shields.io/badge/Data%20validation-5A2582?style=flat) ![Encryption](https://img.shields.io/badge/Encryption-5A2582?style=flat) ![CI](https://img.shields.io/badge/CI%2FCD-5A2582?style=flat)
+**Skills:** <img alt="Data validation" src="https://img.shields.io/badge/Data%20validation-347A55?style=flat" /> <img alt="Encryption" src="https://img.shields.io/badge/Encryption-B74B24?style=flat" /> <img alt="CI" src="https://img.shields.io/badge/CI-536878?style=flat" />
 
 **Publication plan:** functional acceptance, synthetic-data validation and distribution qualification. Private project.
 
@@ -627,7 +627,7 @@ A local single-user application for contact management and communication prepara
 
 **Design choices:** Preview and validation precede import confirmation; local persistence uses encrypted snapshots. Manual sending avoids uncontrolled communication automation.
 
-![ETL](https://img.shields.io/badge/ETL-5A2582?style=flat) ![schema validation](https://img.shields.io/badge/schema%20validation-5A2582?style=flat) ![consent management](https://img.shields.io/badge/consent%20management-5A2582?style=flat) ![encryption](https://img.shields.io/badge/encryption-5A2582?style=flat) ![local persistence](https://img.shields.io/badge/local%20persistence-5A2582?style=flat) ![API design](https://img.shields.io/badge/API%20design-5A2582?style=flat) ![frontend](https://img.shields.io/badge/frontend-5A2582?style=flat) ![integration testing](https://img.shields.io/badge/integration%20testing-5A2582?style=flat)
+<img alt="ETL" src="https://img.shields.io/badge/ETL-536878?style=flat" /> <img alt="schema validation" src="https://img.shields.io/badge/schema%20validation-347A55?style=flat" /> <img alt="consent management" src="https://img.shields.io/badge/consent%20management-536878?style=flat" /> <img alt="encryption" src="https://img.shields.io/badge/encryption-B74B24?style=flat" /> <img alt="local persistence" src="https://img.shields.io/badge/local%20persistence-536878?style=flat" /> <img alt="API design" src="https://img.shields.io/badge/API%20design-536878?style=flat" /> <img alt="frontend" src="https://img.shields.io/badge/frontend-8C477E?style=flat" /> <img alt="integration testing" src="https://img.shields.io/badge/integration%20testing-347A55?style=flat" />
 
 ## Projects in preparation
 
