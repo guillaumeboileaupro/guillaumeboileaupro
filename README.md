@@ -597,6 +597,8 @@ Implement grid exploration, mine placement and persistent statistics.
 
 ### GG-Project
 
+<img src="assets/GG-Project-logo.svg" width="96" align="right" alt="GG-Project logo" />
+
 <img alt="Private" src="https://img.shields.io/badge/Private-536878?style=flat" /> <img alt="Angular" src="https://img.shields.io/badge/Angular-3178C6?style=flat" /> <img alt="NestJS" src="https://img.shields.io/badge/NestJS-536878?style=flat" /> <img alt="Docker" src="https://img.shields.io/badge/Docker-3178C6?style=flat" />
 
 A self-hosted personal cloud integrating file management, photos, albums, sharing, calendar and mail. The aim is to retain control over storage and deployment rather than rely on a centralised platform. File management includes configurable volume redundancy and SHA-256 integrity verification. Optional AI photo analysis is supported through a separate service interface.
@@ -624,6 +626,8 @@ A self-hosted personal cloud integrating file management, photos, albums, sharin
 ## Productivity and data management
 
 ### ContactFlow
+
+<img src="assets/ContactFlow-logo.svg" width="96" align="right" alt="ContactFlow logo" />
 
 <img alt="Private" src="https://img.shields.io/badge/Private-536878?style=flat" /> <img alt="Angular" src="https://img.shields.io/badge/Angular-3178C6?style=flat" /> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-3178C6?style=flat" /> <img alt="SQLite" src="https://img.shields.io/badge/SQLite-3178C6?style=flat" />
 

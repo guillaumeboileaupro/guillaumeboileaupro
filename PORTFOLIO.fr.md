@@ -596,6 +596,8 @@ Implémenter l'exploration de grille, le placement des mines et les statistiques
 
 ### GG-Project
 
+<img src="assets/GG-Project-logo.svg" width="96" align="right" alt="GG-Project logo" />
+
 <img alt="Privé" src="https://img.shields.io/badge/Priv%C3%A9-536878?style=flat" /> <img alt="Angular" src="https://img.shields.io/badge/Angular-3178C6?style=flat" /> <img alt="NestJS" src="https://img.shields.io/badge/NestJS-536878?style=flat" /> <img alt="Docker" src="https://img.shields.io/badge/Docker-3178C6?style=flat" />
 
 Plateforme cloud personnelle auto-hébergée réunissant gestion de fichiers, photos, albums, partage, calendrier et messagerie. Le projet vise à maîtriser le stockage et le déploiement de ses propres services plutôt que de dépendre d'une plateforme centralisée. La gestion de fichiers intègre une redondance configurable des volumes et une vérification d'intégrité SHA-256. Une analyse IA des photos est prévue via un service optionnel.
@@ -623,6 +625,8 @@ Plateforme cloud personnelle auto-hébergée réunissant gestion de fichiers, ph
 ## Productivité et gestion de données
 
 ### ContactFlow
+
+<img src="assets/ContactFlow-logo.svg" width="96" align="right" alt="ContactFlow logo" />
 
 <img alt="Privé" src="https://img.shields.io/badge/Priv%C3%A9-536878?style=flat" /> <img alt="Angular" src="https://img.shields.io/badge/Angular-3178C6?style=flat" /> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-3178C6?style=flat" /> <img alt="SQLite" src="https://img.shields.io/badge/SQLite-3178C6?style=flat" />
 
