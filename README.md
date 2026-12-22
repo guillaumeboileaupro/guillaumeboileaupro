@@ -1,4 +1,4 @@
-<img src="assets/profile-banner.svg" width="100%" alt="BOILEAU Guillaume - Data Scientist, R&amp;D Engineer, Signal Processing Expert">
+<img src="https://raw.githubusercontent.com/guillaumeboileaupro/guillaumeboileaupro/main/assets/profile-banner.svg" width="100%" alt="BOILEAU Guillaume - Data Scientist, R&amp;D Engineer, Signal Processing Expert">
 
 **English** | [Français](PORTFOLIO.fr.md)
 
@@ -12,7 +12,7 @@ From project creation to evidence-based qualification: three complementary tools
 
 ### Forge-my-Project
 
-<img src="https://raw.githubusercontent.com/guillaumeboileaupro/Forge-my-Project/main/assets/logo.svg" alt="Forge-my-Project logo" width="96" align="right">(https://github.com/guillaumeboileaupro/Forge-my-Project)
+<img src="https://raw.githubusercontent.com/guillaumeboileaupro/Forge-my-Project/main/assets/logo.svg" alt="Forge-my-Project logo" width="96" align="right">
 
 
 **Data and flows:** Project constraints, templates, generated configuration and rollback snapshots.
@@ -50,7 +50,7 @@ The questionnaire captures project constraints before generating the repository 
 
 ### Qualif-my-Project
 
-<img src="https://raw.githubusercontent.com/guillaumeboileaupro/Qualif-my-Project/main/assets/logo.svg" alt="Qualif-my-Project logo" width="96" align="right">(https://github.com/guillaumeboileaupro/Qualif-my-Project)
+<img src="https://raw.githubusercontent.com/guillaumeboileaupro/Qualif-my-Project/main/assets/logo.svg" alt="Qualif-my-Project logo" width="96" align="right">
 
 
 **Data and flows:** Versioned JSON findings, risk assessments and evidence persisted in SQLite.
@@ -259,7 +259,7 @@ Local inference with practical, privacy-conscious workflows.
 
 ### InterviewScribe
 
-<img src="https://raw.githubusercontent.com/guillaumeboileaupro/InterviewScribe/main/assets/interviewscribe-logo.svg" alt="InterviewScribe logo" width="96" align="right">(https://github.com/guillaumeboileaupro/InterviewScribe)
+<img src="https://raw.githubusercontent.com/guillaumeboileaupro/InterviewScribe/main/assets/interviewscribe-logo.svg" alt="InterviewScribe logo" width="96" align="right">
 
 
 **Data and flows:** Audio, raw transcripts, edited transcripts, speaker labels and export files.
@@ -306,7 +306,7 @@ Three distinct applications: railway mobility, numerical recipe calculation and 
 
 ### OnTime
 
-<img src="https://raw.githubusercontent.com/guillaumeboileaupro/OnTime/main/assets/branding/ontime-logo.svg" alt="OnTime logo" width="96" align="right">(https://github.com/guillaumeboileaupro/OnTime)
+<img src="https://raw.githubusercontent.com/guillaumeboileaupro/OnTime/main/assets/branding/ontime-logo.svg" alt="OnTime logo" width="96" align="right">
 
 
 **Data and flows:** Train schedules, departure times, walking durations and user margins.
@@ -335,7 +335,7 @@ The Kotlin domain handles departure timing, walking time and margins. The Androi
 
 ### saponerie
 
-<img src="https://raw.githubusercontent.com/guillaumeboileaupro/saponerie/main/assets/logo/logo.svg" alt="saponerie logo" width="96" align="right">(https://github.com/guillaumeboileaupro/saponerie)
+<img src="https://raw.githubusercontent.com/guillaumeboileaupro/saponerie/main/assets/logo/logo.svg" alt="saponerie logo" width="96" align="right">
 
 
 **Data and flows:** Recipe ingredients, quantities, saponification parameters and saved recipes.
@@ -375,7 +375,7 @@ The React interface delegates numerical calculations to a Rust engine through Ta
 
 ### control-TV
 
-<img src="https://raw.githubusercontent.com/guillaumeboileaupro/control-TV/main/assets/logo.svg" alt="control-TV logo" width="96" align="right">(https://github.com/guillaumeboileaupro/control-TV)
+<img src="https://raw.githubusercontent.com/guillaumeboileaupro/control-TV/main/assets/logo.svg" alt="control-TV logo" width="96" align="right">
 
 
 **Data and flows:** Device discovery, control commands and JSON-lines messages.
@@ -410,7 +410,7 @@ Experiments and tools for personal privacy.
 
 ### Password-generator
 
-<img src="https://raw.githubusercontent.com/guillaumeboileaupro/Password-generator/main/mdp-logo.png" alt="Password-generator logo" width="96" align="right">(https://github.com/guillaumeboileaupro/Password-generator)
+<img src="https://raw.githubusercontent.com/guillaumeboileaupro/Password-generator/main/mdp-logo.png" alt="Password-generator logo" width="96" align="right">
 
 
 **Data and flows:** Microphone samples, hash output and character selection.
@@ -475,7 +475,7 @@ A shared technical approach to three different game mechanics.
 
 ### Mastermind
 
-<img src="https://raw.githubusercontent.com/guillaumeboileaupro/Mastermind/main/static/mastermind.svg" alt="Mastermind logo" width="96" align="right">(https://github.com/guillaumeboileaupro/Mastermind)
+<img src="https://raw.githubusercontent.com/guillaumeboileaupro/Mastermind/main/static/mastermind.svg" alt="Mastermind logo" width="96" align="right">
 
 
 **Data and flows:** Secret combinations, guesses and feedback.
@@ -503,7 +503,7 @@ Implement code-breaking game rules and persistent game state.
 
 ### Connect-Four
 
-<img src="https://raw.githubusercontent.com/guillaumeboileaupro/Connect-Four/main/static/puissance-4.svg" alt="Connect-Four logo" width="96" align="right">(https://github.com/guillaumeboileaupro/Connect-Four)
+<img src="https://raw.githubusercontent.com/guillaumeboileaupro/Connect-Four/main/static/puissance-4.svg" alt="Connect-Four logo" width="96" align="right">
 
 
 **Data and flows:** Board state, moves and winning alignments.
@@ -531,7 +531,7 @@ Implement two-player alignment rules and shared web/desktop gameplay.
 
 ### Minesweeper
 
-<img src="https://raw.githubusercontent.com/guillaumeboileaupro/Minesweeper/main/static/demineur.svg" alt="Minesweeper logo" width="96" align="right">(https://github.com/guillaumeboileaupro/Minesweeper)
+<img src="https://raw.githubusercontent.com/guillaumeboileaupro/Minesweeper/main/static/demineur.svg" alt="Minesweeper logo" width="96" align="right">
 
 
 **Data and flows:** Mine placement, revealed cells, flags and game state.

@@ -1,4 +1,4 @@
-<img src="assets/profile-banner.svg" width="100%" alt="BOILEAU Guillaume - Data Scientist, R&amp;D Engineer, Signal Processing Expert">
+<img src="https://raw.githubusercontent.com/guillaumeboileaupro/guillaumeboileaupro/main/assets/profile-banner.svg" width="100%" alt="BOILEAU Guillaume - Data Scientist, R&amp;D Engineer, Signal Processing Expert">
 
 [English](README.md) | **Français**
 
@@ -12,7 +12,7 @@ De la création à la qualification par les preuves : trois outils complémentai
 
 ### Forge-my-Project
 
-<img src="https://raw.githubusercontent.com/guillaumeboileaupro/Forge-my-Project/main/assets/logo.svg" alt="Forge-my-Project logo" width="96" align="right">(https://github.com/guillaumeboileaupro/Forge-my-Project)
+<img src="https://raw.githubusercontent.com/guillaumeboileaupro/Forge-my-Project/main/assets/logo.svg" alt="Forge-my-Project logo" width="96" align="right">
 
 
 **Données et flux:** Contraintes projet, templates, configurations générées et sauvegardes de restauration.
@@ -50,7 +50,7 @@ Le questionnaire recueille les contraintes avant de générer la structure du d�
 
 ### Qualif-my-Project
 
-<img src="https://raw.githubusercontent.com/guillaumeboileaupro/Qualif-my-Project/main/assets/logo.svg" alt="Qualif-my-Project logo" width="96" align="right">(https://github.com/guillaumeboileaupro/Qualif-my-Project)
+<img src="https://raw.githubusercontent.com/guillaumeboileaupro/Qualif-my-Project/main/assets/logo.svg" alt="Qualif-my-Project logo" width="96" align="right">
 
 
 **Données et flux:** Résultats JSON versionnés, évaluations de risques et preuves conservées dans SQLite.
@@ -259,7 +259,7 @@ Inférence locale et workflows pratiques respectueux de la confidentialité.
 
 ### InterviewScribe
 
-<img src="https://raw.githubusercontent.com/guillaumeboileaupro/InterviewScribe/main/assets/interviewscribe-logo.svg" alt="InterviewScribe logo" width="96" align="right">(https://github.com/guillaumeboileaupro/InterviewScribe)
+<img src="https://raw.githubusercontent.com/guillaumeboileaupro/InterviewScribe/main/assets/interviewscribe-logo.svg" alt="InterviewScribe logo" width="96" align="right">
 
 
 **Données et flux:** Audio, transcriptions brutes et corrigées, identifiants des intervenants et fichiers exportés.
@@ -306,7 +306,7 @@ Trois applications distinctes : mobilité ferroviaire, calcul de recettes et pil
 
 ### OnTime
 
-<img src="https://raw.githubusercontent.com/guillaumeboileaupro/OnTime/main/assets/branding/ontime-logo.svg" alt="OnTime logo" width="96" align="right">(https://github.com/guillaumeboileaupro/OnTime)
+<img src="https://raw.githubusercontent.com/guillaumeboileaupro/OnTime/main/assets/branding/ontime-logo.svg" alt="OnTime logo" width="96" align="right">
 
 
 **Données et flux:** Horaires ferroviaires, heures de départ, durées de marche et marges utilisateur.
@@ -335,7 +335,7 @@ Le domaine Kotlin gère les horaires de départ, le temps de marche et les marge
 
 ### saponerie
 
-<img src="https://raw.githubusercontent.com/guillaumeboileaupro/saponerie/main/assets/logo/logo.svg" alt="saponerie logo" width="96" align="right">(https://github.com/guillaumeboileaupro/saponerie)
+<img src="https://raw.githubusercontent.com/guillaumeboileaupro/saponerie/main/assets/logo/logo.svg" alt="saponerie logo" width="96" align="right">
 
 
 **Données et flux:** Ingrédients, quantités, paramètres de saponification et recettes sauvegardées.
@@ -375,7 +375,7 @@ L'interface React délègue les calculs au moteur Rust via Tauri. L'arithmétiqu
 
 ### control-TV
 
-<img src="https://raw.githubusercontent.com/guillaumeboileaupro/control-TV/main/assets/logo.svg" alt="control-TV logo" width="96" align="right">(https://github.com/guillaumeboileaupro/control-TV)
+<img src="https://raw.githubusercontent.com/guillaumeboileaupro/control-TV/main/assets/logo.svg" alt="control-TV logo" width="96" align="right">
 
 
 **Données et flux:** Découverte des appareils, commandes de contrôle et messages JSON-lines.
@@ -410,7 +410,7 @@ Expériences et outils pour la confidentialité personnelle.
 
 ### Password-generator
 
-<img src="https://raw.githubusercontent.com/guillaumeboileaupro/Password-generator/main/mdp-logo.png" alt="Password-generator logo" width="96" align="right">(https://github.com/guillaumeboileaupro/Password-generator)
+<img src="https://raw.githubusercontent.com/guillaumeboileaupro/Password-generator/main/mdp-logo.png" alt="Password-generator logo" width="96" align="right">
 
 
 **Données et flux:** Échantillons microphone, résultats de hachage et sélection de caractères.
@@ -475,7 +475,7 @@ Une approche technique commune pour trois mécaniques de jeu différentes.
 
 ### Mastermind
 
-<img src="https://raw.githubusercontent.com/guillaumeboileaupro/Mastermind/main/static/mastermind.svg" alt="Mastermind logo" width="96" align="right">(https://github.com/guillaumeboileaupro/Mastermind)
+<img src="https://raw.githubusercontent.com/guillaumeboileaupro/Mastermind/main/static/mastermind.svg" alt="Mastermind logo" width="96" align="right">
 
 
 **Données et flux:** Combinaisons secrètes, propositions et indices.
@@ -503,7 +503,7 @@ Implémenter les règles du jeu de déduction et la persistance des parties.
 
 ### Connect-Four
 
-<img src="https://raw.githubusercontent.com/guillaumeboileaupro/Connect-Four/main/static/puissance-4.svg" alt="Connect-Four logo" width="96" align="right">(https://github.com/guillaumeboileaupro/Connect-Four)
+<img src="https://raw.githubusercontent.com/guillaumeboileaupro/Connect-Four/main/static/puissance-4.svg" alt="Connect-Four logo" width="96" align="right">
 
 
 **Données et flux:** État du plateau, coups et alignements gagnants.
@@ -531,7 +531,7 @@ Implémenter les règles d'alignement à deux joueurs et une interface web/deskt
 
 ### Minesweeper
 
-<img src="https://raw.githubusercontent.com/guillaumeboileaupro/Minesweeper/main/static/demineur.svg" alt="Minesweeper logo" width="96" align="right">(https://github.com/guillaumeboileaupro/Minesweeper)
+<img src="https://raw.githubusercontent.com/guillaumeboileaupro/Minesweeper/main/static/demineur.svg" alt="Minesweeper logo" width="96" align="right">
 
 
 **Données et flux:** Placement des mines, cases révélées, drapeaux et état de partie.
