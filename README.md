@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/guillaumeboileaupro/guillaumeboileaupro/main/assets/profile-banner.svg" width="100%" alt="BOILEAU Guillaume - Data Scientist, R&amp;D Engineer, Signal Processing Expert">
+<img src="https://raw.githubusercontent.com/guillaumeboileaupro/guillaumeboileaupro/main/banner.svg" width="100%" alt="BOILEAU Guillaume - Data Scientist, R&amp;D Engineer, Signal Processing Expert">
 
 **English** | [Français](PORTFOLIO.fr.md)
 
