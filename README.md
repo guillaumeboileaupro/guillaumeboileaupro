@@ -755,7 +755,7 @@ The main repository pins four submodules so I can reproduce a complete installat
 
 <img src="assets/GG-Project-logo.svg" width="96" align="right" alt="GG-Project logo" />
 
-![Private](https://img.shields.io/badge/Private-536878?style=flat) ![Angular](https://img.shields.io/badge/Angular-3178C6?style=flat) ![NestJS](https://img.shields.io/badge/NestJS-536878?style=flat) ![Docker](https://img.shields.io/badge/Docker-3178C6?style=flat)
+![In development](https://img.shields.io/badge/In_development-28765C?style=flat) ![Angular](https://img.shields.io/badge/Angular-3178C6?style=flat) ![NestJS](https://img.shields.io/badge/NestJS-536878?style=flat) ![Docker](https://img.shields.io/badge/Docker-3178C6?style=flat)
 
 | Repository | Responsibility | Skills |
 |---|---|---|
@@ -769,7 +769,7 @@ The main repository pins four submodules so I can reproduce a complete installat
 
 **Data model** - Files, metadata, albums, accounts, groups, permissions, sharing links and integrity hashes.
 
-**Preparing for publication** - All five repositories are private. Checks cover backup restoration, Git history and installation from a clean clone.
+**Work in progress** - I'm refining share links, preview and download permissions, and support for sharing notes. I'm preparing the first public release as a development preview.
 
 ![Full-stack architecture](https://img.shields.io/badge/Full--stack%20architecture-536878?style=flat) ![REST](https://img.shields.io/badge/REST-536878?style=flat) ![PWA](https://img.shields.io/badge/PWA-536878?style=flat) ![access control](https://img.shields.io/badge/access%20control-536878?style=flat) ![data modelling](https://img.shields.io/badge/data%20modelling-536878?style=flat) ![reverse proxy](https://img.shields.io/badge/reverse%20proxy-536878?style=flat) ![TLS](https://img.shields.io/badge/TLS-B74B24?style=flat) ![container orchestration](https://img.shields.io/badge/container%20orchestration-536878?style=flat) ![storage integrity](https://img.shields.io/badge/storage%20integrity-B74B24?style=flat)
 
