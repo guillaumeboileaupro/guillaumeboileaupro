@@ -765,11 +765,13 @@ The main repository pins four submodules so I can reproduce a complete installat
 | GG-Shared | Shared TypeScript DTOs and contracts | Type design, service contracts |
 | GG-Infra | Docker Compose, Traefik, Redis, HTTPS and observability | DevOps, networking, deployment |
 
+**Version management** - When updating the submodules, I compared the Git trees for the portal, API and infrastructure before and after the migration. The checks confirmed that each pinned version retained exactly the same files.
+
 **File integrity** - Storage volumes support configurable redundancy. A SHA-256 digest makes it possible to detect changes to file contents. An optional service can analyse photos.
 
 **Data model** - Files, metadata, albums, accounts, groups, permissions, sharing links and integrity hashes.
 
-**Work in progress** - I'm refining share links, preview and download permissions, and support for sharing notes. I'm preparing the first public release as a development preview.
+**Work in progress** - Share links, preview and download permissions, and note sharing are in development. All five repositories are still private.
 
 ![Full-stack architecture](https://img.shields.io/badge/Full--stack%20architecture-536878?style=flat) ![REST](https://img.shields.io/badge/REST-536878?style=flat) ![PWA](https://img.shields.io/badge/PWA-536878?style=flat) ![access control](https://img.shields.io/badge/access%20control-536878?style=flat) ![data modelling](https://img.shields.io/badge/data%20modelling-536878?style=flat) ![reverse proxy](https://img.shields.io/badge/reverse%20proxy-536878?style=flat) ![TLS](https://img.shields.io/badge/TLS-B74B24?style=flat) ![container orchestration](https://img.shields.io/badge/container%20orchestration-536878?style=flat) ![storage integrity](https://img.shields.io/badge/storage%20integrity-B74B24?style=flat)
 
