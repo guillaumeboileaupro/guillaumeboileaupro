@@ -60,6 +60,8 @@ Cet inventaire reflète les technologies observées lors de l'audit, sans présu
 flowchart TD
     A[Ingénierie logicielle] --> B[Forge-my-Project]
     A --> C[Qualif-my-Project]
+    A --> J[GG-Project]
+    A --> K[ContactFlow]
     D[Compétences IA réutilisables] --> B
     D --> C
     E[IA appliquée] --> F[InterviewScribe]
@@ -97,6 +99,65 @@ flowchart TD
 | InterviewScribe | [Linux, Windows et Android v0.3.0](https://github.com/guillaumeboileaupro/InterviewScribe/releases/tag/v0.3.0) |
 | La Saponnerie | [Linux et Windows v0.1.2](https://github.com/guillaumeboileaupro/saponerie/releases/tag/v0.1.2) |
 
+
+## Cloud personnel et architecture distribuée
+
+### [GG-Project](https://github.com/guillaumeboileaupro/GG-Project)
+
+<img src="assets/GG-Project-logo.svg" width="154" align="right" alt="GG-Project" />
+
+![Public](https://img.shields.io/badge/Public-2463A6?style=flat) ![En développement](https://img.shields.io/badge/En_d%C3%A9veloppement-28765C?style=flat) ![Angular](https://img.shields.io/badge/Angular-3178C6?style=flat) ![NestJS](https://img.shields.io/badge/NestJS-536878?style=flat) ![Docker](https://img.shields.io/badge/Docker-3178C6?style=flat)
+
+J'ai conçu GG-Project pour héberger mes fichiers, mes photos et mes services personnels sur mon propre serveur. Une même application web permet de parcourir un album, de partager un document, de consulter ses messages et de gérer ses contacts, ses notes et son calendrier.
+
+Le projet réunit cinq dépôts publics. Le dépôt principal fixe les versions des quatre sous-modules Git pour reproduire une installation cohérente. Le service optionnel d'analyse d'images, GG-AI, vit dans le dépôt principal.
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat) ![Python](https://img.shields.io/badge/Python-3572A5?style=flat) ![FastAPI](https://img.shields.io/badge/FastAPI-00897B?style=flat) ![PyTorch](https://img.shields.io/badge/PyTorch-B74B24?style=flat) ![MongoDB](https://img.shields.io/badge/MongoDB-28765C?style=flat) ![Redis](https://img.shields.io/badge/Redis-AB3737?style=flat) ![BullMQ](https://img.shields.io/badge/BullMQ-536878?style=flat) ![Traefik](https://img.shields.io/badge/Traefik-226B83?style=flat)
+
+#### Architecture et circulation des données
+
+```mermaid
+flowchart TD
+    Web["Angular PWA"] -->|HTTPS| Proxy["Traefik"]
+    Proxy --> API["NestJS REST API"]
+    API --> DB["MongoDB - comptes et métadonnées"]
+    API --> Disk["NAS - fichiers et photos"]
+    API --> Q["BullMQ / Redis"]
+    Q --> W["Sharp - miniatures"]
+    W --> Disk
+    API -.-> AI["GG-AI - FastAPI / ResNet-50"]
+    Disk -.-> Mirror["Volume miroir optionnel"]
+```
+
+**Parcours d'une photo.** L'API écrit le fichier reçu sur disque temporaire pour limiter la consommation de mémoire. Elle sépare les fichiers par utilisateur et conserve leurs métadonnées dans MongoDB. Un worker BullMQ utilise Sharp pour corriger l'orientation et produire une miniature JPEG de 1 024 pixels maximum sur le grand côté.
+
+**Analyse d'images.** GG-AI utilise un modèle ResNet-50 préentraîné avec PyTorch. Le service retient les huit classes les plus probables, combine leurs scores avec les mots-clés proposés et compose une légende à partir de la description ou des métadonnées disponibles.
+
+**Stockage et intégrité.** La réplication peut être activée sur plusieurs volumes. La synchronisation et la vérification sont planifiées séparément. Le contrôle approfondi compare les empreintes SHA-256 des fichiers.
+
+[Transfert de fichiers](https://github.com/guillaumeboileaupro/GG-Project/blob/main/docs/UPLOADS.md) · [Miniatures](https://github.com/guillaumeboileaupro/GG-API/blob/main/src/worker.ts) · [GG-AI](https://github.com/guillaumeboileaupro/GG-Project/blob/main/GG-AI/app/main.py)
+
+#### Les cinq dépôts et les compétences mobilisées
+
+| Dépôt | Responsabilité | Compétences et outils |
+|---|---|---|
+| [GG-Project](https://github.com/guillaumeboileaupro/GG-Project) | Intégration de la plateforme, lanceur local et analyse d'images | Architecture système, sous-modules Git, Make, Bash, GitHub Actions, Python, FastAPI, PyTorch |
+| [GG-Front](https://github.com/guillaumeboileaupro/GG-Front) | Portail web installable, galeries, partage et administration | Angular, TypeScript, RxJS, formulaires, routage, service worker, internationalisation, Leaflet |
+| [GG-API](https://github.com/guillaumeboileaupro/GG-API) | API REST, droits d'accès, stockage et traitements asynchrones | NestJS, Swagger, Mongoose, MongoDB, Passport, JWT, BullMQ, Redis, Sharp |
+| [GG-Shared](https://github.com/guillaumeboileaupro/GG-Shared) | Contrats entre le portail et l'API | Modélisation TypeScript, DTO, pagination, erreurs, types partagés et versions des notes |
+| [GG-Infra](https://github.com/guillaumeboileaupro/GG-Infra) | Hébergement, réseau et environnements isolés | Docker Compose, Nginx, Traefik, TLS, DNS, volumes persistants et supervision |
+
+#### Fonctionnalités et choix techniques
+
+- **Fichiers et médias** - Arborescence, transferts, albums, métadonnées EXIF, tri de photos et liens de partage.
+- **Identités et accès** - Authentification multifacteur, jetons JWT, groupes et règles d'administration. Le [modèle d'autorisation](https://github.com/guillaumeboileaupro/GG-Project/blob/main/docs/AUTHORIZATION_MODEL.md) réserve par défaut les données à leur propriétaire et prévoit des liens publics explicites par jeton.
+- **Messagerie et organisation** - Courrier IMAP et SMTP, [Google OAuth avec PKCE](https://github.com/guillaumeboileaupro/GG-Project/blob/main/docs/GOOGLE_OAUTH.md), contacts et calendrier. Les contrats des notes décrivent les pages, les blocs, les liens, les modèles et les révisions.
+- **Services complémentaires** - Coffre de mots de passe, intégration Vaultwarden, météo, tableau de supervision et espace CV avec génération de documents soumise à confirmation.
+- **Qualité et déploiement** - La [CI](https://github.com/guillaumeboileaupro/GG-Project/blob/main/.github/workflows/ci.yml) sépare compilation, analyse statique et tests par composant. Le [démonstrateur](https://github.com/guillaumeboileaupro/GG-Infra/blob/main/DEMO.md) utilise ses propres volumes et désactive les intégrations personnelles.
+
+**En développement** - Les travaux portent sur les droits de prévisualisation et de téléchargement, le partage des notes et les tests de bout en bout entre plusieurs comptes.
+
+![Full-stack architecture](https://img.shields.io/badge/Full--stack%20architecture-536878?style=flat) ![REST](https://img.shields.io/badge/REST-536878?style=flat) ![PWA](https://img.shields.io/badge/PWA-536878?style=flat) ![access control](https://img.shields.io/badge/access%20control-536878?style=flat) ![data modelling](https://img.shields.io/badge/data%20modelling-536878?style=flat) ![reverse proxy](https://img.shields.io/badge/reverse%20proxy-536878?style=flat) ![TLS](https://img.shields.io/badge/TLS-B74B24?style=flat) ![container orchestration](https://img.shields.io/badge/container%20orchestration-536878?style=flat) ![storage integrity](https://img.shields.io/badge/storage%20integrity-B74B24?style=flat)
 
 ## Construire de meilleurs logiciels
 
@@ -744,68 +805,9 @@ Implémenter l'exploration de grille, le placement des mines et les statistiques
 
 ![Grid algorithms](https://img.shields.io/badge/Grid%20algorithms-A15C00?style=flat) ![neighbour traversal](https://img.shields.io/badge/neighbour%20traversal-536878?style=flat) ![state management](https://img.shields.io/badge/state%20management-536878?style=flat) ![API design](https://img.shields.io/badge/API%20design-536878?style=flat) ![UI](https://img.shields.io/badge/UI-8C477E?style=flat) ![testing](https://img.shields.io/badge/testing-347A55?style=flat)
 
-## Cloud personnel et architecture distribuée
-
-### [GG-Project](https://github.com/guillaumeboileaupro/GG-Project)
-
-<img src="assets/GG-Project-logo.svg" width="154" align="right" alt="GG-Project" />
-
-![Public](https://img.shields.io/badge/Public-2463A6?style=flat) ![En développement](https://img.shields.io/badge/En_d%C3%A9veloppement-28765C?style=flat) ![Angular](https://img.shields.io/badge/Angular-3178C6?style=flat) ![NestJS](https://img.shields.io/badge/NestJS-536878?style=flat) ![Docker](https://img.shields.io/badge/Docker-3178C6?style=flat)
-
-J'ai conçu GG-Project pour héberger mes fichiers, mes photos et mes services personnels sur mon propre serveur. Une même application web permet de parcourir un album, de partager un document, de consulter ses messages et de gérer ses contacts, ses notes et son calendrier.
-
-Le projet réunit cinq dépôts publics. Le dépôt principal fixe les versions des quatre sous-modules Git pour reproduire une installation cohérente. Le service optionnel d'analyse d'images, GG-AI, vit dans le dépôt principal.
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat) ![Python](https://img.shields.io/badge/Python-3572A5?style=flat) ![FastAPI](https://img.shields.io/badge/FastAPI-00897B?style=flat) ![PyTorch](https://img.shields.io/badge/PyTorch-B74B24?style=flat) ![MongoDB](https://img.shields.io/badge/MongoDB-28765C?style=flat) ![Redis](https://img.shields.io/badge/Redis-AB3737?style=flat) ![BullMQ](https://img.shields.io/badge/BullMQ-536878?style=flat) ![Traefik](https://img.shields.io/badge/Traefik-226B83?style=flat)
-
-#### Architecture et circulation des données
-
-```mermaid
-flowchart TD
-    Web["Angular PWA"] -->|HTTPS| Proxy["Traefik"]
-    Proxy --> API["NestJS REST API"]
-    API --> DB["MongoDB - comptes et métadonnées"]
-    API --> Disk["NAS - fichiers et photos"]
-    API --> Q["BullMQ / Redis"]
-    Q --> W["Sharp - miniatures"]
-    W --> Disk
-    API -.-> AI["GG-AI - FastAPI / ResNet-50"]
-    Disk -.-> Mirror["Volume miroir optionnel"]
-```
-
-**Parcours d'une photo.** L'API écrit le fichier reçu sur disque temporaire pour limiter la consommation de mémoire. Elle sépare les fichiers par utilisateur et conserve leurs métadonnées dans MongoDB. Un worker BullMQ utilise Sharp pour corriger l'orientation et produire une miniature JPEG de 1 024 pixels maximum sur le grand côté.
-
-**Analyse d'images.** GG-AI utilise un modèle ResNet-50 préentraîné avec PyTorch. Le service retient les huit classes les plus probables, combine leurs scores avec les mots-clés proposés et compose une légende à partir de la description ou des métadonnées disponibles.
-
-**Stockage et intégrité.** La réplication peut être activée sur plusieurs volumes. La synchronisation et la vérification sont planifiées séparément. Le contrôle approfondi compare les empreintes SHA-256 des fichiers.
-
-[Transfert de fichiers](https://github.com/guillaumeboileaupro/GG-Project/blob/main/docs/UPLOADS.md) · [Miniatures](https://github.com/guillaumeboileaupro/GG-API/blob/main/src/worker.ts) · [GG-AI](https://github.com/guillaumeboileaupro/GG-Project/blob/main/GG-AI/app/main.py)
-
-#### Les cinq dépôts et les compétences mobilisées
-
-| Dépôt | Responsabilité | Compétences et outils |
-|---|---|---|
-| [GG-Project](https://github.com/guillaumeboileaupro/GG-Project) | Intégration de la plateforme, lanceur local et analyse d'images | Architecture système, sous-modules Git, Make, Bash, GitHub Actions, Python, FastAPI, PyTorch |
-| [GG-Front](https://github.com/guillaumeboileaupro/GG-Front) | Portail web installable, galeries, partage et administration | Angular, TypeScript, RxJS, formulaires, routage, service worker, internationalisation, Leaflet |
-| [GG-API](https://github.com/guillaumeboileaupro/GG-API) | API REST, droits d'accès, stockage et traitements asynchrones | NestJS, Swagger, Mongoose, MongoDB, Passport, JWT, BullMQ, Redis, Sharp |
-| [GG-Shared](https://github.com/guillaumeboileaupro/GG-Shared) | Contrats entre le portail et l'API | Modélisation TypeScript, DTO, pagination, erreurs, types partagés et versions des notes |
-| [GG-Infra](https://github.com/guillaumeboileaupro/GG-Infra) | Hébergement, réseau et environnements isolés | Docker Compose, Nginx, Traefik, TLS, DNS, volumes persistants et supervision |
-
-#### Fonctionnalités et choix techniques
-
-- **Fichiers et médias** - Arborescence, transferts, albums, métadonnées EXIF, tri de photos et liens de partage.
-- **Identités et accès** - Authentification multifacteur, jetons JWT, groupes et règles d'administration. Le [modèle d'autorisation](https://github.com/guillaumeboileaupro/GG-Project/blob/main/docs/AUTHORIZATION_MODEL.md) réserve par défaut les données à leur propriétaire et prévoit des liens publics explicites par jeton.
-- **Messagerie et organisation** - Courrier IMAP et SMTP, [Google OAuth avec PKCE](https://github.com/guillaumeboileaupro/GG-Project/blob/main/docs/GOOGLE_OAUTH.md), contacts et calendrier. Les contrats des notes décrivent les pages, les blocs, les liens, les modèles et les révisions.
-- **Services complémentaires** - Coffre de mots de passe, intégration Vaultwarden, météo, tableau de supervision et espace CV avec génération de documents soumise à confirmation.
-- **Qualité et déploiement** - La [CI](https://github.com/guillaumeboileaupro/GG-Project/blob/main/.github/workflows/ci.yml) sépare compilation, analyse statique et tests par composant. Le [démonstrateur](https://github.com/guillaumeboileaupro/GG-Infra/blob/main/DEMO.md) utilise ses propres volumes et désactive les intégrations personnelles.
-
-**En développement** - Les travaux portent sur les droits de prévisualisation et de téléchargement, le partage des notes et les tests de bout en bout entre plusieurs comptes.
-
-![Full-stack architecture](https://img.shields.io/badge/Full--stack%20architecture-536878?style=flat) ![REST](https://img.shields.io/badge/REST-536878?style=flat) ![PWA](https://img.shields.io/badge/PWA-536878?style=flat) ![access control](https://img.shields.io/badge/access%20control-536878?style=flat) ![data modelling](https://img.shields.io/badge/data%20modelling-536878?style=flat) ![reverse proxy](https://img.shields.io/badge/reverse%20proxy-536878?style=flat) ![TLS](https://img.shields.io/badge/TLS-B74B24?style=flat) ![container orchestration](https://img.shields.io/badge/container%20orchestration-536878?style=flat) ![storage integrity](https://img.shields.io/badge/storage%20integrity-B74B24?style=flat)
-
 ## Productivité et gestion de données
 
-### ContactFlow
+### [ContactFlow](https://github.com/guillaumeboileaupro/ContactFlow)
 
 ContactFlow vise à remplacer les manipulations répétées de tableurs de contacts par un workflow local contrôlé. L'import XLSX ou CSV implique l'inspection des colonnes, la validation des enregistrements et la confirmation explicite de l'opération. Le consentement fait partie du modèle de contact plutôt que d'une simple note informelle.
 
@@ -814,7 +816,7 @@ L'interface Angular communique avec un backend FastAPI, tandis que SQLite et les
 
 <img src="assets/ContactFlow-logo.svg" width="96" align="right" alt="ContactFlow logo" />
 
-![Privé](https://img.shields.io/badge/Priv%C3%A9-536878?style=flat) ![Angular](https://img.shields.io/badge/Angular-3178C6?style=flat) ![FastAPI](https://img.shields.io/badge/FastAPI-3178C6?style=flat) ![SQLite](https://img.shields.io/badge/SQLite-3178C6?style=flat)
+![Public](https://img.shields.io/badge/Public-2463A6?style=flat) ![Angular](https://img.shields.io/badge/Angular-3178C6?style=flat) ![FastAPI](https://img.shields.io/badge/FastAPI-3178C6?style=flat) ![SQLite](https://img.shields.io/badge/SQLite-3178C6?style=flat)
 
 Application locale mono-utilisateur de gestion de contacts et de préparation de communications. L'import XLSX ou CSV sépare la prévisualisation de la confirmation, valide les colonnes attendues et empêche les imports ambigus. Le stockage utilise SQLite en mémoire avec des instantanés chiffrés AES-256-GCM et une clé séparée. L'envoi via Proton webmail reste manuel.
 
@@ -824,13 +826,13 @@ Application locale mono-utilisateur de gestion de contacts et de préparation de
 
 **Compétences :** ![Data validation](https://img.shields.io/badge/Data%20validation-347A55?style=flat) ![Encryption](https://img.shields.io/badge/Encryption-B74B24?style=flat) ![CI](https://img.shields.io/badge/CI-536878?style=flat)
 
-**Publication envisagée :** recette fonctionnelle, validation sur des données synthétiques et qualification de la distribution. Projet privé.
+[Code source](https://github.com/guillaumeboileaupro/ContactFlow) · [Installation](https://github.com/guillaumeboileaupro/ContactFlow/blob/main/docs/INSTALL.md) · [Tests manuels](https://github.com/guillaumeboileaupro/ContactFlow/blob/main/docs/MANUAL_TESTS.md)
 
 **Langages et technologies:** Angular, TypeScript, FastAPI, Python, SQLite, Docker.
 
-**Données et modèle:** Contact records, consent, XLSX/CSV imports, encrypted snapshots.
+**Données et modèle** - Fiches de contact, consentements, imports XLSX/CSV et instantanés chiffrés.
 
-**Choix techniques:** Prévisualisation et validation précèdent la confirmation d'import ; persistance locale par instantanés chiffrés. Envoi manuel.
+**Choix techniques:** L'utilisateur vérifie les données avant de confirmer l'import. Les instantanés chiffrés restent en local. L'envoi est manuel.
 
 ![ETL](https://img.shields.io/badge/ETL-536878?style=flat) ![schema validation](https://img.shields.io/badge/schema%20validation-347A55?style=flat) ![consent management](https://img.shields.io/badge/consent%20management-536878?style=flat) ![encryption](https://img.shields.io/badge/encryption-B74B24?style=flat) ![local persistence](https://img.shields.io/badge/local%20persistence-536878?style=flat) ![API design](https://img.shields.io/badge/API%20design-536878?style=flat) ![frontend](https://img.shields.io/badge/frontend-8C477E?style=flat) ![integration testing](https://img.shields.io/badge/integration%20testing-347A55?style=flat)
 
