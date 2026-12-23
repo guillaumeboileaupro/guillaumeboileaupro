@@ -748,16 +748,13 @@ Implémenter l'exploration de grille, le placement des mines et les statistiques
 
 ### GG-Project
 
-GG-Project explore l'architecture d'un cloud personnel auto-hébergé à travers des dépôts distincts pour le frontend, le backend, les contrats partagés et l'infrastructure. L'application réunit gestion de fichiers, accès utilisateurs, albums et autres services personnels derrière une interface commune. L'enjeu architectural est de coordonner ces capacités sans couplage excessif.
+J'ai conçu GG-Project pour gérer mes fichiers, mes photos et mes albums sur un serveur que je contrôle. Le portail Angular réunit le partage, le calendrier et la messagerie. L'API NestJS vérifie les droits de chaque utilisateur avant de donner accès aux données.
 
-L'API NestJS porte les règles d'accès et la persistance, tandis qu'Angular fournit l'application utilisateur. Les contrats TypeScript partagés limitent les divergences d'interface. MongoDB, Redis, Docker Compose et Traefik structurent les services, avec authentification, permissions et intégrité du stockage comme préoccupations transversales. Le projet reste privé et nécessite une qualification avant publication.
-
+Le dépôt principal fixe les versions des quatre sous-modules pour reproduire une installation complète. Les contrats TypeScript partagés décrivent les données échangées entre le portail et l'API.
 
 <img src="assets/GG-Project-logo.svg" width="96" align="right" alt="GG-Project logo" />
 
 ![Privé](https://img.shields.io/badge/Priv%C3%A9-536878?style=flat) ![Angular](https://img.shields.io/badge/Angular-3178C6?style=flat) ![NestJS](https://img.shields.io/badge/NestJS-536878?style=flat) ![Docker](https://img.shields.io/badge/Docker-3178C6?style=flat)
-
-Plateforme cloud personnelle auto-hébergée réunissant gestion de fichiers, photos, albums, partage, calendrier et messagerie. Le projet vise à maîtriser le stockage et le déploiement de ses propres services plutôt que de dépendre d'une plateforme centralisée. La gestion de fichiers intègre une redondance configurable des volumes et une vérification d'intégrité SHA-256. Une analyse IA des photos est prévue via un service optionnel.
 
 | Dépôt | Responsabilité | Compétences |
 |---|---|---|
@@ -767,15 +764,11 @@ Plateforme cloud personnelle auto-hébergée réunissant gestion de fichiers, ph
 | GG-Shared | DTO et contrats TypeScript communs | Typage, contrats interservices |
 | GG-Infra | Docker Compose, Traefik, Redis, HTTPS et observabilité | DevOps, réseau, déploiement |
 
-**Données :** fichiers, métadonnées, albums, comptes, groupes et autorisations.
+**Intégrité des fichiers** - La redondance des volumes est configurable. Une empreinte SHA-256 permet de vérifier si le contenu d'un fichier a changé. Un service facultatif peut analyser les photos.
 
-**Publication envisagée :** audit des secrets et de l'historique, suppression des dépendances privées bloquantes, démonstration reproductible. Les cinq dépôts restent privés.
+**Données et modèle** - Fichiers, métadonnées, albums, comptes, groupes, autorisations, liens de partage et empreintes de contrôle.
 
-**Langages et technologies:** TypeScript, Angular, NestJS, MongoDB, Redis, Docker Compose, Traefik.
-
-**Données et modèle:** Files, metadata, users, groups, ACL, albums, shares, integrity hashes.
-
-**Choix techniques:** API, frontend, contrats et infrastructure séparés définissent les frontières de déploiement. JWT, ACL et SHA-256 traitent accès et intégrité. Publication après audit des secrets et dépendances.
+**Préparation de la publication** - Les cinq dépôts sont privés. Les vérifications portent sur la restauration des sauvegardes, l'historique Git et l'installation à partir d'un clone vierge.
 
 ![Full-stack architecture](https://img.shields.io/badge/Full--stack%20architecture-536878?style=flat) ![REST](https://img.shields.io/badge/REST-536878?style=flat) ![PWA](https://img.shields.io/badge/PWA-536878?style=flat) ![access control](https://img.shields.io/badge/access%20control-536878?style=flat) ![data modelling](https://img.shields.io/badge/data%20modelling-536878?style=flat) ![reverse proxy](https://img.shields.io/badge/reverse%20proxy-536878?style=flat) ![TLS](https://img.shields.io/badge/TLS-B74B24?style=flat) ![container orchestration](https://img.shields.io/badge/container%20orchestration-536878?style=flat) ![storage integrity](https://img.shields.io/badge/storage%20integrity-B74B24?style=flat)
 
