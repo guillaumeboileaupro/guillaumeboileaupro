@@ -764,11 +764,13 @@ Le dépôt principal fixe les versions des quatre sous-modules pour reproduire u
 | GG-Shared | DTO et contrats TypeScript communs | Typage, contrats interservices |
 | GG-Infra | Docker Compose, Traefik, Redis, HTTPS et observabilité | DevOps, réseau, déploiement |
 
+**Gestion des versions** - Pour mettre à jour les sous-modules, j'ai comparé les arbres Git du portail, de l'API et de l'infrastructure avant et après migration. Cette vérification confirme que chaque version retenue contient exactement les mêmes fichiers.
+
 **Intégrité des fichiers** - La redondance des volumes est configurable. Une empreinte SHA-256 permet de vérifier si le contenu d'un fichier a changé. Un service facultatif peut analyser les photos.
 
 **Données et modèle** - Fichiers, métadonnées, albums, comptes, groupes, autorisations, liens de partage et empreintes de contrôle.
 
-**Travaux en cours** - Je travaille sur les liens de partage, les droits de prévisualisation et de téléchargement, ainsi que l'intégration des notes. Le code est en préparation pour une première publication en version de développement.
+**Travaux en cours** - Les liens de partage, les droits de prévisualisation et de téléchargement et l'intégration des notes sont en développement. Les cinq dépôts sont encore privés.
 
 ![Full-stack architecture](https://img.shields.io/badge/Full--stack%20architecture-536878?style=flat) ![REST](https://img.shields.io/badge/REST-536878?style=flat) ![PWA](https://img.shields.io/badge/PWA-536878?style=flat) ![access control](https://img.shields.io/badge/access%20control-536878?style=flat) ![data modelling](https://img.shields.io/badge/data%20modelling-536878?style=flat) ![reverse proxy](https://img.shields.io/badge/reverse%20proxy-536878?style=flat) ![TLS](https://img.shields.io/badge/TLS-B74B24?style=flat) ![container orchestration](https://img.shields.io/badge/container%20orchestration-536878?style=flat) ![storage integrity](https://img.shields.io/badge/storage%20integrity-B74B24?style=flat)
 
