@@ -765,9 +765,20 @@ The main repository pins four submodules so I can reproduce a complete installat
 | GG-Shared | Shared TypeScript DTOs and contracts | Type design, service contracts |
 | GG-Infra | Docker Compose, Traefik, Redis, HTTPS and observability | DevOps, networking, deployment |
 
-**Version management** - When updating the submodules, I compared the Git trees for the portal, API and infrastructure before and after the migration. The checks confirmed that each pinned version retained exactly the same files.
+**Personal cloud architecture**
 
-**File integrity** - Storage volumes support configurable redundancy. A SHA-256 digest makes it possible to detect changes to file contents. An optional service can analyse photos.
+```mermaid
+flowchart TD
+    UI["Angular portal"] -->|HTTPS request| Proxy["Traefik"]
+    Proxy --> API["NestJS API"]
+    API -->|Accounts and permissions| DB["MongoDB"]
+    API -->|Files| Disk["Primary volume"]
+    Disk -.->|Optional replication| Mirror["Mirror volume"]
+    Types["TypeScript contracts"] -.-> UI
+    Types -.-> API
+```
+
+**Storage and integrity** - The API checks the user's permissions before serving a file. When mirroring is enabled, the system synchronises the primary volume with its mirrors. An optional deep check compares the SHA-256 hashes of file copies. An optional service can analyse photos.
 
 **Data model** - Files, metadata, albums, accounts, groups, permissions, sharing links and integrity hashes.
 
