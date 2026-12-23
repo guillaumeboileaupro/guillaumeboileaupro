@@ -746,7 +746,7 @@ Implémenter l'exploration de grille, le placement des mines et les statistiques
 
 ## Cloud personnel et architecture distribuée
 
-### GG-Project
+### [GG-Project](https://github.com/guillaumeboileaupro/GG-Project)
 
 J'ai conçu GG-Project pour gérer mes fichiers, mes photos et mes albums sur un serveur que je contrôle. Le portail Angular réunit le partage, le calendrier et la messagerie. L'API NestJS vérifie les droits de chaque utilisateur avant de donner accès aux données.
 
@@ -754,15 +754,15 @@ Le dépôt principal fixe les versions des quatre sous-modules pour reproduire u
 
 <img src="assets/GG-Project-logo.svg" width="96" align="right" alt="GG-Project logo" />
 
-![En développement](https://img.shields.io/badge/En_d%C3%A9veloppement-28765C?style=flat) ![Angular](https://img.shields.io/badge/Angular-3178C6?style=flat) ![NestJS](https://img.shields.io/badge/NestJS-536878?style=flat) ![Docker](https://img.shields.io/badge/Docker-3178C6?style=flat)
+![Public](https://img.shields.io/badge/Public-2463A6?style=flat) ![En développement](https://img.shields.io/badge/En_d%C3%A9veloppement-28765C?style=flat) ![Angular](https://img.shields.io/badge/Angular-3178C6?style=flat) ![NestJS](https://img.shields.io/badge/NestJS-536878?style=flat) ![Docker](https://img.shields.io/badge/Docker-3178C6?style=flat)
 
 | Dépôt | Responsabilité | Compétences |
 |---|---|---|
-| GG-Project | Orchestration, intégration et tests de la pile | Architecture système, automatisation Make |
-| GG-API | API NestJS, MongoDB, JWT, ACL, fichiers et OAuth | Backend, sécurité applicative, modélisation |
-| GG-Front | Portail Angular PWA, navigation, partage et administration | TypeScript, UX, intégration API |
-| GG-Shared | DTO et contrats TypeScript communs | Typage, contrats interservices |
-| GG-Infra | Docker Compose, Traefik, Redis, HTTPS et observabilité | DevOps, réseau, déploiement |
+| [GG-Project](https://github.com/guillaumeboileaupro/GG-Project) | Orchestration, intégration et tests de la pile | Architecture système, automatisation Make |
+| [GG-API](https://github.com/guillaumeboileaupro/GG-API) | API NestJS, MongoDB, JWT, ACL, fichiers et OAuth | Backend, sécurité applicative, modélisation |
+| [GG-Front](https://github.com/guillaumeboileaupro/GG-Front) | Portail Angular PWA, navigation, partage et administration | TypeScript, UX, intégration API |
+| [GG-Shared](https://github.com/guillaumeboileaupro/GG-Shared) | DTO et contrats TypeScript communs | Typage, contrats interservices |
+| [GG-Infra](https://github.com/guillaumeboileaupro/GG-Infra) | Docker Compose, Traefik, Redis, HTTPS et observabilité | DevOps, réseau, déploiement |
 
 **Architecture du cloud personnel**
 
@@ -781,7 +781,7 @@ flowchart TD
 
 **Données et modèle** - Fichiers, métadonnées, albums, comptes, groupes, autorisations, liens de partage et empreintes de contrôle.
 
-**Travaux en cours** - Les liens de partage, les droits de prévisualisation et de téléchargement et l'intégration des notes sont en développement. Les cinq dépôts sont encore privés.
+**Travaux en cours** - Les liens de partage, les droits de prévisualisation et de téléchargement et l'intégration des notes sont en développement.
 
 ![Full-stack architecture](https://img.shields.io/badge/Full--stack%20architecture-536878?style=flat) ![REST](https://img.shields.io/badge/REST-536878?style=flat) ![PWA](https://img.shields.io/badge/PWA-536878?style=flat) ![access control](https://img.shields.io/badge/access%20control-536878?style=flat) ![data modelling](https://img.shields.io/badge/data%20modelling-536878?style=flat) ![reverse proxy](https://img.shields.io/badge/reverse%20proxy-536878?style=flat) ![TLS](https://img.shields.io/badge/TLS-B74B24?style=flat) ![container orchestration](https://img.shields.io/badge/container%20orchestration-536878?style=flat) ![storage integrity](https://img.shields.io/badge/storage%20integrity-B74B24?style=flat)
 
