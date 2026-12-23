@@ -754,7 +754,7 @@ Le dépôt principal fixe les versions des quatre sous-modules pour reproduire u
 
 <img src="assets/GG-Project-logo.svg" width="96" align="right" alt="GG-Project logo" />
 
-![Privé](https://img.shields.io/badge/Priv%C3%A9-536878?style=flat) ![Angular](https://img.shields.io/badge/Angular-3178C6?style=flat) ![NestJS](https://img.shields.io/badge/NestJS-536878?style=flat) ![Docker](https://img.shields.io/badge/Docker-3178C6?style=flat)
+![En développement](https://img.shields.io/badge/En_d%C3%A9veloppement-28765C?style=flat) ![Angular](https://img.shields.io/badge/Angular-3178C6?style=flat) ![NestJS](https://img.shields.io/badge/NestJS-536878?style=flat) ![Docker](https://img.shields.io/badge/Docker-3178C6?style=flat)
 
 | Dépôt | Responsabilité | Compétences |
 |---|---|---|
@@ -768,7 +768,7 @@ Le dépôt principal fixe les versions des quatre sous-modules pour reproduire u
 
 **Données et modèle** - Fichiers, métadonnées, albums, comptes, groupes, autorisations, liens de partage et empreintes de contrôle.
 
-**Préparation de la publication** - Les cinq dépôts sont privés. Les vérifications portent sur la restauration des sauvegardes, l'historique Git et l'installation à partir d'un clone vierge.
+**Travaux en cours** - Je travaille sur les liens de partage, les droits de prévisualisation et de téléchargement, ainsi que l'intégration des notes. Le code est en préparation pour une première publication en version de développement.
 
 ![Full-stack architecture](https://img.shields.io/badge/Full--stack%20architecture-536878?style=flat) ![REST](https://img.shields.io/badge/REST-536878?style=flat) ![PWA](https://img.shields.io/badge/PWA-536878?style=flat) ![access control](https://img.shields.io/badge/access%20control-536878?style=flat) ![data modelling](https://img.shields.io/badge/data%20modelling-536878?style=flat) ![reverse proxy](https://img.shields.io/badge/reverse%20proxy-536878?style=flat) ![TLS](https://img.shields.io/badge/TLS-B74B24?style=flat) ![container orchestration](https://img.shields.io/badge/container%20orchestration-536878?style=flat) ![storage integrity](https://img.shields.io/badge/storage%20integrity-B74B24?style=flat)
 
