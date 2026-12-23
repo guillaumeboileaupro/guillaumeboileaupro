@@ -764,9 +764,20 @@ Le dépôt principal fixe les versions des quatre sous-modules pour reproduire u
 | GG-Shared | DTO et contrats TypeScript communs | Typage, contrats interservices |
 | GG-Infra | Docker Compose, Traefik, Redis, HTTPS et observabilité | DevOps, réseau, déploiement |
 
-**Gestion des versions** - Pour mettre à jour les sous-modules, j'ai comparé les arbres Git du portail, de l'API et de l'infrastructure avant et après migration. Cette vérification confirme que chaque version retenue contient exactement les mêmes fichiers.
+**Architecture du cloud personnel**
 
-**Intégrité des fichiers** - La redondance des volumes est configurable. Une empreinte SHA-256 permet de vérifier si le contenu d'un fichier a changé. Un service facultatif peut analyser les photos.
+```mermaid
+flowchart TD
+    UI["Portail Angular"] -->|Requête HTTPS| Proxy["Traefik"]
+    Proxy --> API["API NestJS"]
+    API -->|Comptes et droits| DB["MongoDB"]
+    API -->|Fichiers| Disk["Volume principal"]
+    Disk -.->|Réplication optionnelle| Mirror["Volume miroir"]
+    Types["Contrats TypeScript"] -.-> UI
+    Types -.-> API
+```
+
+**Stockage et intégrité** - L'API vérifie les droits de l'utilisateur avant de servir un fichier. Lorsque la réplication est activée, le système synchronise le contenu du volume principal avec les volumes miroirs. Une vérification approfondie compare les empreintes SHA-256 des copies. Un service facultatif permet d'analyser les photos.
 
 **Données et modèle** - Fichiers, métadonnées, albums, comptes, groupes, autorisations, liens de partage et empreintes de contrôle.
 
