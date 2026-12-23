@@ -749,16 +749,13 @@ Implement grid exploration, mine placement and persistent statistics.
 
 ### GG-Project
 
-GG-Project explores the architecture of a self-hosted personal cloud through separate repositories for frontend, backend, shared contracts and deployment infrastructure. The application combines file management, user access, albums and other personal services behind a common interface. Its architectural challenge is coordinating these capabilities without tightly coupling their implementation.
+I built GG-Project to manage files, photos and albums on a server I control. The Angular portal brings together sharing, calendars and email. The NestJS API checks each user's permissions before granting access to data.
 
-The NestJS API owns server-side access rules and persistence, while Angular provides the user-facing application. Shared TypeScript contracts reduce interface drift. MongoDB, Redis, Docker Compose and Traefik support the service architecture, with authentication, permissions and storage integrity as cross-cutting concerns. The project remains private and requires qualification before public distribution.
-
+The main repository pins four submodules so I can reproduce a complete installation. Shared TypeScript contracts describe the data exchanged between the portal and the API.
 
 <img src="assets/GG-Project-logo.svg" width="96" align="right" alt="GG-Project logo" />
 
 ![Private](https://img.shields.io/badge/Private-536878?style=flat) ![Angular](https://img.shields.io/badge/Angular-3178C6?style=flat) ![NestJS](https://img.shields.io/badge/NestJS-536878?style=flat) ![Docker](https://img.shields.io/badge/Docker-3178C6?style=flat)
-
-A self-hosted personal cloud integrating file management, photos, albums, sharing, calendar and mail. The aim is to retain control over storage and deployment rather than rely on a centralised platform. File management includes configurable volume redundancy and SHA-256 integrity verification. Optional AI photo analysis is supported through a separate service interface.
 
 | Repository | Responsibility | Skills |
 |---|---|---|
@@ -768,15 +765,11 @@ A self-hosted personal cloud integrating file management, photos, albums, sharin
 | GG-Shared | Shared TypeScript DTOs and contracts | Type design, service contracts |
 | GG-Infra | Docker Compose, Traefik, Redis, HTTPS and observability | DevOps, networking, deployment |
 
-**Data:** files, metadata, albums, accounts, groups and permissions.
+**File integrity** - Storage volumes support configurable redundancy. A SHA-256 digest makes it possible to detect changes to file contents. An optional service can analyse photos.
 
-**Publication plan:** audit secrets and history, remove blocking private dependencies, prepare a reproducible demo. All five repositories remain private.
+**Data model** - Files, metadata, albums, accounts, groups, permissions, sharing links and integrity hashes.
 
-**Languages and technologies:** TypeScript, Angular, NestJS, MongoDB, Redis, Docker Compose, Traefik.
-
-**Data and model:** Files, metadata, users, groups, ACL, albums, shares, integrity hashes.
-
-**Design choices:** Separate API, frontend, shared contracts and infrastructure repositories define deployment and ownership boundaries. JWT, ACL and SHA-256 integrity checks address access and storage consistency. Publication requires secret and dependency audits.
+**Preparing for publication** - All five repositories are private. Checks cover backup restoration, Git history and installation from a clean clone.
 
 ![Full-stack architecture](https://img.shields.io/badge/Full--stack%20architecture-536878?style=flat) ![REST](https://img.shields.io/badge/REST-536878?style=flat) ![PWA](https://img.shields.io/badge/PWA-536878?style=flat) ![access control](https://img.shields.io/badge/access%20control-536878?style=flat) ![data modelling](https://img.shields.io/badge/data%20modelling-536878?style=flat) ![reverse proxy](https://img.shields.io/badge/reverse%20proxy-536878?style=flat) ![TLS](https://img.shields.io/badge/TLS-B74B24?style=flat) ![container orchestration](https://img.shields.io/badge/container%20orchestration-536878?style=flat) ![storage integrity](https://img.shields.io/badge/storage%20integrity-B74B24?style=flat)
 
