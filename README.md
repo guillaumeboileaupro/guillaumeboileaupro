@@ -749,40 +749,58 @@ Implement grid exploration, mine placement and persistent statistics.
 
 ### [GG-Project](https://github.com/guillaumeboileaupro/GG-Project)
 
-I built GG-Project to manage files, photos and albums on a server I control. The Angular portal brings together sharing, calendars and email. The NestJS API checks each user's permissions before granting access to data.
-
-The main repository pins four submodules so I can reproduce a complete installation. Shared TypeScript contracts describe the data exchanged between the portal and the API.
-
-<img src="assets/GG-Project-logo.svg" width="96" align="right" alt="GG-Project logo" />
+<img src="assets/GG-Project-logo.svg" width="154" align="right" alt="GG-Project" />
 
 ![Public](https://img.shields.io/badge/Public-2463A6?style=flat) ![In development](https://img.shields.io/badge/In_development-28765C?style=flat) ![Angular](https://img.shields.io/badge/Angular-3178C6?style=flat) ![NestJS](https://img.shields.io/badge/NestJS-536878?style=flat) ![Docker](https://img.shields.io/badge/Docker-3178C6?style=flat)
 
-| Repository | Responsibility | Skills |
-|---|---|---|
-| [GG-Project](https://github.com/guillaumeboileaupro/GG-Project) | Stack orchestration, integration and tests | System architecture, Make automation |
-| [GG-API](https://github.com/guillaumeboileaupro/GG-API) | NestJS API, MongoDB, JWT, ACL, files and OAuth | Backend engineering, application security |
-| [GG-Front](https://github.com/guillaumeboileaupro/GG-Front) | Angular PWA, navigation, sharing and administration | TypeScript, UX, API integration |
-| [GG-Shared](https://github.com/guillaumeboileaupro/GG-Shared) | Shared TypeScript DTOs and contracts | Type design, service contracts |
-| [GG-Infra](https://github.com/guillaumeboileaupro/GG-Infra) | Docker Compose, Traefik, Redis, HTTPS and observability | DevOps, networking, deployment |
+I built GG-Project to host my files, photos and personal services on my own server. From one web app, I can browse an album, share a document, read email and manage contacts, notes and calendars.
 
-**Personal cloud architecture**
+The project spans five public repositories. The main repository pins four Git submodules so each installation uses a consistent set of versions. It also hosts GG-AI, an optional image analysis service.
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat) ![Python](https://img.shields.io/badge/Python-3572A5?style=flat) ![FastAPI](https://img.shields.io/badge/FastAPI-00897B?style=flat) ![PyTorch](https://img.shields.io/badge/PyTorch-B74B24?style=flat) ![MongoDB](https://img.shields.io/badge/MongoDB-28765C?style=flat) ![Redis](https://img.shields.io/badge/Redis-AB3737?style=flat) ![BullMQ](https://img.shields.io/badge/BullMQ-536878?style=flat) ![Traefik](https://img.shields.io/badge/Traefik-226B83?style=flat)
+
+#### Architecture and data flow
 
 ```mermaid
 flowchart TD
-    UI["Angular portal"] -->|HTTPS request| Proxy["Traefik"]
-    Proxy --> API["NestJS API"]
-    API -->|Accounts and permissions| DB["MongoDB"]
-    API -->|Files| Disk["Primary volume"]
-    Disk -.->|Optional replication| Mirror["Mirror volume"]
-    Types["TypeScript contracts"] -.-> UI
-    Types -.-> API
+    Web["Angular PWA"] -->|HTTPS| Proxy["Traefik"]
+    Proxy --> API["NestJS REST API"]
+    API --> DB["MongoDB - accounts and metadata"]
+    API --> Disk["NAS - files and photos"]
+    API --> Q["BullMQ / Redis"]
+    Q --> W["Sharp - thumbnails"]
+    W --> Disk
+    API -.-> AI["GG-AI - FastAPI / ResNet-50"]
+    Disk -.-> Mirror["Optional mirror volume"]
 ```
 
-**Storage and integrity** - The API checks the user's permissions before serving a file. When mirroring is enabled, the system synchronises the primary volume with its mirrors. An optional deep check compares the SHA-256 hashes of file copies. An optional service can analyse photos.
+**Following a photo through the system.** The API stages uploads on disk to limit memory use. It separates files by user and stores metadata in MongoDB. A BullMQ worker uses Sharp to correct orientation and generate a JPEG thumbnail with a maximum long edge of 1,024 pixels.
 
-**Data model** - Files, metadata, albums, accounts, groups, permissions, sharing links and integrity hashes.
+**Image analysis.** GG-AI runs a pretrained ResNet-50 model with PyTorch. The service selects the eight most likely classes, combines the predictions with candidate keywords and builds a caption from the description or available metadata.
 
-**Work in progress** - Share links, preview and download permissions, and note sharing are in development.
+**Storage and integrity.** Files can be mirrored across multiple volumes. Synchronisation and verification run on separate schedules. The deep verification option compares SHA-256 file hashes.
+
+[Upload handling](https://github.com/guillaumeboileaupro/GG-Project/blob/main/docs/UPLOADS.md) · [Thumbnail worker](https://github.com/guillaumeboileaupro/GG-API/blob/main/src/worker.ts) · [GG-AI](https://github.com/guillaumeboileaupro/GG-Project/blob/main/GG-AI/app/main.py)
+
+#### Five repositories and the skills behind them
+
+| Repository | Responsibility | Skills and tools |
+|---|---|---|
+| [GG-Project](https://github.com/guillaumeboileaupro/GG-Project) | Platform integration, local launcher and image analysis | Systems architecture, Git submodules, Make, Bash, GitHub Actions, Python, FastAPI, PyTorch |
+| [GG-Front](https://github.com/guillaumeboileaupro/GG-Front) | Installable web portal, galleries, sharing and administration | Angular, TypeScript, RxJS, forms, routing, service workers, internationalisation, Leaflet |
+| [GG-API](https://github.com/guillaumeboileaupro/GG-API) | REST endpoints, access control, storage and background processing | NestJS, Swagger, Mongoose, MongoDB, Passport, JWT, BullMQ, Redis, Sharp |
+| [GG-Shared](https://github.com/guillaumeboileaupro/GG-Shared) | Contracts between the portal and API | TypeScript modelling, DTOs, pagination, error handling, shared types and note revisions |
+| [GG-Infra](https://github.com/guillaumeboileaupro/GG-Infra) | Hosting, networking and isolated environments | Docker Compose, Nginx, Traefik, TLS, DNS, persistent volumes and monitoring |
+
+#### Features and design decisions
+
+- **Files and media** - Folder navigation, uploads, downloads, albums, EXIF metadata, photo triage and sharing links.
+- **Identity and access** - Multifactor authentication, JWTs, groups and administrative rules. The [authorisation model](https://github.com/guillaumeboileaupro/GG-Project/blob/main/docs/AUTHORIZATION_MODEL.md) scopes data to its owner by default and supports explicit public links through tokens.
+- **Mail and organisation** - IMAP and SMTP email, [Google OAuth with PKCE](https://github.com/guillaumeboileaupro/GG-Project/blob/main/docs/GOOGLE_OAUTH.md), contacts and calendars. Note contracts cover pages, blocks, links, templates and revisions.
+- **Additional services** - A password vault, Vaultwarden integration, weather, a monitoring dashboard and a CV workspace with user confirmation before document generation.
+- **Quality and deployment** - The [CI workflow](https://github.com/guillaumeboileaupro/GG-Project/blob/main/.github/workflows/ci.yml) separates builds, linting and tests by component. The [demo environment](https://github.com/guillaumeboileaupro/GG-Infra/blob/main/DEMO.md) uses separate volumes and disables personal integrations.
+
+**In development** - Current work covers preview and download permissions, note sharing and end-to-end testing across user accounts.
 
 ![Full-stack architecture](https://img.shields.io/badge/Full--stack%20architecture-536878?style=flat) ![REST](https://img.shields.io/badge/REST-536878?style=flat) ![PWA](https://img.shields.io/badge/PWA-536878?style=flat) ![access control](https://img.shields.io/badge/access%20control-536878?style=flat) ![data modelling](https://img.shields.io/badge/data%20modelling-536878?style=flat) ![reverse proxy](https://img.shields.io/badge/reverse%20proxy-536878?style=flat) ![TLS](https://img.shields.io/badge/TLS-B74B24?style=flat) ![container orchestration](https://img.shields.io/badge/container%20orchestration-536878?style=flat) ![storage integrity](https://img.shields.io/badge/storage%20integrity-B74B24?style=flat)
 
