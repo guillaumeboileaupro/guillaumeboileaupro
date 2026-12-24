@@ -99,6 +99,7 @@ flowchart TD
 | Forge-my-Project | [VS Code v2.0.0](https://github.com/guillaumeboileaupro/Forge-my-Project/releases/tag/v2.0.0) |
 | InterviewScribe | [Linux, Windows et Android v0.3.0](https://github.com/guillaumeboileaupro/InterviewScribe/releases/tag/v0.3.0) |
 | La Saponnerie | [Linux et Windows v0.1.2](https://github.com/guillaumeboileaupro/saponerie/releases/tag/v0.1.2) |
+| CATpyLISA | [Wheel et sdist Python v0.2.0](https://github.com/guillaumeboileaupro/CATpyLISA/releases/tag/v0.2.0) |
 
 
 ## Cloud personnel et architecture distribuée
@@ -319,7 +320,7 @@ Comparer et fusionner les catalogues de sources soumis par différentes équipes
 
 **Validation :** Six références de non-régression scientifiques à graine fixe, avec tolérances et provenance, 75 tests automatisés et une documentation Sphinx compilée en mode strict. La CI GitHub exécute le lint, les tests sous Python 3.10 et 3.11, l'installation du wheel et du sdist, la documentation, `pip-audit` sur des fichiers de verrouillage hachés et un scan de secrets gitleaks.
 
-**Release :** Aucune release GitHub publiée pour l'instant (version 0.2.0 du paquet).
+**Release :** [v0.2.0](https://github.com/guillaumeboileaupro/CATpyLISA/releases/tag/v0.2.0) : wheel et sdist Python avec sommes SHA-256, notes de version listant les défauts scientifiques connus.
 
 **Limites :** Les défauts scientifiques connus sont consignés et testés tels quels, pas corrigés en silence ; par exemple, la déduplication des binaires galactiques manque certains indices dupliqués. L'exécution complète des notebooks d'analyse nécessite les données réelles du challenge.
 

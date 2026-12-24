@@ -99,6 +99,7 @@ flowchart TD
 | Forge-my-Project | [VS Code v2.0.0](https://github.com/guillaumeboileaupro/Forge-my-Project/releases/tag/v2.0.0) |
 | InterviewScribe | [Linux, Windows and Android v0.3.0](https://github.com/guillaumeboileaupro/InterviewScribe/releases/tag/v0.3.0) |
 | La Saponnerie | [Linux and Windows v0.1.2](https://github.com/guillaumeboileaupro/saponerie/releases/tag/v0.1.2) |
+| CATpyLISA | [Python wheel and sdist v0.2.0](https://github.com/guillaumeboileaupro/CATpyLISA/releases/tag/v0.2.0) |
 
 
 ## Personal cloud and distributed architecture
@@ -320,7 +321,7 @@ Compare and merge the source catalogues that different teams submitted to the LI
 
 **Validation:** Six seeded scientific regression baselines with tolerances and provenance, 75 automated tests, and a strict Sphinx build. CI on GitHub runs lint, tests on Python 3.10 and 3.11, wheel and sdist installation, documentation, `pip-audit` on hashed lock files and a gitleaks secret scan.
 
-**Release:** No published GitHub release yet (package version 0.2.0).
+**Release:** [v0.2.0](https://github.com/guillaumeboileaupro/CATpyLISA/releases/tag/v0.2.0): Python wheel and sdist with SHA-256 checksums, release notes listing the known scientific defects.
 
 **Limits:** Known scientific defects are recorded and tested as they are, not silently fixed; for example, the Galactic-binary de-duplication misses some duplicated indices. Running the analysis notebooks end to end needs the real challenge data.
 
