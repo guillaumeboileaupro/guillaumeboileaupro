@@ -67,6 +67,7 @@ flowchart TD
     E[IA appliquée] --> F[InterviewScribe]
     G[Calcul scientifique] --> H[Recherche en ondes gravitationnelles]
     G --> I[RALPS]
+    G --> L[CATpyLISA]
 ```
 
 ## Résultats de validation sélectionnés
@@ -297,6 +298,34 @@ Ce dépôt fournit des définitions de skills et des scripts réutilisables pour
 
 ## Explorer les données et l'Univers
 
+
+### [CATpyLISA](https://github.com/guillaumeboileaupro/CATpyLISA)
+
+<img src="assets/CATpyLISA-logo.svg" width="110" align="right" alt="Logo CATpyLISA" />
+
+![Public](https://img.shields.io/badge/Public-2463A6?style=flat) ![Python 3.10 | 3.11](https://img.shields.io/badge/Python%203.10%20%7C%203.11-3178C6?style=flat) ![GPL-3.0-only](https://img.shields.io/badge/GPL--3.0--only-536878?style=flat) ![LISA](https://img.shields.io/badge/LISA-008080?style=flat) [![CI](https://github.com/guillaumeboileaupro/CATpyLISA/actions/workflows/ci.yml/badge.svg)](https://github.com/guillaumeboileaupro/CATpyLISA/actions/workflows/ci.yml)
+
+Comparer et fusionner les catalogues de sources soumis par différentes équipes au LISA Data Challenge (Sangria) : binaires galactiques et binaires de trous noirs massifs.
+
+[Code source](https://github.com/guillaumeboileaupro/CATpyLISA) · [Documentation des méthodes](https://github.com/guillaumeboileaupro/CATpyLISA/blob/main/docs/source/methods.rst) · [Rapport de qualification](https://github.com/guillaumeboileaupro/CATpyLISA/blob/main/docs/release/release-qualification.md)
+
+**Objectif scientifique :** Déterminer quelles détections de deux catalogues décrivent la même source, fusionner les catalogues et mesurer la façon dont chaque équipe retrouve la population injectée.
+
+**Méthodes :** Formes d'onde FastGB et VFastGB projetées sur les canaux TDI A, E et T, recouvrement pondéré par le bruit et erreurs normalisées des paramètres pour l'appariement, mélanges gaussiens, tests de Kolmogorov-Smirnov, diagnostics de convergence et cartes du ciel. Formules, unités et hypothèses sont documentées à partir du code.
+
+**Architecture :** Paquet Python organisé en `src/catpylisa`, ligne de commande `catpylisa`, fichier de configuration à la place des chemins institutionnels, adaptateur optionnel pour la bibliothèque privée de formes d'onde MBHB.
+
+**Données :** Les catalogues LDC réels ne sont pas redistribués. Un générateur à graine fixe produit des catalogues synthétiques de binaires galactiques et de MBHB, avec unités documentées : le flux tourne sans accès institutionnel.
+
+**Validation :** Six références de non-régression scientifiques à graine fixe, avec tolérances et provenance, 75 tests automatisés et une documentation Sphinx compilée en mode strict. La CI GitHub exécute le lint, les tests sous Python 3.10 et 3.11, l'installation du wheel et du sdist, la documentation, `pip-audit` sur des fichiers de verrouillage hachés et un scan de secrets gitleaks.
+
+**Release :** Aucune release GitHub publiée pour l'instant (version 0.2.0 du paquet).
+
+**Limites :** Les défauts scientifiques connus sont consignés et testés tels quels, pas corrigés en silence ; par exemple, la déduplication des binaires galactiques manque certains indices dupliqués. L'exécution complète des notebooks d'analyse nécessite les données réelles du challenge.
+
+**Compétences :**
+
+![Catalogue fusion](https://img.shields.io/badge/Catalogue%20fusion-007D9B?style=flat) ![Gravitational-wave catalogues](https://img.shields.io/badge/Gravitational--wave%20catalogues-008080?style=flat) ![TDI AET](https://img.shields.io/badge/TDI%20AET-536878?style=flat) ![Waveform overlap](https://img.shields.io/badge/Waveform%20overlap-007D9B?style=flat) ![Gaussian mixture models](https://img.shields.io/badge/Gaussian%20mixture%20models-5A2582?style=flat) ![Regression baselines](https://img.shields.io/badge/Regression%20baselines-347A55?style=flat) ![Sphinx](https://img.shields.io/badge/Sphinx-536878?style=flat) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-347A55?style=flat) ![Dependency auditing](https://img.shields.io/badge/Dependency%20auditing-B74B24?style=flat) ![Secret scanning](https://img.shields.io/badge/Secret%20scanning-B74B24?style=flat)
 
 ### Spectral-separation-and-Omega_0
 
@@ -843,4 +872,3 @@ Ces projets sont en cours de qualification ou de réorganisation. Leur code n'es
 | Projet | Objectif | Travail avant publication |
 |---|---|---|
 | Gravitational Waves | Bibliothèques de recherche : inférence SGWB, cosmologie, populations astrophysiques, instrumentation LISA et Einstein Telescope | Audit scientifique, refactorisation, tests et reproductibilité |
-| CATpyLISA | Traitement de catalogues astrophysiques pour LISA | Qualification indépendante et documentation |

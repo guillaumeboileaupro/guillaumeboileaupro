@@ -67,6 +67,7 @@ flowchart TD
     E[Applied AI] --> F[InterviewScribe]
     G[Scientific computing] --> H[Gravitational-wave research]
     G --> I[RALPS]
+    G --> L[CATpyLISA]
 ```
 
 ## Selected validation results
@@ -298,6 +299,34 @@ This repository provides reusable skill definitions and executable helpers for C
 ## Explore data and the Universe
 
 Scientific modelling and inference from complex observations.
+
+### [CATpyLISA](https://github.com/guillaumeboileaupro/CATpyLISA)
+
+<img src="assets/CATpyLISA-logo.svg" width="110" align="right" alt="CATpyLISA logo" />
+
+![Public](https://img.shields.io/badge/Public-2463A6?style=flat) ![Python 3.10 | 3.11](https://img.shields.io/badge/Python%203.10%20%7C%203.11-3178C6?style=flat) ![GPL-3.0-only](https://img.shields.io/badge/GPL--3.0--only-536878?style=flat) ![LISA](https://img.shields.io/badge/LISA-008080?style=flat) [![CI](https://github.com/guillaumeboileaupro/CATpyLISA/actions/workflows/ci.yml/badge.svg)](https://github.com/guillaumeboileaupro/CATpyLISA/actions/workflows/ci.yml)
+
+Compare and merge the source catalogues that different teams submitted to the LISA Data Challenge (Sangria): Galactic binaries and massive black-hole binaries.
+
+[Source code](https://github.com/guillaumeboileaupro/CATpyLISA) · [Methods documentation](https://github.com/guillaumeboileaupro/CATpyLISA/blob/main/docs/source/methods.rst) · [Release qualification report](https://github.com/guillaumeboileaupro/CATpyLISA/blob/main/docs/release/release-qualification.md)
+
+**Scientific objective:** Decide which detections in two catalogues describe the same source, merge the catalogues, and measure how well each team recovers the injected population.
+
+**Methods:** FastGB and VFastGB waveforms projected onto the TDI A, E and T channels, noise-weighted overlap and scaled parameter errors for matching, Gaussian mixture models, Kolmogorov-Smirnov tests, convergence diagnostics and sky maps. Formulas, units and assumptions are written out from the code.
+
+**Architecture:** Python package with a `src/catpylisa` layout, a `catpylisa` command line, a configuration file instead of institutional paths, and an optional adapter for the private MBHB waveform library.
+
+**Data:** The real LDC catalogues are not redistributed. A seeded generator writes synthetic Galactic-binary and MBHB catalogues with documented units, so the workflow runs without institutional access.
+
+**Validation:** Six seeded scientific regression baselines with tolerances and provenance, 75 automated tests, and a strict Sphinx build. CI on GitHub runs lint, tests on Python 3.10 and 3.11, wheel and sdist installation, documentation, `pip-audit` on hashed lock files and a gitleaks secret scan.
+
+**Release:** No published GitHub release yet (package version 0.2.0).
+
+**Limits:** Known scientific defects are recorded and tested as they are, not silently fixed; for example, the Galactic-binary de-duplication misses some duplicated indices. Running the analysis notebooks end to end needs the real challenge data.
+
+**Skills:**
+
+![Catalogue fusion](https://img.shields.io/badge/Catalogue%20fusion-007D9B?style=flat) ![Gravitational-wave catalogues](https://img.shields.io/badge/Gravitational--wave%20catalogues-008080?style=flat) ![TDI AET](https://img.shields.io/badge/TDI%20AET-536878?style=flat) ![Waveform overlap](https://img.shields.io/badge/Waveform%20overlap-007D9B?style=flat) ![Gaussian mixture models](https://img.shields.io/badge/Gaussian%20mixture%20models-5A2582?style=flat) ![Regression baselines](https://img.shields.io/badge/Regression%20baselines-347A55?style=flat) ![Sphinx](https://img.shields.io/badge/Sphinx-536878?style=flat) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-347A55?style=flat) ![Dependency auditing](https://img.shields.io/badge/Dependency%20auditing-B74B24?style=flat) ![Secret scanning](https://img.shields.io/badge/Secret%20scanning-B74B24?style=flat)
 
 ### Spectral-separation-and-Omega_0
 
@@ -844,4 +873,3 @@ These projects are undergoing qualification or reorganisation. Their source code
 | Project | Purpose | Work before publication |
 |---|---|---|
 | Gravitational Waves | Research libraries: SGWB inference, cosmology, astrophysical populations, LISA and Einstein Telescope instrumentation | Scientific audit, refactoring, tests and reproducibility |
-| CATpyLISA | Astrophysical catalogue processing for LISA | Independent qualification and documentation |
