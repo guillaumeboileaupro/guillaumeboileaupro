@@ -157,6 +157,8 @@ flowchart TD
 - **Services complémentaires** - Coffre de mots de passe, intégration Vaultwarden, météo, tableau de supervision et espace CV avec génération de documents soumise à confirmation.
 - **Qualité et déploiement** - La [CI](https://github.com/guillaumeboileaupro/GG-Project/blob/main/.github/workflows/ci.yml) sépare compilation, analyse statique et tests par composant. Le [démonstrateur](https://github.com/guillaumeboileaupro/GG-Infra/blob/main/DEMO.md) utilise ses propres volumes et désactive les intégrations personnelles.
 
+**Installation et qualification** - [Guide d'installation](https://github.com/guillaumeboileaupro/GG-Project/blob/main/docs/INSTALLATION.md) : clone récursif public, builds et tests des composants TypeScript et test de pile Compose isolé (26/26 contrôles). Le déploiement personnel complet et les intégrations nécessitant des identifiants externes restent à qualifier. Les secrets, fichiers utilisateurs et volumes ne sont pas distribués avec le code.
+
 **En développement** - Les travaux portent sur les droits de prévisualisation et de téléchargement, le partage des notes et les tests de bout en bout entre plusieurs comptes.
 
 ![Full-stack architecture](https://img.shields.io/badge/Full--stack%20architecture-536878?style=flat) ![REST](https://img.shields.io/badge/REST-536878?style=flat) ![PWA](https://img.shields.io/badge/PWA-536878?style=flat) ![access control](https://img.shields.io/badge/access%20control-536878?style=flat) ![data modelling](https://img.shields.io/badge/data%20modelling-536878?style=flat) ![reverse proxy](https://img.shields.io/badge/reverse%20proxy-536878?style=flat) ![TLS](https://img.shields.io/badge/TLS-B74B24?style=flat) ![container orchestration](https://img.shields.io/badge/container%20orchestration-536878?style=flat) ![storage integrity](https://img.shields.io/badge/storage%20integrity-B74B24?style=flat)
@@ -299,6 +301,31 @@ Ce dépôt fournit des définitions de skills et des scripts réutilisables pour
 
 ## Explorer les données et l'Univers
 
+
+### Gravitational Waves - programme de recherche et bibliothèques scientifiques
+
+Ce programme prolonge mes travaux sur LISA, Einstein Telescope, les fonds stochastiques (SGWB), les populations compactes et la séparation des signaux. Les dépôts sont indépendants : les contrats physiques, unités et constantes sont mutualisés, sans super-dépôt. L'architecture cible privilégie Rust sur Linux, des références C++20 indépendantes et Python pour les interfaces scientifiques ; CUDA/ROCm, HPC et GUI locale restent des objectifs à qualifier selon les charges.
+
+![Gravitational waves](https://img.shields.io/badge/Gravitational%20waves-008080?style=flat) ![Rust](https://img.shields.io/badge/Rust-536878?style=flat) ![C++20](https://img.shields.io/badge/C%2B%2B20-536878?style=flat) ![Python](https://img.shields.io/badge/Python-3178C6?style=flat) ![Reproducibility](https://img.shields.io/badge/Reproducibility-347A55?style=flat)
+
+| Dépôts publics | Responsabilités et état |
+|---|---|
+| [GW-Constants](https://github.com/guillaumeboileaupro/GW-Constants) · [GW-Core](https://github.com/guillaumeboileaupro/GW-Core) · [GW-Rust](https://github.com/guillaumeboileaupro/GW-Rust) · [GW-CPP](https://github.com/guillaumeboileaupro/GW-CPP) | Constantes communes, contrats spectraux et d'observation, noyaux numériques natifs et références C++ indépendantes. |
+| [GW-Sources](https://github.com/guillaumeboileaupro/GW-Sources) · [GW-Cosmology](https://github.com/guillaumeboileaupro/GW-Cosmology) · [DWDs](https://github.com/guillaumeboileaupro/DWDs) · [EMRIs](https://github.com/guillaumeboileaupro/EMRIs) | Références indépendantes du détecteur, spectres cosmologiques, catalogues pondérés, avant-plans non résolus et contrats de soustraction. La qualification détaillée des formes d'onde et populations reste en développement. |
+| [LISA-Noise](https://github.com/guillaumeboileaupro/LISA-Noise) · [LISA-TDI](https://github.com/guillaumeboileaupro/LISA-TDI) · [LISA-Source](https://github.com/guillaumeboileaupro/LISA-Source) · [LISA-Cosmology](https://github.com/guillaumeboileaupro/LISA-Cosmology) | Covariance TM/OMS des liens dirigés, interférométrie à délais temporels avec bras mobiles et projection cosmologique ; adaptateurs de sources en préparation. |
+| [ET-Instrument](https://github.com/guillaumeboileaupro/ET-Instrument) · [ET-Source](https://github.com/guillaumeboileaupro/ET-Source) · [ET-Cosmology](https://github.com/guillaumeboileaupro/ET-Cosmology) | Réponse triangulaire idéale à bras finis, base avec canal nul, covariance environnementale complexe et observations stochastiques simulées indépendantes ; adaptateurs de sources en préparation. |
+| [GW-ML-DL](https://github.com/guillaumeboileaupro/GW-ML-DL) · [LISA-ML-DL](https://github.com/guillaumeboileaupro/LISA-ML-DL) · [ET-ML-DL](https://github.com/guillaumeboileaupro/ET-ML-DL) | Admission des observations selon leurs contrats physiques, partitions par groupes et métriques d'incertitude ; expériences ML/DL synthétiques exécutables, sans validation sur détecteur réel. |
+| [GW-Compute](https://github.com/guillaumeboileaupro/GW-Compute) · [GW-Desktop](https://github.com/guillaumeboileaupro/GW-Desktop) | Contrats de ressources, de tâches et d'affichage spectral ; exécution Slurm/HTCondor, intégration complète Tauri et backends GPU de production en développement. |
+
+**Qualifications mesurées (décembre 2026)**
+
+- [GW-Constants](https://github.com/guillaumeboileaupro/GW-Constants/blob/main/TODO.md): Constantes SI versionnées générées en Rust, C++ et Python avec parité binary64.
+- [GW-Rust / GW-Core](https://github.com/guillaumeboileaupro/GW-Rust/actions/runs/52571519383): Sur un scénario stationnaire synthétique borné (1 536 coordonnées réelles), stockage de covariance réduit d'un facteur 128 et vraisemblance native 21,0 fois plus rapide que la référence dense indépendante ; écart NLL absolu de 2,474e-10. Pas une mesure à l'échelle d'une mission.
+- [LISA-TDI](https://github.com/guillaumeboileaupro/LISA-TDI/actions/runs/52615520415): Quatre époques CReMA pour la covariance du bruit secondaire avec bras mobiles ; erreur native/dense de covariance normalisée de 2,39e-15, mais l'erreur par rapport au continuum sur la bande complète près de Nyquist vaut 0,390-0,396 et reste un blocage de précision physique.
+- [ET-Instrument](https://github.com/guillaumeboileaupro/ET-Instrument/actions/runs/52542268625): Oracle indépendant par intégrale de trajet à bras finis, erreur maximale de réponse normalisée de 5,634e-15 ; géométrie statique idéale de Michelson simple, et non modèle de cavité optique ou de site.
+- [ET-Cosmology](https://github.com/guillaumeboileaupro/ET-Cosmology/actions/runs/52596061921): 256 paires d'observations synthétiques complètes/tronquées, 793 bins actifs, populations SGWB/instrument/environnement projetées indépendamment et covariance complexe ; écart relatif C++/Rust de covariance environnementale conditionnelle de 4,253e-16.
+
+Ces résultats sont liés aux scénarios documentés et ne démontrent ni la sensibilité d'un détecteur réel ni la validité générale des méthodes d'inférence. Les travaux classiques non publiés demeurent séparés ; seuls les dépôts publics figurent ci-dessus. CATpyLISA conserve sa distribution et son historique propres.
 
 ### [CATpyLISA](https://github.com/guillaumeboileaupro/CATpyLISA)
 
@@ -868,8 +895,4 @@ Application locale mono-utilisateur de gestion de contacts et de préparation de
 
 ## Projets en préparation
 
-Ces projets sont en cours de qualification ou de réorganisation. Leur code n'est pas encore accessible publiquement.
-
-| Projet | Objectif | Travail avant publication |
-|---|---|---|
-| Gravitational Waves | Bibliothèques de recherche : inférence SGWB, cosmologie, populations astrophysiques, instrumentation LISA et Einstein Telescope | Audit scientifique, refactorisation, tests et reproductibilité |
+Les bibliothèques publiques du programme Gravitational Waves sont désormais répertoriées dans la section [recherche et bibliothèques scientifiques](#gravitational-waves---programme-de-recherche-et-bibliothèques-scientifiques). La qualification physique, les modèles astrophysiques avancés, le GPU et le calcul distribué restent des chantiers ; les méthodes classiques non publiées demeurent séparées.

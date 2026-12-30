@@ -157,6 +157,8 @@ flowchart TD
 - **Additional services** - A password vault, Vaultwarden integration, weather, a monitoring dashboard and a CV workspace with user confirmation before document generation.
 - **Quality and deployment** - The [CI workflow](https://github.com/guillaumeboileaupro/GG-Project/blob/main/.github/workflows/ci.yml) separates builds, linting and tests by component. The [demo environment](https://github.com/guillaumeboileaupro/GG-Infra/blob/main/DEMO.md) uses separate volumes and disables personal integrations.
 
+**Installation and qualification** - [Installation guide](https://github.com/guillaumeboileaupro/GG-Project/blob/main/docs/INSTALLATION.md): public recursive clone, TypeScript component builds/tests and an isolated Compose smoke test (26/26 checks). Full personal deployment and integrations requiring external credentials remain to be qualified. Secrets, user files and data volumes are not distributed with the code.
+
 **In development** - Current work covers preview and download permissions, note sharing and end-to-end testing across user accounts.
 
 ![Full-stack architecture](https://img.shields.io/badge/Full--stack%20architecture-536878?style=flat) ![REST](https://img.shields.io/badge/REST-536878?style=flat) ![PWA](https://img.shields.io/badge/PWA-536878?style=flat) ![access control](https://img.shields.io/badge/access%20control-536878?style=flat) ![data modelling](https://img.shields.io/badge/data%20modelling-536878?style=flat) ![reverse proxy](https://img.shields.io/badge/reverse%20proxy-536878?style=flat) ![TLS](https://img.shields.io/badge/TLS-B74B24?style=flat) ![container orchestration](https://img.shields.io/badge/container%20orchestration-536878?style=flat) ![storage integrity](https://img.shields.io/badge/storage%20integrity-B74B24?style=flat)
@@ -300,6 +302,31 @@ This repository provides reusable skill definitions and executable helpers for C
 ## Explore data and the Universe
 
 Scientific modelling and inference from complex observations.
+
+### Gravitational Waves - research programme and scientific libraries
+
+This programme continues my research on LISA, Einstein Telescope, stochastic gravitational-wave backgrounds (SGWB), compact populations and signal separation. The repositories are independent: physical contracts, units and constants are shared without a monorepo. The target architecture prioritises Rust on Linux, independent C++20 references and Python for scientific interfaces; CUDA/ROCm, HPC and local GUI integration remain workload-specific qualification targets.
+
+![Gravitational waves](https://img.shields.io/badge/Gravitational%20waves-008080?style=flat) ![Rust](https://img.shields.io/badge/Rust-536878?style=flat) ![C++20](https://img.shields.io/badge/C%2B%2B20-536878?style=flat) ![Python](https://img.shields.io/badge/Python-3178C6?style=flat) ![Reproducibility](https://img.shields.io/badge/Reproducibility-347A55?style=flat)
+
+| Public repositories | Responsibilities and status |
+|---|---|
+| [GW-Constants](https://github.com/guillaumeboileaupro/GW-Constants) · [GW-Core](https://github.com/guillaumeboileaupro/GW-Core) · [GW-Rust](https://github.com/guillaumeboileaupro/GW-Rust) · [GW-CPP](https://github.com/guillaumeboileaupro/GW-CPP) | Shared constants, spectral and observation contracts, native numerical kernels and independent C++ references. |
+| [GW-Sources](https://github.com/guillaumeboileaupro/GW-Sources) · [GW-Cosmology](https://github.com/guillaumeboileaupro/GW-Cosmology) · [DWDs](https://github.com/guillaumeboileaupro/DWDs) · [EMRIs](https://github.com/guillaumeboileaupro/EMRIs) | Detector-independent reference source and cosmological spectra, weighted population catalogues, unresolved foregrounds and subtraction contracts. Detailed waveform/population qualification remains in development. |
+| [LISA-Noise](https://github.com/guillaumeboileaupro/LISA-Noise) · [LISA-TDI](https://github.com/guillaumeboileaupro/LISA-TDI) · [LISA-Source](https://github.com/guillaumeboileaupro/LISA-Source) · [LISA-Cosmology](https://github.com/guillaumeboileaupro/LISA-Cosmology) | Directed-link TM/OMS covariance, moving-arm time-delay interferometry and cosmological projection; source adapters are planned. |
+| [ET-Instrument](https://github.com/guillaumeboileaupro/ET-Instrument) · [ET-Source](https://github.com/guillaumeboileaupro/ET-Source) · [ET-Cosmology](https://github.com/guillaumeboileaupro/ET-Cosmology) | Ideal finite-arm triangular response, null basis, complex environmental covariance and independent simulated stochastic observations; source adapters are planned. |
+| [GW-ML-DL](https://github.com/guillaumeboileaupro/GW-ML-DL) · [LISA-ML-DL](https://github.com/guillaumeboileaupro/LISA-ML-DL) · [ET-ML-DL](https://github.com/guillaumeboileaupro/ET-ML-DL) | Physics-aware observation admission, group-aware splits and uncertainty metrics; executable synthetic ML/DL experiments, not validated real-detector estimators. |
+| [GW-Compute](https://github.com/guillaumeboileaupro/GW-Compute) · [GW-Desktop](https://github.com/guillaumeboileaupro/GW-Desktop) | Resource/job and UI spectral contracts; Slurm/HTCondor execution, full Tauri desktop integration and production GPU backends are development targets. |
+
+**Measured qualification (December 2026)**
+
+- [GW-Constants](https://github.com/guillaumeboileaupro/GW-Constants/blob/main/TODO.md): Versioned SI constants generated in Rust, C++ and Python with binary64 parity.
+- [GW-Rust / GW-Core](https://github.com/guillaumeboileaupro/GW-Rust/actions/runs/52571519383): On a bounded synthetic stationary fixture (1,536 real coordinates), 128x smaller covariance storage and 21.0x faster native likelihood path than the independent dense reference; absolute NLL difference 2.474e-10. Not a mission-scale performance claim.
+- [LISA-TDI](https://github.com/guillaumeboileaupro/LISA-TDI/actions/runs/52615520415): Four CReMA epochs for moving-arm secondary-noise covariance; native/dense scaled covariance error 2.39e-15, but the full-band continuum error near Nyquist is 0.390-0.396 and remains a physical-accuracy blocker.
+- [ET-Instrument](https://github.com/guillaumeboileaupro/ET-Instrument/actions/runs/52542268625): Independent finite-arm path-integral oracle, maximum auto-scaled response error 5.634e-15; ideal static bare-Michelson geometry, not an optical cavity or site model.
+- [ET-Cosmology](https://github.com/guillaumeboileaupro/ET-Cosmology/actions/runs/52596061921): 256 paired synthetic full/cropped observations, 793 active bins, independently projected SGWB/instrument/environment populations and complex covariance; C++/Rust conditional environmental covariance difference 4.253e-16 relative.
+
+These results apply to the documented fixtures and do not establish real-detector sensitivity or general inference validity. Unpublished classical research remains separate; only public repositories are listed above. CATpyLISA retains its own distribution and history.
 
 ### [CATpyLISA](https://github.com/guillaumeboileaupro/CATpyLISA)
 
@@ -869,8 +896,4 @@ A local single-user application for contact management and communication prepara
 
 ## Projects in preparation
 
-These projects are undergoing qualification or reorganisation. Their source code is not yet publicly available.
-
-| Project | Purpose | Work before publication |
-|---|---|---|
-| Gravitational Waves | Research libraries: SGWB inference, cosmology, astrophysical populations, LISA and Einstein Telescope instrumentation | Scientific audit, refactoring, tests and reproducibility |
+The public Gravitational Waves libraries are now indexed in the [research programme and scientific libraries](#gravitational-waves---research-programme-and-scientific-libraries) section. Physical qualification, advanced astrophysical models, GPU and distributed computing remain ongoing work; unpublished classical methods remain separate.
